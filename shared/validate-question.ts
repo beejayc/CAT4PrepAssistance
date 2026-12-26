@@ -1,5 +1,6 @@
 import { SUBTEST_CODES } from './exam';
-import { POOLS } from './types';
+import { drawingKey } from './geometry';
+import { POOLS, type Scene } from './types';
 
 const isRecord = (v: unknown): v is Record<string, unknown> =>
   typeof v === 'object' && v !== null && !Array.isArray(v);
@@ -11,7 +12,13 @@ const isScene = (v: unknown): boolean =>
 function optionKey(option: unknown): string | null {
   if (!isRecord(option)) return null;
   if (option.kind === 'text' && isText(option.text)) return `text:${option.text.trim().toLowerCase()}`;
-  if (option.kind === 'figure' && isScene(option.scene)) return `figure:${JSON.stringify(option.scene)}`;
+  if (option.kind === 'figure' && isScene(option.scene)) {
+    try {
+      return `figure:${drawingKey(option.scene as Scene)}`;
+    } catch {
+      return null;
+    }
+  }
   return null;
 }
 

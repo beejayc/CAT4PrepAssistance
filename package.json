@@ -10,7 +10,7 @@
     "typecheck": "tsc --noEmit",
     "test": "vitest run",
     "verify": "npm run typecheck && npm test",
-    "samples": "tsx scripts/generate/samples.ts"
+    "samples": "tsx scripts/generate/samples.ts && tsx scripts/generate/figure-samples.ts"
   },
   "devDependencies": {
     "@types/node": "^22.20.8",

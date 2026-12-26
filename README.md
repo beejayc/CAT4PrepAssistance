@@ -2,7 +2,7 @@
 
 An offline practice app for one student preparing for CAT4 Level F.
 
-**Status:** Phase 1 (number questions). There is no app to run yet; `npm run samples` rebuilds [the sample page](docs/samples/index.html).
+**Status:** Phase 2 (figure questions). There is no app to run yet; `npm run samples` rebuilds the [number](docs/samples/index.html) and [figure](docs/samples/figures.html) sample pages.
 
 - [Requirements](docs/PRD.md)
 - [Build plan](docs/PLAN.md)

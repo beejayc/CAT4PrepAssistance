@@ -1,9 +1,9 @@
 import type { SubtestCode } from './exam';
 
-export type Fill = 'none' | 'black' | 'grey' | 'hatched';
-export type LineStyle = 'solid' | 'dashed';
+export type Fill = 'none' | 'white' | 'black' | 'grey' | 'hatched';
+export type LineStyle = 'solid' | 'dashed' | 'bold';
 
-/** One drawn part of a figure. Phase 2 extends this along with the renderer. */
+/** One drawn part of a figure. `points` is used by the polyline and polygon shapes. */
 export interface SceneElement {
   shape: string;
   x: number;
@@ -12,6 +12,9 @@ export interface SceneElement {
   rotation: number;
   fill: Fill;
   line: LineStyle;
+  points?: [number, number][];
+  /** Mirrored left to right before turning. */
+  flip?: boolean;
 }
 
 /** A figure stored as data and drawn by the shared renderer. Raw SVG is never stored. */
