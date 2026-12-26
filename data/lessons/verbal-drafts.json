@@ -35,7 +35,7 @@
    "several",
    "many"
   ],
-  "explanation": "A pair is 2, a dozen 12, a score 20 and a gross 144: each names an exact number. Several and many do not."
+  "explanation": "A pair is 2, a dozen 12, a score 20 and a gross 144: each names an exact whole number. Half is a fraction, while several and many are not exact."
  },
  {
   "id": "lesson-vc-3",

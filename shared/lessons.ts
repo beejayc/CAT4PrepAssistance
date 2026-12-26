@@ -21,7 +21,10 @@ const lesson = (subtest: SubtestCode, howItWorks: string[], commonRules: string[
 export const LESSONS: readonly Lesson[] = [
   lesson(
     'FC',
-    ['Three figures belong together because they share a rule. Choose the one option that follows the same rule.'],
+    [
+      'Three figures belong together because they share a rule. Choose the one option out of five that follows the same rule.',
+      'In the test there are 24 questions in 10 minutes — about 25 seconds each.',
+    ],
     [
       'Counting: the number of sides, or of dots, matches or differs by a fixed amount.',
       'Shading: the inner and outer shapes are shaded alike, or one is always black, white, grey or striped.',
@@ -38,7 +41,10 @@ export const LESSONS: readonly Lesson[] = [
   ),
   lesson(
     'FM',
-    ['The figures sit in a grid with one space missing. Find how they change along the rows and down the columns, then choose the figure that completes the grid.'],
+    [
+      'The figures sit in a 2×2 or 3×3 grid with one space missing. Find how they change along the rows and down the columns, then choose the figure from five options that completes the grid.',
+      'In the test there are 24 questions in 10 minutes — about 25 seconds each.',
+    ],
     [
       'Shape, shading or the number of shapes stays the same along a row, or down a column.',
       'Each row holds the same three shapes, shadings or counts in a different order.',
@@ -54,10 +60,13 @@ export const LESSONS: readonly Lesson[] = [
   ),
   lesson(
     'VC',
-    ['Three words belong to one group. Choose the word that belongs to the same group.'],
+    [
+      'Three words belong to one group. Choose the one word out of five that belongs to the same group.',
+      'In the test there are 24 questions in 8 minutes — about 20 seconds each.',
+    ],
     [
       'Kinds of one thing, such as tools, birds or buildings.',
-      'Words with nearly the same meaning.',
+      'Words with nearly the same meaning, or verbs and adjectives describing a similar action or quality.',
       'A shared use or job.',
       'A shared feature, such as what something is made of or where it is found.',
     ],
@@ -69,7 +78,10 @@ export const LESSONS: readonly Lesson[] = [
   ),
   lesson(
     'VA',
-    ['The first two words are linked in some way. Find the word that is linked to the third word in the same way.'],
+    [
+      'The first two words are linked in some way. Find the word from five options that is linked to the third word in the same way.',
+      'In the test there are 24 questions in 8 minutes — about 20 seconds each.',
+    ],
     [
       'Same or opposite meaning.',
       'A stronger or weaker degree of the same thing.',
@@ -86,7 +98,10 @@ export const LESSONS: readonly Lesson[] = [
   ),
   lesson(
     'NA',
-    ['Two pairs of numbers follow the same rule. Apply that rule to the third number.'],
+    [
+      'Two pairs of numbers follow the same rule. Apply that rule to the third number and choose the matching answer from five options.',
+      'In the test there are 18 questions in 10 minutes — about 33 seconds each. Rough paper is allowed.',
+    ],
     [
       'Multiply or divide, then add or subtract.',
       'Add or subtract first, then multiply.',
@@ -101,7 +116,10 @@ export const LESSONS: readonly Lesson[] = [
   ),
   lesson(
     'NS',
-    ['The numbers follow a pattern. Find the missing number.'],
+    [
+      'The numbers follow a pattern. Find the missing number from five options.',
+      'In the test there are 18 questions in 8 minutes — about 27 seconds each. Rough paper is allowed.',
+    ],
     [
       'The gap between numbers grows or doubles each time.',
       'Two operations take turns.',
@@ -119,8 +137,8 @@ export const LESSONS: readonly Lesson[] = [
   lesson(
     'FA',
     [
-      'A square sheet of paper is folded, then holes are punched through all the layers. Choose how it looks when unfolded.',
-      'Read the folding drawing first, then the drawing that shows the punched holes.',
+      'A square sheet of paper is folded, then holes are punched through all the layers. Choose from five options how it looks when unfolded.',
+      'Read the folding drawings first, then the drawing that shows the punched holes. In the test there are 18 questions in 9 minutes — about 30 seconds each.',
     ],
     [
       'Each unfold mirrors every hole across the crease.',
@@ -136,7 +154,10 @@ export const LESSONS: readonly Lesson[] = [
   ),
   lesson(
     'FR',
-    ['One small shape is hidden in one of five line drawings. Find the drawing that contains it, the same size and the same way up.'],
+    [
+      'One small shape is hidden in one of five line drawings. Find the drawing that contains it, the same size and the same way up.',
+      'In the test there are 18 questions in 9 minutes — about 30 seconds each.',
+    ],
     [
       'The shape is never turned, flipped or resized.',
       'Its sides may be part of longer lines in the drawing.',
