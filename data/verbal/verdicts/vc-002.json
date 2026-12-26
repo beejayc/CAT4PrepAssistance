@@ -1,0 +1,130 @@
+[
+ {
+  "ref": "q001",
+  "answer": "oversight",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q002",
+  "answer": "candela",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q003",
+  "answer": "hamate",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q004",
+  "answer": "harvestman",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q005",
+  "answer": "shawm",
+  "alsoDefensible": [
+   "clarinet"
+  ]
+ },
+ {
+  "ref": "q006",
+  "answer": "covert",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q007",
+  "answer": "excoriate",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q008",
+  "answer": "unstinting",
+  "alsoDefensible": [
+   "magnanimous"
+  ]
+ },
+ {
+  "ref": "q009",
+  "answer": "solder",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q010",
+  "answer": "fledgling",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q011",
+  "answer": "pineal",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q012",
+  "answer": "gneiss",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q013",
+  "answer": "schooner",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q014",
+  "answer": "triolet",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q015",
+  "answer": "synecdoche",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q016",
+  "answer": "evanescent",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q017",
+  "answer": "arsenic",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q018",
+  "answer": "aubergine",
+  "alsoDefensible": [
+   "fig"
+  ]
+ },
+ {
+  "ref": "q019",
+  "answer": "palliate",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q020",
+  "answer": "liverwort",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q021",
+  "answer": "moraine",
+  "alsoDefensible": [
+   "fjord"
+  ]
+ },
+ {
+  "ref": "q022",
+  "answer": "nautilus",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q023",
+  "answer": "ichthyology",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q024",
+  "answer": "grave",
+  "alsoDefensible": []
+ }
+]

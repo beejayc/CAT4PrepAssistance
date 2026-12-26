@@ -1,0 +1,458 @@
+[
+ {
+  "id": "vc002-01",
+  "subtest": "VC",
+  "difficulty": 1,
+  "relationship": "metamorphic-rock",
+  "words": [
+   "slate",
+   "marble",
+   "quartzite"
+  ],
+  "answer": "gneiss",
+  "distractors": [
+   "granite",
+   "basalt",
+   "limestone",
+   "sandstone"
+  ],
+  "explanation": "All are metamorphic rocks, changed by heat or pressure, as gneiss is. Granite and basalt are igneous, while limestone and sandstone are sedimentary."
+ },
+ {
+  "id": "vc002-02",
+  "subtest": "VC",
+  "difficulty": 1,
+  "relationship": "arachnid",
+  "words": [
+   "scorpion",
+   "tick",
+   "mite"
+  ],
+  "answer": "harvestman",
+  "distractors": [
+   "centipede",
+   "woodlouse",
+   "millipede",
+   "earwig"
+  ],
+  "explanation": "All are arachnids, and so is the eight-legged harvestman. Centipedes and millipedes are myriapods, a woodlouse is a crustacean and an earwig is an insect."
+ },
+ {
+  "id": "vc002-03",
+  "subtest": "VC",
+  "difficulty": 1,
+  "relationship": "cephalopod",
+  "words": [
+   "squid",
+   "cuttlefish",
+   "octopus"
+  ],
+  "answer": "nautilus",
+  "distractors": [
+   "oyster",
+   "limpet",
+   "jellyfish",
+   "sea slug"
+  ],
+  "explanation": "All are cephalopods, molluscs with arms around the head, like the nautilus. Oysters, limpets and sea slugs are other kinds of mollusc, and a jellyfish is not a mollusc."
+ },
+ {
+  "id": "vc002-04",
+  "subtest": "VC",
+  "difficulty": 1,
+  "relationship": "study-of-animal-group",
+  "words": [
+   "entomology",
+   "ornithology",
+   "herpetology"
+  ],
+  "answer": "ichthyology",
+  "distractors": [
+   "ecology",
+   "etymology",
+   "palaeontology",
+   "botany"
+  ],
+  "explanation": "Each is the study of a particular group of animals: insects, birds, reptiles and amphibians, and, for ichthyology, fish. Ecology and palaeontology are not limited to one animal group, botany concerns plants and etymology concerns word origins."
+ },
+ {
+  "id": "vc002-05",
+  "subtest": "VC",
+  "difficulty": 1,
+  "relationship": "alloy",
+  "words": [
+   "brass",
+   "bronze",
+   "pewter"
+  ],
+  "answer": "solder",
+  "distractors": [
+   "zinc",
+   "tungsten",
+   "platinum",
+   "graphite"
+  ],
+  "explanation": "All are alloys, mixtures containing metals, as solder is. Zinc, tungsten and platinum are pure elements, and graphite is a form of carbon."
+ },
+ {
+  "id": "vc002-06",
+  "subtest": "VC",
+  "difficulty": 1,
+  "relationship": "short-lived",
+  "words": [
+   "ephemeral",
+   "transient",
+   "fleeting"
+  ],
+  "answer": "evanescent",
+  "distractors": [
+   "perennial",
+   "sporadic",
+   "intermittent",
+   "imminent"
+  ],
+  "explanation": "All describe something that lasts only a short time, as evanescent does. Sporadic and intermittent mean happening now and then, perennial means long-lasting and imminent means about to happen."
+ },
+ {
+  "id": "vc002-07",
+  "subtest": "VC",
+  "difficulty": 1,
+  "relationship": "done-in-secret",
+  "words": [
+   "furtive",
+   "surreptitious",
+   "clandestine"
+  ],
+  "answer": "covert",
+  "distractors": [
+   "overt",
+   "illicit",
+   "reclusive",
+   "ambiguous"
+  ],
+  "explanation": "All describe something done secretly, which is what covert means. Illicit means forbidden, whether or not it is hidden, and reclusive means avoiding company."
+ },
+ {
+  "id": "vc002-08",
+  "subtest": "VC",
+  "difficulty": 2,
+  "relationship": "hormone-gland",
+  "words": [
+   "thyroid",
+   "pituitary",
+   "adrenal"
+  ],
+  "answer": "pineal",
+  "distractors": [
+   "salivary",
+   "lacrimal",
+   "sweat",
+   "sebaceous"
+  ],
+  "explanation": "All are glands that release hormones into the blood, as the pineal gland does. Salivary, tear (lacrimal), sweat and oil (sebaceous) glands release their substances through ducts or onto surfaces."
+ },
+ {
+  "id": "vc002-09",
+  "subtest": "VC",
+  "difficulty": 2,
+  "relationship": "formed-by-deposition",
+  "words": [
+   "delta",
+   "spit",
+   "tombolo"
+  ],
+  "answer": "moraine",
+  "distractors": [
+   "fjord",
+   "arête",
+   "gorge",
+   "corrie"
+  ],
+  "explanation": "All are landforms built up from deposited material, as a moraine is from debris left by a glacier. Fjords, arêtes, gorges and corries are carved out by erosion."
+ },
+ {
+  "id": "vc002-10",
+  "subtest": "VC",
+  "difficulty": 2,
+  "relationship": "fixed-verse-form",
+  "words": [
+   "villanelle",
+   "sestina",
+   "rondeau"
+  ],
+  "answer": "triolet",
+  "distractors": [
+   "stanza",
+   "refrain",
+   "rhyme",
+   "sonata"
+  ],
+  "explanation": "All are poetic forms with fixed rules of structure, like the eight-line triolet. A stanza, refrain or rhyme is only a feature of a poem, and a sonata is a musical form."
+ },
+ {
+  "id": "vc002-11",
+  "subtest": "VC",
+  "difficulty": 2,
+  "relationship": "ease-without-curing",
+  "words": [
+   "mitigate",
+   "alleviate",
+   "assuage"
+  ],
+  "answer": "palliate",
+  "distractors": [
+   "eradicate",
+   "aggravate",
+   "prevent",
+   "condone"
+  ],
+  "explanation": "All mean to make something bad less severe, as palliate does. Eradicating or preventing removes the problem altogether, aggravating worsens it and condoning accepts it."
+ },
+ {
+  "id": "vc002-12",
+  "subtest": "VC",
+  "difficulty": 2,
+  "relationship": "giving-generously",
+  "words": [
+   "munificent",
+   "bounteous",
+   "lavish"
+  ],
+  "answer": "unstinting",
+  "distractors": [
+   "affluent",
+   "prosperous",
+   "magnanimous",
+   "thrifty"
+  ],
+  "explanation": "All can describe giving in great quantity, as unstinting does. Affluent and prosperous describe having wealth, magnanimous means generous in forgiving and thrifty means careful with money."
+ },
+ {
+  "id": "vc002-13",
+  "subtest": "VC",
+  "difficulty": 2,
+  "relationship": "botanical-berry",
+  "words": [
+   "banana",
+   "tomato",
+   "kiwi fruit"
+  ],
+  "answer": "aubergine",
+  "distractors": [
+   "strawberry",
+   "raspberry",
+   "cherry",
+   "fig"
+  ],
+  "explanation": "All are berries in the botanical sense, fleshy fruits from a single ovary with seeds inside, as an aubergine is. A raspberry is a cluster of tiny fruits, a cherry has a stone, and strawberries and figs develop from other parts of the flower or many flowers."
+ },
+ {
+  "id": "vc002-14",
+  "subtest": "VC",
+  "difficulty": 2,
+  "relationship": "reproduces-by-spores",
+  "words": [
+   "fern",
+   "moss",
+   "horsetail"
+  ],
+  "answer": "liverwort",
+  "distractors": [
+   "cycad",
+   "conifer",
+   "orchid",
+   "duckweed"
+  ],
+  "explanation": "All are plants that spread by spores and never produce seeds, like the liverwort. Cycads, conifers, orchids and duckweed are all seed plants."
+ },
+ {
+  "id": "vc002-15",
+  "subtest": "VC",
+  "difficulty": 2,
+  "relationship": "figure-of-speech",
+  "words": [
+   "hyperbole",
+   "oxymoron",
+   "litotes"
+  ],
+  "answer": "synecdoche",
+  "distractors": [
+   "synonym",
+   "syntax",
+   "stanza",
+   "syllable"
+  ],
+  "explanation": "All are figures of speech, as is synecdoche, where a part stands for the whole. The other options are language terms but not figures of speech."
+ },
+ {
+  "id": "vc002-16",
+  "subtest": "VC",
+  "difficulty": 2,
+  "relationship": "rebuke-severely",
+  "words": [
+   "berate",
+   "castigate",
+   "upbraid"
+  ],
+  "answer": "excoriate",
+  "distractors": [
+   "deride",
+   "accuse",
+   "lament",
+   "exonerate"
+  ],
+  "explanation": "All mean to criticise or scold very harshly, as excoriate does. To deride is to mock, to accuse is only to charge someone with a fault and to exonerate is to clear them of blame."
+ },
+ {
+  "id": "vc002-17",
+  "subtest": "VC",
+  "difficulty": 2,
+  "relationship": "beginner",
+  "words": [
+   "novice",
+   "neophyte",
+   "tyro"
+  ],
+  "answer": "fledgling",
+  "distractors": [
+   "veteran",
+   "prodigy",
+   "mentor",
+   "pundit"
+  ],
+  "explanation": "All are words for someone new to an activity, as a fledgling is. A prodigy is exceptionally gifted, while veterans, mentors and pundits are experienced."
+ },
+ {
+  "id": "vc002-18",
+  "subtest": "VC",
+  "difficulty": 2,
+  "relationship": "double-reed-instrument",
+  "words": [
+   "oboe",
+   "bassoon",
+   "cor anglais"
+  ],
+  "answer": "shawm",
+  "distractors": [
+   "clarinet",
+   "saxophone",
+   "flute",
+   "recorder"
+  ],
+  "explanation": "All are woodwind instruments played with a double reed, as the shawm is. Clarinets and saxophones use a single reed, and flutes and recorders have none."
+ },
+ {
+  "id": "vc002-19",
+  "subtest": "VC",
+  "difficulty": 3,
+  "relationship": "metalloid",
+  "words": [
+   "boron",
+   "silicon",
+   "germanium"
+  ],
+  "answer": "arsenic",
+  "distractors": [
+   "phosphorus",
+   "sulphur",
+   "tin",
+   "lead"
+  ],
+  "explanation": "All are metalloids, elements with properties between those of metals and non-metals, as arsenic is. Phosphorus and sulphur are non-metals, and tin and lead are classed as metals."
+ },
+ {
+  "id": "vc002-20",
+  "subtest": "VC",
+  "difficulty": 3,
+  "relationship": "wrist-bone",
+  "words": [
+   "scaphoid",
+   "lunate",
+   "capitate"
+  ],
+  "answer": "hamate",
+  "distractors": [
+   "talus",
+   "cuboid",
+   "calcaneus",
+   "sternum"
+  ],
+  "explanation": "All are bones of the wrist, as the hamate is. The talus, cuboid and calcaneus are in the ankle and foot, and the sternum is the breastbone."
+ },
+ {
+  "id": "vc002-21",
+  "subtest": "VC",
+  "difficulty": 3,
+  "relationship": "two-masted-vessel",
+  "words": [
+   "brig",
+   "ketch",
+   "yawl"
+  ],
+  "answer": "schooner",
+  "distractors": [
+   "sloop",
+   "cutter",
+   "catboat",
+   "barque"
+  ],
+  "explanation": "All are sailing vessels usually rigged with two masts, as a schooner classically is. Sloops, cutters and catboats have one mast, and a barque has at least three."
+ },
+ {
+  "id": "vc002-22",
+  "subtest": "VC",
+  "difficulty": 3,
+  "relationship": "si-base-unit",
+  "words": [
+   "kelvin",
+   "ampere",
+   "mole"
+  ],
+  "answer": "candela",
+  "distractors": [
+   "newton",
+   "volt",
+   "joule",
+   "litre"
+  ],
+  "explanation": "All are SI base units, as is the candela, which measures luminous intensity. Newtons, volts and joules are derived units, and the litre is not a base unit."
+ },
+ {
+  "id": "vc002-23",
+  "subtest": "VC",
+  "difficulty": 3,
+  "relationship": "slow-tempo-marking",
+  "words": [
+   "adagio",
+   "largo",
+   "lento"
+  ],
+  "answer": "grave",
+  "distractors": [
+   "allegro",
+   "vivace",
+   "forte",
+   "legato"
+  ],
+  "explanation": "All are Italian musical markings for a slow speed, as grave is. Allegro and vivace are fast, forte means loud and legato means played smoothly."
+ },
+ {
+  "id": "vc002-24",
+  "subtest": "VC",
+  "difficulty": 3,
+  "relationship": "opposite-meanings",
+  "words": [
+   "sanction",
+   "cleave",
+   "dust"
+  ],
+  "answer": "oversight",
+  "distractors": [
+   "permit",
+   "split",
+   "polish",
+   "neglect"
+  ],
+  "explanation": "Each word can carry two roughly opposite meanings, and oversight can mean careful supervision or a failure to notice. The other options each point in only one direction."
+ }
+]

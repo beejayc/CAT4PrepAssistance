@@ -1,0 +1,458 @@
+[
+  {
+    "id": "va002-01",
+    "subtest": "VA",
+    "difficulty": 1,
+    "relationship": "detects-quantity",
+    "words": [
+      "barometer",
+      "pressure",
+      "hygrometer"
+    ],
+    "answer": "humidity",
+    "distractors": [
+      "rainfall",
+      "temperature",
+      "evaporation",
+      "water"
+    ],
+    "explanation": "A barometer measures air pressure. A hygrometer measures humidity."
+  },
+  {
+    "id": "va002-02",
+    "subtest": "VA",
+    "difficulty": 1,
+    "relationship": "collection-of",
+    "words": [
+      "galaxy",
+      "star",
+      "thesaurus"
+    ],
+    "answer": "synonym",
+    "distractors": [
+      "definition",
+      "dictionary",
+      "grammar",
+      "spelling"
+    ],
+    "explanation": "A galaxy is a vast collection of stars. A thesaurus is a collection of synonyms."
+  },
+  {
+    "id": "va002-03",
+    "subtest": "VA",
+    "difficulty": 1,
+    "relationship": "specialist-subject",
+    "words": [
+      "horologist",
+      "clock",
+      "cryptographer"
+    ],
+    "answer": "code",
+    "distractors": [
+      "puzzle",
+      "spy",
+      "computer",
+      "tomb"
+    ],
+    "explanation": "A horologist is an expert in clocks. A cryptographer is an expert in codes."
+  },
+  {
+    "id": "va002-04",
+    "subtest": "VA",
+    "difficulty": 1,
+    "relationship": "specialist-body-part",
+    "words": [
+      "ophthalmologist",
+      "eye",
+      "dermatologist"
+    ],
+    "answer": "skin",
+    "distractors": [
+      "rash",
+      "nerve",
+      "bone",
+      "blood"
+    ],
+    "explanation": "An ophthalmologist is a doctor who specialises in the eye. A dermatologist is one who specialises in the skin."
+  },
+  {
+    "id": "va002-05",
+    "subtest": "VA",
+    "difficulty": 1,
+    "relationship": "severe-shortage-of",
+    "words": [
+      "drought",
+      "rain",
+      "famine"
+    ],
+    "answer": "food",
+    "distractors": [
+      "hunger",
+      "poverty",
+      "disease",
+      "soil"
+    ],
+    "explanation": "A drought is a severe shortage of rain. A famine is a severe shortage of food."
+  },
+  {
+    "id": "va002-06",
+    "subtest": "VA",
+    "difficulty": 1,
+    "relationship": "quality-in-excess",
+    "words": [
+      "thrifty",
+      "miserly",
+      "confident"
+    ],
+    "answer": "arrogant",
+    "distractors": [
+      "certain",
+      "shy",
+      "cheerful",
+      "brave"
+    ],
+    "explanation": "Someone who is thrifty to an unpleasant excess is miserly. Someone who is confident to an unpleasant excess is arrogant."
+  },
+  {
+    "id": "va002-07",
+    "subtest": "VA",
+    "difficulty": 1,
+    "relationship": "verb-reduces-quantity",
+    "words": [
+      "decelerate",
+      "speed",
+      "muffle"
+    ],
+    "answer": "loudness",
+    "distractors": [
+      "silence",
+      "ear",
+      "echo",
+      "pitch"
+    ],
+    "explanation": "To decelerate something is to reduce its speed. To muffle something is to reduce its loudness."
+  },
+  {
+    "id": "va002-08",
+    "subtest": "VA",
+    "difficulty": 2,
+    "relationship": "detects-quantity",
+    "words": [
+      "seismograph",
+      "earthquake",
+      "Geiger counter"
+    ],
+    "answer": "radiation",
+    "distractors": [
+      "uranium",
+      "electricity",
+      "explosion",
+      "magnetism"
+    ],
+    "explanation": "A seismograph detects and records earthquakes. A Geiger counter detects and records radiation."
+  },
+  {
+    "id": "va002-09",
+    "subtest": "VA",
+    "difficulty": 2,
+    "relationship": "maker-product",
+    "words": [
+      "cooper",
+      "barrel",
+      "chandler"
+    ],
+    "answer": "candle",
+    "distractors": [
+      "wax",
+      "wick",
+      "flame",
+      "chandelier"
+    ],
+    "explanation": "A cooper is a person who makes barrels. A chandler is a person who makes candles."
+  },
+  {
+    "id": "va002-10",
+    "subtest": "VA",
+    "difficulty": 2,
+    "relationship": "collector-object",
+    "words": [
+      "philatelist",
+      "stamp",
+      "numismatist"
+    ],
+    "answer": "coin",
+    "distractors": [
+      "number",
+      "antique",
+      "jewel",
+      "bank"
+    ],
+    "explanation": "A philatelist collects and studies stamps. A numismatist collects and studies coins."
+  },
+  {
+    "id": "va002-11",
+    "subtest": "VA",
+    "difficulty": 2,
+    "relationship": "producer-product",
+    "words": [
+      "tanner",
+      "leather",
+      "vintner"
+    ],
+    "answer": "wine",
+    "distractors": [
+      "grape",
+      "vineyard",
+      "cellar",
+      "barrel"
+    ],
+    "explanation": "A tanner's trade produces leather. A vintner's trade produces wine."
+  },
+  {
+    "id": "va002-12",
+    "subtest": "VA",
+    "difficulty": 2,
+    "relationship": "stronger-degree",
+    "words": [
+      "dislike",
+      "loathe",
+      "admire"
+    ],
+    "answer": "revere",
+    "distractors": [
+      "respect",
+      "envy",
+      "imitate",
+      "praise"
+    ],
+    "explanation": "To loathe is to dislike very intensely. To revere is to admire very intensely."
+  },
+  {
+    "id": "va002-13",
+    "subtest": "VA",
+    "difficulty": 2,
+    "relationship": "section-of-work",
+    "words": [
+      "stanza",
+      "poem",
+      "movement"
+    ],
+    "answer": "symphony",
+    "distractors": [
+      "orchestra",
+      "conductor",
+      "concert",
+      "dance"
+    ],
+    "explanation": "A stanza is one of the main sections of a poem. A movement is one of the main sections of a symphony."
+  },
+  {
+    "id": "va002-14",
+    "subtest": "VA",
+    "difficulty": 2,
+    "relationship": "adjective-lacks",
+    "words": [
+      "insipid",
+      "flavour",
+      "monotonous"
+    ],
+    "answer": "variety",
+    "distractors": [
+      "boredom",
+      "repetition",
+      "sound",
+      "length"
+    ],
+    "explanation": "Something insipid lacks flavour. Something monotonous lacks variety."
+  },
+  {
+    "id": "va002-15",
+    "subtest": "VA",
+    "difficulty": 2,
+    "relationship": "does-not-let-through",
+    "words": [
+      "opaque",
+      "light",
+      "impermeable"
+    ],
+    "answer": "water",
+    "distractors": [
+      "rubber",
+      "soil",
+      "umbrella",
+      "drought"
+    ],
+    "explanation": "An opaque material does not let light pass through. An impermeable material does not let water pass through."
+  },
+  {
+    "id": "va002-16",
+    "subtest": "VA",
+    "difficulty": 2,
+    "relationship": "opening-and-closing",
+    "words": [
+      "prologue",
+      "epilogue",
+      "overture"
+    ],
+    "answer": "finale",
+    "distractors": [
+      "interval",
+      "orchestra",
+      "opera",
+      "rehearsal"
+    ],
+    "explanation": "A prologue opens a work and an epilogue closes it. An overture opens a musical work and a finale closes it."
+  },
+  {
+    "id": "va002-17",
+    "subtest": "VA",
+    "difficulty": 2,
+    "relationship": "unit-of-material",
+    "words": [
+      "ream",
+      "paper",
+      "skein"
+    ],
+    "answer": "yarn",
+    "distractors": [
+      "loom",
+      "needle",
+      "sheep",
+      "fabric"
+    ],
+    "explanation": "A ream is a set quantity of paper. A skein is a coiled length of yarn."
+  },
+  {
+    "id": "va002-18",
+    "subtest": "VA",
+    "difficulty": 2,
+    "relationship": "verb-puts-into",
+    "words": [
+      "incarcerate",
+      "prison",
+      "inter"
+    ],
+    "answer": "grave",
+    "distractors": [
+      "funeral",
+      "mourner",
+      "ashes",
+      "headstone"
+    ],
+    "explanation": "To incarcerate someone is to put them in a prison. To inter someone is to put them in a grave."
+  },
+  {
+    "id": "va002-19",
+    "subtest": "VA",
+    "difficulty": 3,
+    "relationship": "medicine-relieves",
+    "words": [
+      "analgesic",
+      "pain",
+      "antipyretic"
+    ],
+    "answer": "fever",
+    "distractors": [
+      "infection",
+      "thermometer",
+      "cough",
+      "swelling"
+    ],
+    "explanation": "An analgesic is a medicine that relieves pain. An antipyretic is a medicine that reduces fever."
+  },
+  {
+    "id": "va002-20",
+    "subtest": "VA",
+    "difficulty": 3,
+    "relationship": "craftsperson-works-on",
+    "words": [
+      "lapidary",
+      "gemstone",
+      "farrier"
+    ],
+    "answer": "horseshoe",
+    "distractors": [
+      "saddle",
+      "stable",
+      "anvil",
+      "hay"
+    ],
+    "explanation": "A lapidary's craft is shaping and setting gemstones. A farrier's craft is shaping and fitting horseshoes."
+  },
+  {
+    "id": "va002-21",
+    "subtest": "VA",
+    "difficulty": 3,
+    "relationship": "maker-product",
+    "words": [
+      "fletcher",
+      "arrow",
+      "wainwright"
+    ],
+    "answer": "wagon",
+    "distractors": [
+      "horse",
+      "cargo",
+      "harness",
+      "road"
+    ],
+    "explanation": "A fletcher makes arrows. A wainwright makes wagons."
+  },
+  {
+    "id": "va002-22",
+    "subtest": "VA",
+    "difficulty": 3,
+    "relationship": "adult-young",
+    "words": [
+      "swan",
+      "cygnet",
+      "hare"
+    ],
+    "answer": "leveret",
+    "distractors": [
+      "form",
+      "warren",
+      "rabbit",
+      "cub"
+    ],
+    "explanation": "A young swan is called a cygnet. A young hare is called a leveret."
+  },
+  {
+    "id": "va002-23",
+    "subtest": "VA",
+    "difficulty": 3,
+    "relationship": "quality-in-excess",
+    "words": [
+      "frugal",
+      "miserly",
+      "cautious"
+    ],
+    "answer": "timid",
+    "distractors": [
+      "careful",
+      "wary",
+      "prudent",
+      "reckless"
+    ],
+    "explanation": "Being frugal to a fault is being miserly. Being cautious to a fault is being timid."
+  },
+  {
+    "id": "va002-24",
+    "subtest": "VA",
+    "difficulty": 3,
+    "relationship": "verb-relieves-feeling",
+    "words": [
+      "quench",
+      "thirst",
+      "allay"
+    ],
+    "answer": "suspicion",
+    "distractors": [
+      "danger",
+      "courage",
+      "warning",
+      "ally"
+    ],
+    "explanation": "To quench a thirst is to satisfy it and so make it go away. To allay a suspicion is to calm it and so make it go away."
+  }
+]
