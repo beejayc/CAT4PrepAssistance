@@ -16,7 +16,8 @@
    "limestone",
    "sandstone"
   ],
-  "explanation": "All are metamorphic rocks, changed by heat or pressure, as gneiss is. Granite and basalt are igneous, while limestone and sandstone are sedimentary."
+  "explanation": "All are metamorphic rocks, changed by heat or pressure, as gneiss is. Granite and basalt are igneous, while limestone and sandstone are sedimentary.",
+  "domain": "science"
  },
  {
   "id": "vc002-02",
@@ -35,7 +36,8 @@
    "millipede",
    "earwig"
   ],
-  "explanation": "All are arachnids, and so is the eight-legged harvestman. Centipedes and millipedes are myriapods, a woodlouse is a crustacean and an earwig is an insect."
+  "explanation": "All are arachnids, and so is the eight-legged harvestman. Centipedes and millipedes are myriapods, a woodlouse is a crustacean and an earwig is an insect.",
+  "domain": "science"
  },
  {
   "id": "vc002-03",
@@ -54,7 +56,8 @@
    "jellyfish",
    "sea slug"
   ],
-  "explanation": "All are cephalopods, molluscs with arms around the head, like the nautilus. Oysters, limpets and sea slugs are other kinds of mollusc, and a jellyfish is not a mollusc."
+  "explanation": "All are cephalopods, molluscs with arms around the head, like the nautilus. Oysters, limpets and sea slugs are other kinds of mollusc, and a jellyfish is not a mollusc.",
+  "domain": "science"
  },
  {
   "id": "vc002-04",
@@ -73,7 +76,8 @@
    "palaeontology",
    "botany"
   ],
-  "explanation": "Each is the study of a particular group of animals: insects, birds, reptiles and amphibians, and, for ichthyology, fish. Ecology and palaeontology are not limited to one animal group, botany concerns plants and etymology concerns word origins."
+  "explanation": "Each is the study of a particular group of animals: insects, birds, reptiles and amphibians, and, for ichthyology, fish. Ecology and palaeontology are not limited to one animal group, botany concerns plants and etymology concerns word origins.",
+  "domain": "science"
  },
  {
   "id": "vc002-05",
@@ -92,7 +96,8 @@
    "platinum",
    "graphite"
   ],
-  "explanation": "All are alloys, mixtures containing metals, as solder is. Zinc, tungsten and platinum are pure elements, and graphite is a form of carbon."
+  "explanation": "All are alloys, mixtures containing metals, as solder is. Zinc, tungsten and platinum are pure elements, and graphite is a form of carbon.",
+  "domain": "science"
  },
  {
   "id": "vc002-06",
@@ -149,7 +154,8 @@
    "sweat",
    "sebaceous"
   ],
-  "explanation": "All are glands that release hormones into the blood, as the pineal gland does. Salivary, tear (lacrimal), sweat and oil (sebaceous) glands release their substances through ducts or onto surfaces."
+  "explanation": "All are glands that release hormones into the blood, as the pineal gland does. Salivary, tear (lacrimal), sweat and oil (sebaceous) glands release their substances through ducts or onto surfaces.",
+  "domain": "science"
  },
  {
   "id": "vc002-09",
@@ -164,11 +170,12 @@
   "answer": "moraine",
   "distractors": [
    "fjord",
-   "arête",
+   "ar\u00eate",
    "gorge",
    "corrie"
   ],
-  "explanation": "All are landforms built up from deposited material, as a moraine is from debris left by a glacier. Fjords, arêtes, gorges and corries are carved out by erosion."
+  "explanation": "All are landforms built up from deposited material, as a moraine is from debris left by a glacier. Fjords, ar\u00eates, gorges and corries are carved out by erosion.",
+  "domain": "science"
  },
  {
   "id": "vc002-10",
@@ -244,7 +251,8 @@
    "cherry",
    "fig"
   ],
-  "explanation": "All are berries in the botanical sense, fleshy fruits from a single ovary with seeds inside, as an aubergine is. A raspberry is a cluster of tiny fruits, a cherry has a stone, and strawberries and figs develop from other parts of the flower or many flowers."
+  "explanation": "All are berries in the botanical sense, fleshy fruits from a single ovary with seeds inside, as an aubergine is. A raspberry is a cluster of tiny fruits, a cherry has a stone, and strawberries and figs develop from other parts of the flower or many flowers.",
+  "domain": "science"
  },
  {
   "id": "vc002-14",
@@ -263,7 +271,8 @@
    "orchid",
    "duckweed"
   ],
-  "explanation": "All are plants that spread by spores and never produce seeds, like the liverwort. Cycads, conifers, orchids and duckweed are all seed plants."
+  "explanation": "All are plants that spread by spores and never produce seeds, like the liverwort. Cycads, conifers, orchids and duckweed are all seed plants.",
+  "domain": "science"
  },
  {
   "id": "vc002-15",
@@ -339,7 +348,8 @@
    "flute",
    "recorder"
   ],
-  "explanation": "All are woodwind instruments played with a double reed, as the shawm is. Clarinets and saxophones use a single reed, and flutes and recorders have none."
+  "explanation": "All are woodwind instruments played with a double reed, as the shawm is. Clarinets and saxophones use a single reed, and flutes and recorders have none.",
+  "domain": "science"
  },
  {
   "id": "vc002-19",
@@ -358,7 +368,8 @@
    "tin",
    "lead"
   ],
-  "explanation": "All are metalloids, elements with properties between those of metals and non-metals, as arsenic is. Phosphorus and sulphur are non-metals, and tin and lead are classed as metals."
+  "explanation": "All are metalloids, elements with properties between those of metals and non-metals, as arsenic is. Phosphorus and sulphur are non-metals, and tin and lead are classed as metals.",
+  "domain": "science"
  },
  {
   "id": "vc002-20",
@@ -377,7 +388,8 @@
    "calcaneus",
    "sternum"
   ],
-  "explanation": "All are bones of the wrist, as the hamate is. The talus, cuboid and calcaneus are in the ankle and foot, and the sternum is the breastbone."
+  "explanation": "All are bones of the wrist, as the hamate is. The talus, cuboid and calcaneus are in the ankle and foot, and the sternum is the breastbone.",
+  "domain": "science"
  },
  {
   "id": "vc002-21",

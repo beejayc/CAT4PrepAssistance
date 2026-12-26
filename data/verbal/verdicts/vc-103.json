@@ -1,0 +1,458 @@
+[
+ {
+  "ref": "q001",
+  "answer": "mohair",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q002",
+  "answer": "clinometer",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q003",
+  "answer": "serenade",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q004",
+  "answer": "cabinetmaker",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q005",
+  "answer": "clavichord",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q006",
+  "answer": "tallboy",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q007",
+  "answer": "sheath",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q008",
+  "answer": "andante",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q009",
+  "answer": "legwarmer",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q010",
+  "answer": "barn",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q011",
+  "answer": "greave",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q012",
+  "answer": "bib",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q013",
+  "answer": "battlement",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q014",
+  "answer": "coffee pot",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q015",
+  "answer": "double bass",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q016",
+  "answer": "soufflé",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q017",
+  "answer": "toggle",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q018",
+  "answer": "encyclopaedia",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q019",
+  "answer": "pickaxe",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q020",
+  "answer": "weighbridge",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q021",
+  "answer": "vivarium",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q022",
+  "answer": "drying",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q023",
+  "answer": "melodica",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q024",
+  "answer": "tankard",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q025",
+  "answer": "marimba",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q026",
+  "answer": "engraving",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q027",
+  "answer": "fanlight",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q028",
+  "answer": "kennel",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q029",
+  "answer": "cornet",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q030",
+  "answer": "futon",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q031",
+  "answer": "spyglass",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q032",
+  "answer": "crawl",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q033",
+  "answer": "ring",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q034",
+  "answer": "monorail",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q035",
+  "answer": "hang-glider",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q036",
+  "answer": "lift",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q037",
+  "answer": "squash",
+  "alsoDefensible": [
+   "volleyball"
+  ]
+ },
+ {
+  "ref": "q038",
+  "answer": "lintel",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q039",
+  "answer": "felting",
+  "alsoDefensible": [
+   "embroidery"
+  ]
+ },
+ {
+  "ref": "q040",
+  "answer": "tempera",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q041",
+  "answer": "paneer",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q042",
+  "answer": "linesman",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q043",
+  "answer": "linoleum",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q044",
+  "answer": "choux",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q045",
+  "answer": "slice",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q046",
+  "answer": "beacon",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q047",
+  "answer": "cart",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q048",
+  "answer": "karate",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q049",
+  "answer": "amphitheatre",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q050",
+  "answer": "barrel",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q051",
+  "answer": "water polo",
+  "alsoDefensible": [
+   "volleyball"
+  ]
+ },
+ {
+  "ref": "q052",
+  "answer": "pantile",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q053",
+  "answer": "nutcracker",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q054",
+  "answer": "marquetry",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q055",
+  "answer": "balaclava",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q056",
+  "answer": "pepper mill",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q057",
+  "answer": "dhow",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q058",
+  "answer": "diminuendo",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q059",
+  "answer": "hasp",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q060",
+  "answer": "embankment",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q061",
+  "answer": "croquet",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q062",
+  "answer": "muff",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q063",
+  "answer": "tiller",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q064",
+  "answer": "slate",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q065",
+  "answer": "collar",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q066",
+  "answer": "pedalo",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q067",
+  "answer": "effigy",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q068",
+  "answer": "pliers",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q069",
+  "answer": "porcelain",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q070",
+  "answer": "octet",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q071",
+  "answer": "cannelloni",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q072",
+  "answer": "metre stick",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q073",
+  "answer": "toboggan",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q074",
+  "answer": "marked candle",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q075",
+  "answer": "tannery",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q076",
+  "answer": "reins",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q077",
+  "answer": "hammer",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q078",
+  "answer": "seascape",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q079",
+  "answer": "saxophone",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q080",
+  "answer": "polonaise",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q081",
+  "answer": "safe",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q082",
+  "answer": "glover",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q083",
+  "answer": "chalk",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q084",
+  "answer": "slotted spoon",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q085",
+  "answer": "emery board",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q086",
+  "answer": "sheepshank",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q087",
+  "answer": "tobogganing",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q088",
+  "answer": "loveseat",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q089",
+  "answer": "engine shed",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q090",
+  "answer": "bivouac",
+  "alsoDefensible": []
+ }
+]

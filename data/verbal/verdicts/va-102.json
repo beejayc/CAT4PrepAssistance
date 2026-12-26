@@ -1,0 +1,460 @@
+[
+ {
+  "ref": "q001",
+  "answer": "goodwill",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q002",
+  "answer": "eat",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q003",
+  "answer": "crowd",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q004",
+  "answer": "close",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q005",
+  "answer": "disbelieve",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q006",
+  "answer": "flame",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q007",
+  "answer": "atrocious",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q008",
+  "answer": "sensation",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q009",
+  "answer": "search",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q010",
+  "answer": "walk",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q011",
+  "answer": "minuscule",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q012",
+  "answer": "shine",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q013",
+  "answer": "revere",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q014",
+  "answer": "read",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q015",
+  "answer": "frigid",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q016",
+  "answer": "enthral",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q017",
+  "answer": "fastidious",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q018",
+  "answer": "dash",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q019",
+  "answer": "cone",
+  "alsoDefensible": [
+   "sphere"
+  ]
+ },
+ {
+  "ref": "q020",
+  "answer": "suspicion",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q021",
+  "answer": "drink",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q022",
+  "answer": "cry",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q023",
+  "answer": "absent",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q024",
+  "answer": "search",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q025",
+  "answer": "deafening",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q026",
+  "answer": "depart",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q027",
+  "answer": "shove",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q028",
+  "answer": "hedge",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q029",
+  "answer": "end",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q030",
+  "answer": "implore",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q031",
+  "answer": "cliff",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q032",
+  "answer": "height",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q033",
+  "answer": "touch",
+  "alsoDefensible": [
+   "pound"
+  ]
+ },
+ {
+  "ref": "q034",
+  "answer": "doubt",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q035",
+  "answer": "drink",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q036",
+  "answer": "sharpness",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q037",
+  "answer": "rapture",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q038",
+  "answer": "hysterical",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q039",
+  "answer": "deluge",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q040",
+  "answer": "eat",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q041",
+  "answer": "tempest",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q042",
+  "answer": "crisis",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q043",
+  "answer": "story",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q044",
+  "answer": "brilliant",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q045",
+  "answer": "extol",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q046",
+  "answer": "incensed",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q047",
+  "answer": "subject",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q048",
+  "answer": "smile",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q049",
+  "answer": "drenched",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q050",
+  "answer": "think",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q051",
+  "answer": "lecture",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q052",
+  "answer": "ship",
+  "alsoDefensible": [
+   "voyage"
+  ]
+ },
+ {
+  "ref": "q053",
+  "answer": "fuel",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q054",
+  "answer": "putrid",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q055",
+  "answer": "yawn",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q056",
+  "answer": "fly",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q057",
+  "answer": "intensity",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q058",
+  "answer": "jubilant",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q059",
+  "answer": "speak",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q060",
+  "answer": "anger",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q061",
+  "answer": "ravenous",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q062",
+  "answer": "astounded",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q063",
+  "answer": "lustre",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q064",
+  "answer": "look",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q065",
+  "answer": "cry",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q066",
+  "answer": "obstruct",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q067",
+  "answer": "insist",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q068",
+  "answer": "lake",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q069",
+  "answer": "taste",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q070",
+  "answer": "arrogant",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q071",
+  "answer": "tread",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q072",
+  "answer": "climb",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q073",
+  "answer": "participate",
+  "alsoDefensible": [
+   "splash"
+  ]
+ },
+ {
+  "ref": "q074",
+  "answer": "wall",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q075",
+  "answer": "speak",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q076",
+  "answer": "vapour",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q077",
+  "answer": "size",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q078",
+  "answer": "thirst",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q079",
+  "answer": "downpour",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q080",
+  "answer": "troops",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q081",
+  "answer": "volume",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q082",
+  "answer": "timorous",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q083",
+  "answer": "walk",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q084",
+  "answer": "sound",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q085",
+  "answer": "service",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q086",
+  "answer": "freezing",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q087",
+  "answer": "draw",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q088",
+  "answer": "display",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q089",
+  "answer": "coerce",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q090",
+  "answer": "bawl",
+  "alsoDefensible": []
+ }
+]

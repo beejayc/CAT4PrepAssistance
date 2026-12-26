@@ -1,0 +1,460 @@
+[
+ {
+  "ref": "q001",
+  "answer": "drainage",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q002",
+  "answer": "pup",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q003",
+  "answer": "grief",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q004",
+  "answer": "sleep",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q005",
+  "answer": "caution",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q006",
+  "answer": "hearing-aid",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q007",
+  "answer": "disease",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q008",
+  "answer": "heat",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q009",
+  "answer": "blushing",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q010",
+  "answer": "money",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q011",
+  "answer": "wrong",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q012",
+  "answer": "weeding",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q013",
+  "answer": "erosion",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q014",
+  "answer": "wickedness",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q015",
+  "answer": "lamb",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q016",
+  "answer": "ticket",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q017",
+  "answer": "stretchiness",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q018",
+  "answer": "versatility",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q019",
+  "answer": "sinkhole",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q020",
+  "answer": "falling",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q021",
+  "answer": "eyas",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q022",
+  "answer": "flesh",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q023",
+  "answer": "security",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q024",
+  "answer": "air",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q025",
+  "answer": "success",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q026",
+  "answer": "employment",
+  "alsoDefensible": [
+   "wealth"
+  ]
+ },
+ {
+  "ref": "q027",
+  "answer": "fussiness",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q028",
+  "answer": "curiosity",
+  "alsoDefensible": [
+   "newness"
+  ]
+ },
+ {
+  "ref": "q029",
+  "answer": "skill",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q030",
+  "answer": "delay",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q031",
+  "answer": "stubbornness",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q032",
+  "answer": "gosling",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q033",
+  "answer": "mastery",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q034",
+  "answer": "joey",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q035",
+  "answer": "boasting",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q036",
+  "answer": "footnote",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q037",
+  "answer": "ending",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q038",
+  "answer": "sturdiness",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q039",
+  "answer": "rebirth",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q040",
+  "answer": "repair",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q041",
+  "answer": "teeth",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q042",
+  "answer": "belief",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q043",
+  "answer": "fry",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q044",
+  "answer": "politeness",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q045",
+  "answer": "maggot",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q046",
+  "answer": "bandage",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q047",
+  "answer": "lightness",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q048",
+  "answer": "wisdom",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q049",
+  "answer": "authority",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q050",
+  "answer": "transience",
+  "alsoDefensible": [
+   "patience"
+  ]
+ },
+ {
+  "ref": "q051",
+  "answer": "home",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q052",
+  "answer": "name",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q053",
+  "answer": "iron",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q054",
+  "answer": "clarification",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q055",
+  "answer": "rest",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q056",
+  "answer": "compromise",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q057",
+  "answer": "owlet",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q058",
+  "answer": "cub",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q059",
+  "answer": "scream",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q060",
+  "answer": "compassion",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q061",
+  "answer": "greed",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q062",
+  "answer": "iron",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q063",
+  "answer": "culture",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q064",
+  "answer": "pleasure",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q065",
+  "answer": "wash",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q066",
+  "answer": "cheerfulness",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q067",
+  "answer": "truce",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q068",
+  "answer": "decay",
+  "alsoDefensible": [
+   "ruin"
+  ]
+ },
+ {
+  "ref": "q069",
+  "answer": "light",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q070",
+  "answer": "cunning",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q071",
+  "answer": "expertise",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q072",
+  "answer": "diversion",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q073",
+  "answer": "love",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q074",
+  "answer": "elver",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q075",
+  "answer": "elucidation",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q076",
+  "answer": "flood",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q077",
+  "answer": "endurance",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q078",
+  "answer": "waste",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q079",
+  "answer": "extravagance",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q080",
+  "answer": "variety",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q081",
+  "answer": "response",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q082",
+  "answer": "suspicion",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q083",
+  "answer": "heater",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q084",
+  "answer": "truthfulness",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q085",
+  "answer": "delta",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q086",
+  "answer": "innocence",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q087",
+  "answer": "tadpole",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q088",
+  "answer": "food",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q089",
+  "answer": "brilliance",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q090",
+  "answer": "justice",
+  "alsoDefensible": []
+ }
+]

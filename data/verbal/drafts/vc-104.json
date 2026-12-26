@@ -1,0 +1,1802 @@
+[
+ {
+  "id": "vc104-01",
+  "subtest": "VC",
+  "difficulty": 1,
+  "relationship": "short-written-summary",
+  "domain": "language",
+  "words": [
+   "synopsis",
+   "abstract",
+   "precis"
+  ],
+  "answer": "summary",
+  "distractors": [
+   "preface",
+   "index",
+   "glossary",
+   "footnote"
+  ],
+  "explanation": "All are shortened accounts of a longer text. A preface introduces and an index or glossary lists items, but none condenses the whole."
+ },
+ {
+  "id": "vc104-02",
+  "subtest": "VC",
+  "difficulty": 2,
+  "relationship": "front-matter-of-book",
+  "domain": "language",
+  "words": [
+   "preface",
+   "foreword",
+   "prologue"
+  ],
+  "answer": "introduction",
+  "distractors": [
+   "epilogue",
+   "appendix",
+   "glossary",
+   "index"
+  ],
+  "explanation": "All come before the main text and lead into it. The others come after it."
+ },
+ {
+  "id": "vc104-03",
+  "subtest": "VC",
+  "difficulty": 2,
+  "relationship": "end-matter-closing",
+  "domain": "language",
+  "words": [
+   "epilogue",
+   "afterword",
+   "postscript"
+  ],
+  "answer": "coda",
+  "distractors": [
+   "prologue",
+   "preface",
+   "foreword",
+   "footnote"
+  ],
+  "explanation": "All are additions that follow the end of a work, as a coda ends a piece. The others come before the text or sit within a page."
+ },
+ {
+  "id": "vc104-04",
+  "subtest": "VC",
+  "difficulty": 1,
+  "relationship": "reference-books-lists",
+  "domain": "language",
+  "words": [
+   "dictionary",
+   "thesaurus",
+   "atlas"
+  ],
+  "answer": "encyclopaedia",
+  "distractors": [
+   "novel",
+   "diary",
+   "anthology",
+   "memoir"
+  ],
+  "explanation": "All are books consulted to look things up. The others are books read through or written as a personal record."
+ },
+ {
+  "id": "vc104-05",
+  "subtest": "VC",
+  "difficulty": 2,
+  "relationship": "life-story-nonfiction",
+  "domain": "language",
+  "words": [
+   "biography",
+   "memoir",
+   "autobiography"
+  ],
+  "answer": "diary",
+  "distractors": [
+   "novel",
+   "fable",
+   "legend",
+   "sonnet"
+  ],
+  "explanation": "All are factual accounts of a real person's life. The others are invented, traditional or poetic forms."
+ },
+ {
+  "id": "vc104-06",
+  "subtest": "VC",
+  "difficulty": 1,
+  "relationship": "story-with-lesson",
+  "domain": "language",
+  "words": [
+   "fable",
+   "parable",
+   "allegory"
+  ],
+  "answer": "morality tale",
+  "distractors": [
+   "limerick",
+   "thriller",
+   "biography",
+   "anecdote"
+  ],
+  "explanation": "All are stories told to teach a moral lesson. The others entertain or record events without setting out to teach one."
+ },
+ {
+  "id": "vc104-07",
+  "subtest": "VC",
+  "difficulty": 2,
+  "relationship": "poem-forms",
+  "domain": "language",
+  "words": [
+   "sonnet",
+   "limerick",
+   "haiku"
+  ],
+  "answer": "ballad",
+  "distractors": [
+   "novella",
+   "essay",
+   "sermon",
+   "stanza"
+  ],
+  "explanation": "All are types of poem. A stanza is only a part of a poem and the rest are prose or speech."
+ },
+ {
+  "id": "vc104-08",
+  "subtest": "VC",
+  "difficulty": 2,
+  "relationship": "brief-wise-saying",
+  "domain": "language",
+  "words": [
+   "proverb",
+   "maxim",
+   "adage"
+  ],
+  "answer": "aphorism",
+  "distractors": [
+   "slogan",
+   "riddle",
+   "anecdote",
+   "password"
+  ],
+  "explanation": "All are short sayings that express a general truth. A slogan is short but is made to promote something."
+ },
+ {
+  "id": "vc104-09",
+  "subtest": "VC",
+  "difficulty": 3,
+  "relationship": "wordplay-figures",
+  "domain": "language",
+  "words": [
+   "simile",
+   "metaphor",
+   "hyperbole"
+  ],
+  "answer": "personification",
+  "distractors": [
+   "stanza",
+   "antonym",
+   "paragraph",
+   "synonym"
+  ],
+  "explanation": "All are figures of speech, saying something in a non-literal way. The others are units of writing or kinds of word."
+ },
+ {
+  "id": "vc104-10",
+  "subtest": "VC",
+  "difficulty": 1,
+  "relationship": "punctuation-inside-sentence",
+  "domain": "language",
+  "words": [
+   "comma",
+   "colon",
+   "semicolon"
+  ],
+  "answer": "dash",
+  "distractors": [
+   "full stop",
+   "question mark",
+   "exclamation mark",
+   "capital letter"
+  ],
+  "explanation": "All are marks used within a sentence to separate its parts. The other marks end a sentence, and a capital letter is not punctuation."
+ },
+ {
+  "id": "vc104-11",
+  "subtest": "VC",
+  "difficulty": 3,
+  "relationship": "word-classes",
+  "domain": "language",
+  "words": [
+   "adverb",
+   "pronoun",
+   "preposition"
+  ],
+  "answer": "conjunction",
+  "distractors": [
+   "syllable",
+   "clause",
+   "prefix",
+   "vowel"
+  ],
+  "explanation": "All are parts of speech. The others are parts of a word, a sentence part or a kind of letter."
+ },
+ {
+  "id": "vc104-12",
+  "subtest": "VC",
+  "difficulty": 2,
+  "relationship": "added-to-root",
+  "domain": "language",
+  "words": [
+   "prefix",
+   "suffix",
+   "infix"
+  ],
+  "answer": "affix",
+  "distractors": [
+   "syllable",
+   "vowel",
+   "noun",
+   "hyphen"
+  ],
+  "explanation": "All are pieces attached to a root word to change it, and affix is the name for such a piece. A syllable is a unit of sound, not an added piece."
+ },
+ {
+  "id": "vc104-13",
+  "subtest": "VC",
+  "difficulty": 1,
+  "relationship": "spoken-by-one-person",
+  "domain": "communication",
+  "words": [
+   "monologue",
+   "soliloquy",
+   "lecture"
+  ],
+  "answer": "speech",
+  "distractors": [
+   "debate",
+   "dialogue",
+   "interview",
+   "chorus"
+  ],
+  "explanation": "All are talk delivered by a single speaker. The others need two or more voices."
+ },
+ {
+  "id": "vc104-14",
+  "subtest": "VC",
+  "difficulty": 2,
+  "relationship": "formal-exchange-of-views",
+  "domain": "communication",
+  "words": [
+   "debate",
+   "discussion",
+   "negotiation"
+  ],
+  "answer": "consultation",
+  "distractors": [
+   "sermon",
+   "announcement",
+   "broadcast",
+   "recital"
+  ],
+  "explanation": "All involve two sides exchanging views. The others pass in one direction only."
+ },
+ {
+  "id": "vc104-15",
+  "subtest": "VC",
+  "difficulty": 2,
+  "relationship": "praising-speech-or-writing",
+  "domain": "communication",
+  "words": [
+   "tribute",
+   "eulogy",
+   "accolade"
+  ],
+  "answer": "compliment",
+  "distractors": [
+   "rebuke",
+   "summons",
+   "apology",
+   "petition"
+  ],
+  "explanation": "All express praise. A rebuke expresses blame and the others do not praise anyone."
+ },
+ {
+  "id": "vc104-16",
+  "subtest": "VC",
+  "difficulty": 1,
+  "relationship": "expressions-of-disapproval",
+  "domain": "communication",
+  "words": [
+   "rebuke",
+   "reprimand",
+   "scolding"
+  ],
+  "answer": "reproach",
+  "distractors": [
+   "warning",
+   "refusal",
+   "insult",
+   "tribute"
+  ],
+  "explanation": "All tell someone off for something they have done. A warning looks ahead, a refusal declines and an insult need not concern any fault."
+ },
+ {
+  "id": "vc104-17",
+  "subtest": "VC",
+  "difficulty": 2,
+  "relationship": "disguised-writing",
+  "domain": "communication",
+  "words": [
+   "code",
+   "cipher",
+   "shorthand"
+  ],
+  "answer": "cryptogram",
+  "distractors": [
+   "alphabet",
+   "language",
+   "signature",
+   "paragraph"
+  ],
+  "explanation": "All are special forms of writing that the ordinary reader cannot understand without learning the system. The others are ordinary parts of writing."
+ },
+ {
+  "id": "vc104-18",
+  "subtest": "VC",
+  "difficulty": 2,
+  "relationship": "secretly-or-quietly-said",
+  "domain": "communication",
+  "words": [
+   "whisper",
+   "murmur",
+   "mutter"
+  ],
+  "answer": "mumble",
+  "distractors": [
+   "shout",
+   "bellow",
+   "proclaim",
+   "chant"
+  ],
+  "explanation": "All are ways of speaking in a low voice. The others are loud or rhythmic."
+ },
+ {
+  "id": "vc104-19",
+  "subtest": "VC",
+  "difficulty": 1,
+  "relationship": "loud-utterance",
+  "domain": "communication",
+  "words": [
+   "bellow",
+   "roar",
+   "holler"
+  ],
+  "answer": "yell",
+  "distractors": [
+   "whisper",
+   "sigh",
+   "hum",
+   "stammer"
+  ],
+  "explanation": "All are very loud cries. The others are quiet or describe hesitant speech."
+ },
+ {
+  "id": "vc104-20",
+  "subtest": "VC",
+  "difficulty": 3,
+  "relationship": "official-public-statement",
+  "domain": "communication",
+  "words": [
+   "proclamation",
+   "decree",
+   "edict"
+  ],
+  "answer": "ordinance",
+  "distractors": [
+   "rumour",
+   "petition",
+   "plea",
+   "gossip"
+  ],
+  "explanation": "All are official orders or statements issued by authority. A petition goes to authority rather than coming from it."
+ },
+ {
+  "id": "vc104-21",
+  "subtest": "VC",
+  "difficulty": 2,
+  "relationship": "request-to-authority",
+  "domain": "communication",
+  "words": [
+   "petition",
+   "appeal",
+   "plea"
+  ],
+  "answer": "entreaty",
+  "distractors": [
+   "decree",
+   "verdict",
+   "command",
+   "receipt"
+  ],
+  "explanation": "All are requests made to someone who can grant them. A decree, verdict and command come from the person with power."
+ },
+ {
+  "id": "vc104-22",
+  "subtest": "VC",
+  "difficulty": 3,
+  "relationship": "expressing-meaning-indirectly",
+  "domain": "communication",
+  "words": [
+   "hint",
+   "insinuate",
+   "imply"
+  ],
+  "answer": "allude",
+  "distractors": [
+   "declare",
+   "announce",
+   "state",
+   "explain"
+  ],
+  "explanation": "All mean to convey something without saying it outright. The others say it openly."
+ },
+ {
+  "id": "vc104-23",
+  "subtest": "VC",
+  "difficulty": 1,
+  "relationship": "unverified-talk",
+  "domain": "communication",
+  "words": [
+   "rumour",
+   "gossip",
+   "hearsay"
+  ],
+  "answer": "tittle-tattle",
+  "distractors": [
+   "testimony",
+   "report",
+   "announcement",
+   "evidence"
+  ],
+  "explanation": "All are talk passed on without proof. The others are offered as reliable or official."
+ },
+ {
+  "id": "vc104-24",
+  "subtest": "VC",
+  "difficulty": 3,
+  "relationship": "using-too-many-words",
+  "domain": "language",
+  "words": [
+   "verbose",
+   "wordy",
+   "long-winded"
+  ],
+  "answer": "prolix",
+  "distractors": [
+   "concise",
+   "terse",
+   "eloquent",
+   "fluent"
+  ],
+  "explanation": "All mean using more words than needed. Eloquent and fluent describe skill with words, and concise and terse are opposites."
+ },
+ {
+  "id": "vc104-25",
+  "subtest": "VC",
+  "difficulty": 3,
+  "relationship": "using-few-words",
+  "domain": "language",
+  "words": [
+   "terse",
+   "concise",
+   "succinct"
+  ],
+  "answer": "pithy",
+  "distractors": [
+   "verbose",
+   "vague",
+   "eloquent",
+   "rambling"
+  ],
+  "explanation": "All mean expressing much in few words. Vague concerns clarity rather than length."
+ },
+ {
+  "id": "vc104-26",
+  "subtest": "VC",
+  "difficulty": 2,
+  "relationship": "printed-periodicals",
+  "domain": "language",
+  "words": [
+   "magazine",
+   "journal",
+   "newspaper"
+  ],
+  "answer": "gazette",
+  "distractors": [
+   "novel",
+   "atlas",
+   "dictionary",
+   "anthology"
+  ],
+  "explanation": "All are publications issued at regular intervals. The others are one-off books."
+ },
+ {
+  "id": "vc104-27",
+  "subtest": "VC",
+  "difficulty": 2,
+  "relationship": "people-who-write",
+  "domain": "work",
+  "words": [
+   "novelist",
+   "poet",
+   "playwright"
+  ],
+  "answer": "essayist",
+  "distractors": [
+   "actor",
+   "publisher",
+   "librarian",
+   "reader"
+  ],
+  "explanation": "All create original writing. The others perform, produce, look after or read it."
+ },
+ {
+  "id": "vc104-28",
+  "subtest": "VC",
+  "difficulty": 1,
+  "relationship": "people-who-prepare-text-for-print",
+  "domain": "work",
+  "words": [
+   "editor",
+   "proofreader",
+   "typesetter"
+  ],
+  "answer": "printer",
+  "distractors": [
+   "author",
+   "reader",
+   "critic",
+   "librarian"
+  ],
+  "explanation": "All work on turning a manuscript into a finished publication. An author writes it and the others use or judge it."
+ },
+ {
+  "id": "vc104-29",
+  "subtest": "VC",
+  "difficulty": 2,
+  "relationship": "medium-of-exchange",
+  "domain": "trade",
+  "words": [
+   "coin",
+   "banknote",
+   "cheque"
+  ],
+  "answer": "bank draft",
+  "distractors": [
+   "wallet",
+   "receipt",
+   "invoice",
+   "purse"
+  ],
+  "explanation": "All are things used to pay money. A receipt records payment, an invoice asks for it and the others only hold it."
+ },
+ {
+  "id": "vc104-30",
+  "subtest": "VC",
+  "difficulty": 1,
+  "relationship": "money-received-for-work",
+  "domain": "trade",
+  "words": [
+   "wage",
+   "salary",
+   "fee"
+  ],
+  "answer": "stipend",
+  "distractors": [
+   "grant",
+   "loan",
+   "fine",
+   "rent"
+  ],
+  "explanation": "All are payments made in return for someone's work or service. A grant is support rather than earnings, rent pays for use of property and the others are not earnings."
+ },
+ {
+  "id": "vc104-31",
+  "subtest": "VC",
+  "difficulty": 2,
+  "relationship": "money-paid-as-penalty-or-charge",
+  "domain": "law",
+  "words": [
+   "tax",
+   "toll",
+   "levy"
+  ],
+  "answer": "duty",
+  "distractors": [
+   "wage",
+   "refund",
+   "dividend",
+   "donation"
+  ],
+  "explanation": "All are compulsory charges collected from people. A donation is voluntary and the others are money received."
+ },
+ {
+  "id": "vc104-32",
+  "subtest": "VC",
+  "difficulty": 2,
+  "relationship": "reduction-in-price",
+  "domain": "trade",
+  "words": [
+   "discount",
+   "rebate",
+   "concession"
+  ],
+  "answer": "markdown",
+  "distractors": [
+   "surcharge",
+   "deposit",
+   "profit",
+   "instalment"
+  ],
+  "explanation": "All lower the amount a buyer pays. A surcharge raises it and the others are not reductions."
+ },
+ {
+  "id": "vc104-33",
+  "subtest": "VC",
+  "difficulty": 1,
+  "relationship": "extra-added-payment",
+  "domain": "trade",
+  "words": [
+   "tip",
+   "bonus",
+   "gratuity"
+  ],
+  "answer": "premium",
+  "distractors": [
+   "wage",
+   "fine",
+   "debt",
+   "discount"
+  ],
+  "explanation": "All are sums given or charged on top of the usual amount. A wage is the usual amount and a discount takes money off."
+ },
+ {
+  "id": "vc104-34",
+  "subtest": "VC",
+  "difficulty": 3,
+  "relationship": "money-owed",
+  "domain": "trade",
+  "words": [
+   "debt",
+   "arrears",
+   "liability"
+  ],
+  "answer": "deficit",
+  "distractors": [
+   "asset",
+   "profit",
+   "revenue",
+   "savings"
+  ],
+  "explanation": "All describe money that is owing or short. The others are money or value held or gained."
+ },
+ {
+  "id": "vc104-35",
+  "subtest": "VC",
+  "difficulty": 2,
+  "relationship": "place-where-goods-sold",
+  "domain": "trade",
+  "words": [
+   "market",
+   "bazaar",
+   "emporium"
+  ],
+  "answer": "arcade",
+  "distractors": [
+   "warehouse",
+   "factory",
+   "depot",
+   "vault"
+  ],
+  "explanation": "All are places where the public goes to buy goods. The others store or make things."
+ },
+ {
+  "id": "vc104-36",
+  "subtest": "VC",
+  "difficulty": 1,
+  "relationship": "people-who-sell",
+  "domain": "work",
+  "words": [
+   "merchant",
+   "vendor",
+   "hawker"
+  ],
+  "answer": "trader",
+  "distractors": [
+   "customer",
+   "porter",
+   "cashier",
+   "courier"
+  ],
+  "explanation": "All make a living by selling goods. A cashier only takes the money and the others buy, carry or deliver."
+ },
+ {
+  "id": "vc104-37",
+  "subtest": "VC",
+  "difficulty": 3,
+  "relationship": "give-without-return",
+  "domain": "trade",
+  "words": [
+   "donate",
+   "bestow",
+   "present"
+  ],
+  "answer": "grant",
+  "distractors": [
+   "lend",
+   "sell",
+   "swap",
+   "borrow"
+  ],
+  "explanation": "All mean to give something to someone without expecting it back. Lending expects a return and selling or swapping expects something in exchange."
+ },
+ {
+  "id": "vc104-38",
+  "subtest": "VC",
+  "difficulty": 2,
+  "relationship": "agreements-between-parties",
+  "domain": "law",
+  "words": [
+   "contract",
+   "treaty",
+   "pact"
+  ],
+  "answer": "covenant",
+  "distractors": [
+   "quarrel",
+   "statute",
+   "verdict",
+   "invoice"
+  ],
+  "explanation": "All are agreements that two sides accept. A statute is imposed, a verdict decided and an invoice simply requests payment."
+ },
+ {
+  "id": "vc104-39",
+  "subtest": "VC",
+  "difficulty": 2,
+  "relationship": "court-officials-and-roles",
+  "domain": "law",
+  "words": [
+   "judge",
+   "juror",
+   "magistrate"
+  ],
+  "answer": "adjudicator",
+  "distractors": [
+   "defendant",
+   "witness",
+   "culprit",
+   "plaintiff"
+  ],
+  "explanation": "All take part in deciding a case. The others are heard or judged."
+ },
+ {
+  "id": "vc104-40",
+  "subtest": "VC",
+  "difficulty": 1,
+  "relationship": "court-outcome-words",
+  "domain": "law",
+  "words": [
+   "verdict",
+   "ruling",
+   "judgement"
+  ],
+  "answer": "decision",
+  "distractors": [
+   "accusation",
+   "testimony",
+   "trial",
+   "evidence"
+  ],
+  "explanation": "All are conclusions reached by someone in authority. The others are things considered before reaching one."
+ },
+ {
+  "id": "vc104-41",
+  "subtest": "VC",
+  "difficulty": 2,
+  "relationship": "lawbreaking-acts",
+  "domain": "law",
+  "words": [
+   "theft",
+   "fraud",
+   "forgery"
+  ],
+  "answer": "burglary",
+  "distractors": [
+   "penalty",
+   "justice",
+   "suspect",
+   "rudeness"
+  ],
+  "explanation": "All are crimes. Rudeness is bad behaviour but not against the law, and the others are not offences."
+ },
+ {
+  "id": "vc104-42",
+  "subtest": "VC",
+  "difficulty": 3,
+  "relationship": "clearing-of-blame",
+  "domain": "law",
+  "words": [
+   "acquit",
+   "exonerate",
+   "vindicate"
+  ],
+  "answer": "absolve",
+  "distractors": [
+   "convict",
+   "accuse",
+   "sentence",
+   "pardon"
+  ],
+  "explanation": "All mean to clear someone of blame. A pardon forgives someone who is still held to be guilty."
+ },
+ {
+  "id": "vc104-43",
+  "subtest": "VC",
+  "difficulty": 3,
+  "relationship": "cancel-formally",
+  "domain": "law",
+  "words": [
+   "revoke",
+   "annul",
+   "repeal"
+  ],
+  "answer": "rescind",
+  "distractors": [
+   "amend",
+   "enforce",
+   "ratify",
+   "postpone"
+  ],
+  "explanation": "All mean to cancel something officially. Amend changes it and postpone only delays it."
+ },
+ {
+  "id": "vc104-44",
+  "subtest": "VC",
+  "difficulty": 3,
+  "relationship": "approve-formally",
+  "domain": "law",
+  "words": [
+   "ratify",
+   "endorse",
+   "sanction"
+  ],
+  "answer": "authorise",
+  "distractors": [
+   "reject",
+   "propose",
+   "discuss",
+   "veto"
+  ],
+  "explanation": "All mean to give official approval. Propose and discuss come before approval, and reject and veto refuse it."
+ },
+ {
+  "id": "vc104-45",
+  "subtest": "VC",
+  "difficulty": 2,
+  "relationship": "promise-solemn",
+  "domain": "law",
+  "words": [
+   "oath",
+   "vow",
+   "pledge"
+  ],
+  "answer": "promise",
+  "distractors": [
+   "wish",
+   "boast",
+   "threat",
+   "opinion"
+  ],
+  "explanation": "All are serious undertakings to do something or tell the truth. A threat warns of harm and is not a binding undertaking given in good faith."
+ },
+ {
+  "id": "vc104-46",
+  "subtest": "VC",
+  "difficulty": 1,
+  "relationship": "proof-of-permission",
+  "domain": "law",
+  "words": [
+   "licence",
+   "permit",
+   "warrant"
+  ],
+  "answer": "authorisation",
+  "distractors": [
+   "receipt",
+   "diploma",
+   "invitation",
+   "contract"
+  ],
+  "explanation": "All give official permission to do something. A diploma records achievement and a contract binds both sides."
+ },
+ {
+  "id": "vc104-47",
+  "subtest": "VC",
+  "difficulty": 2,
+  "relationship": "worker-learning-trade",
+  "domain": "work",
+  "words": [
+   "apprentice",
+   "trainee",
+   "novice"
+  ],
+  "answer": "beginner",
+  "distractors": [
+   "mentor",
+   "veteran",
+   "foreman",
+   "expert"
+  ],
+  "explanation": "All are people still learning their work. The others are experienced or in charge."
+ },
+ {
+  "id": "vc104-48",
+  "subtest": "VC",
+  "difficulty": 2,
+  "relationship": "skilled-hand-makers",
+  "domain": "work",
+  "words": [
+   "potter",
+   "weaver",
+   "carpenter"
+  ],
+  "answer": "blacksmith",
+  "distractors": [
+   "merchant",
+   "curator",
+   "accountant",
+   "porter"
+  ],
+  "explanation": "All make objects by skilled handwork. The others sell, look after, calculate or carry."
+ },
+ {
+  "id": "vc104-49",
+  "subtest": "VC",
+  "difficulty": 1,
+  "relationship": "jobs-serving-food",
+  "domain": "work",
+  "words": [
+   "waiter",
+   "chef",
+   "baker"
+  ],
+  "answer": "cook",
+  "distractors": [
+   "farmer",
+   "grocer",
+   "miller",
+   "porter"
+  ],
+  "explanation": "All prepare or serve meals and baked food for people to eat. Farmers, grocers and millers only supply ingredients, and a porter carries things."
+ },
+ {
+  "id": "vc104-50",
+  "subtest": "VC",
+  "difficulty": 2,
+  "relationship": "in-charge-of-others",
+  "domain": "work",
+  "words": [
+   "foreman",
+   "supervisor",
+   "manager"
+  ],
+  "answer": "overseer",
+  "distractors": [
+   "assistant",
+   "colleague",
+   "recruit",
+   "employee"
+  ],
+  "explanation": "All are in charge of other people's work. The others work alongside or under someone."
+ },
+ {
+  "id": "vc104-51",
+  "subtest": "VC",
+  "difficulty": 1,
+  "relationship": "help-someone-in-role",
+  "domain": "work",
+  "words": [
+   "assistant",
+   "deputy",
+   "aide"
+  ],
+  "answer": "helper",
+  "distractors": [
+   "rival",
+   "employer",
+   "client",
+   "stranger"
+  ],
+  "explanation": "All support someone else in their work. An employer or client is the person served."
+ },
+ {
+  "id": "vc104-52",
+  "subtest": "VC",
+  "difficulty": 3,
+  "relationship": "person-acting-for-another",
+  "domain": "work",
+  "words": [
+   "envoy",
+   "ambassador",
+   "delegate"
+  ],
+  "answer": "emissary",
+  "distractors": [
+   "tourist",
+   "emigrant",
+   "spectator",
+   "sovereign"
+  ],
+  "explanation": "All are sent to act or speak on behalf of others. The others travel, watch or rule in their own right."
+ },
+ {
+  "id": "vc104-53",
+  "subtest": "VC",
+  "difficulty": 3,
+  "relationship": "unpaid-or-amateur",
+  "domain": "work",
+  "words": [
+   "volunteer",
+   "amateur",
+   "hobbyist"
+  ],
+  "answer": "dabbler",
+  "distractors": [
+   "professional",
+   "employee",
+   "craftsman",
+   "tradesman"
+  ],
+  "explanation": "All take part in an activity without it being their paid job. The others work for pay."
+ },
+ {
+  "id": "vc104-54",
+  "subtest": "VC",
+  "difficulty": 2,
+  "relationship": "leaving-a-job",
+  "domain": "work",
+  "words": [
+   "resign",
+   "retire",
+   "abdicate"
+  ],
+  "answer": "step down",
+  "distractors": [
+   "dismiss",
+   "promote",
+   "recruit",
+   "apply"
+  ],
+  "explanation": "All are ways of giving up a position by one's own choice. Dismiss is done to someone else and the others do not involve leaving."
+ },
+ {
+  "id": "vc104-55",
+  "subtest": "VC",
+  "difficulty": 1,
+  "relationship": "periods-of-years",
+  "domain": "time",
+  "words": [
+   "decade",
+   "century",
+   "millennium"
+  ],
+  "answer": "biennium",
+  "distractors": [
+   "fortnight",
+   "season",
+   "month",
+   "weekend"
+  ],
+  "explanation": "All are periods measured as a fixed number of whole years. The others are shorter than a year."
+ },
+ {
+  "id": "vc104-56",
+  "subtest": "VC",
+  "difficulty": 2,
+  "relationship": "recurring-yearly",
+  "domain": "time",
+  "words": [
+   "anniversary",
+   "birthday",
+   "jubilee"
+  ],
+  "answer": "centenary",
+  "distractors": [
+   "wedding",
+   "funeral",
+   "graduation",
+   "election"
+  ],
+  "explanation": "All mark the return of a date after a number of years. The others are events themselves, not commemorations."
+ },
+ {
+  "id": "vc104-57",
+  "subtest": "VC",
+  "difficulty": 1,
+  "relationship": "parts-of-day",
+  "domain": "time",
+  "words": [
+   "dawn",
+   "dusk",
+   "noon"
+  ],
+  "answer": "twilight",
+  "distractors": [
+   "summer",
+   "weekend",
+   "hour",
+   "calendar"
+  ],
+  "explanation": "All are particular times within a single day. An hour is a length of time and the others are longer or are not times."
+ },
+ {
+  "id": "vc104-58",
+  "subtest": "VC",
+  "difficulty": 2,
+  "relationship": "short-space-of-time",
+  "domain": "time",
+  "words": [
+   "instant",
+   "moment",
+   "jiffy"
+  ],
+  "answer": "flash",
+  "distractors": [
+   "era",
+   "epoch",
+   "interval",
+   "schedule"
+  ],
+  "explanation": "All are very brief spaces of time. An interval can be long and the others are long periods or plans."
+ },
+ {
+  "id": "vc104-59",
+  "subtest": "VC",
+  "difficulty": 3,
+  "relationship": "long-historical-period",
+  "domain": "time",
+  "words": [
+   "era",
+   "epoch",
+   "age"
+  ],
+  "answer": "aeon",
+  "distractors": [
+   "instant",
+   "date",
+   "anniversary",
+   "deadline"
+  ],
+  "explanation": "All are long stretches of history. The others are points in time."
+ },
+ {
+  "id": "vc104-60",
+  "subtest": "VC",
+  "difficulty": 2,
+  "relationship": "lasting-briefly",
+  "domain": "time",
+  "words": [
+   "fleeting",
+   "transient",
+   "momentary"
+  ],
+  "answer": "ephemeral",
+  "distractors": [
+   "enduring",
+   "frequent",
+   "punctual",
+   "ancient"
+  ],
+  "explanation": "All mean lasting only a short time. Frequent concerns how often and punctual concerns being on time."
+ },
+ {
+  "id": "vc104-61",
+  "subtest": "VC",
+  "difficulty": 3,
+  "relationship": "lasting-forever",
+  "domain": "time",
+  "words": [
+   "eternal",
+   "perpetual",
+   "everlasting"
+  ],
+  "answer": "endless",
+  "distractors": [
+   "ancient",
+   "durable",
+   "frequent",
+   "temporary"
+  ],
+  "explanation": "All mean continuing without end. Ancient and durable things may last long but can still end."
+ },
+ {
+  "id": "vc104-62",
+  "subtest": "VC",
+  "difficulty": 2,
+  "relationship": "happening-at-regular-intervals",
+  "domain": "time",
+  "words": [
+   "daily",
+   "weekly",
+   "monthly"
+  ],
+  "answer": "annual",
+  "distractors": [
+   "punctual",
+   "recent",
+   "early",
+   "sudden"
+  ],
+  "explanation": "All say how often something happens on a regular cycle. The others describe timing without any repetition."
+ },
+ {
+  "id": "vc104-63",
+  "subtest": "VC",
+  "difficulty": 1,
+  "relationship": "earlier-than-now",
+  "domain": "time",
+  "words": [
+   "former",
+   "previous",
+   "prior"
+  ],
+  "answer": "earlier",
+  "distractors": [
+   "future",
+   "current",
+   "latter",
+   "upcoming"
+  ],
+  "explanation": "All refer to what came before. Latter means the second or later of two."
+ },
+ {
+  "id": "vc104-64",
+  "subtest": "VC",
+  "difficulty": 2,
+  "relationship": "groups-of-performers",
+  "domain": "groups",
+  "words": [
+   "choir",
+   "orchestra",
+   "troupe"
+  ],
+  "answer": "ensemble",
+  "distractors": [
+   "audience",
+   "jury",
+   "congregation",
+   "committee"
+  ],
+  "explanation": "All are groups who perform together. An audience watches and the others meet for other purposes."
+ },
+ {
+  "id": "vc104-65",
+  "subtest": "VC",
+  "difficulty": 1,
+  "relationship": "people-who-watch-or-listen",
+  "domain": "groups",
+  "words": [
+   "audience",
+   "spectators",
+   "onlookers"
+  ],
+  "answer": "viewers",
+  "distractors": [
+   "performers",
+   "players",
+   "speakers",
+   "competitors"
+  ],
+  "explanation": "All are people who watch or listen to something. The others are the ones being watched or heard."
+ },
+ {
+  "id": "vc104-66",
+  "subtest": "VC",
+  "difficulty": 2,
+  "relationship": "groups-chosen-to-decide",
+  "domain": "groups",
+  "words": [
+   "jury",
+   "committee",
+   "panel"
+  ],
+  "answer": "tribunal",
+  "distractors": [
+   "crowd",
+   "audience",
+   "queue",
+   "family"
+  ],
+  "explanation": "All are selected groups that meet to make judgements or decisions. The others are not appointed to decide anything."
+ },
+ {
+  "id": "vc104-67",
+  "subtest": "VC",
+  "difficulty": 1,
+  "relationship": "disorderly-crowd",
+  "domain": "groups",
+  "words": [
+   "mob",
+   "rabble",
+   "horde"
+  ],
+  "answer": "throng",
+  "distractors": [
+   "squad",
+   "team",
+   "committee",
+   "queue"
+  ],
+  "explanation": "All are large, crowded masses of people. The others are small or organised groups."
+ },
+ {
+  "id": "vc104-68",
+  "subtest": "VC",
+  "difficulty": 2,
+  "relationship": "groups-working-on-vessels-or-tasks",
+  "domain": "groups",
+  "words": [
+   "crew",
+   "staff",
+   "workforce"
+  ],
+  "answer": "personnel",
+  "distractors": [
+   "customers",
+   "passengers",
+   "residents",
+   "members"
+  ],
+  "explanation": "All are the people who work for an organisation or vehicle. The others use it, live in it or belong to it without being employed."
+ },
+ {
+  "id": "vc104-69",
+  "subtest": "VC",
+  "difficulty": 2,
+  "relationship": "people-who-share-descent",
+  "domain": "groups",
+  "words": [
+   "clan",
+   "tribe",
+   "dynasty"
+  ],
+  "answer": "lineage",
+  "distractors": [
+   "club",
+   "league",
+   "union",
+   "team"
+  ],
+  "explanation": "All are groups linked by descent or kinship. The others are joined by choice."
+ },
+ {
+  "id": "vc104-70",
+  "subtest": "VC",
+  "difficulty": 3,
+  "relationship": "alliance-of-organisations",
+  "domain": "groups",
+  "words": [
+   "alliance",
+   "coalition",
+   "federation"
+  ],
+  "answer": "confederation",
+  "distractors": [
+   "rivalry",
+   "individual",
+   "audience",
+   "dispute"
+  ],
+  "explanation": "All are unions of separate groups working together. The others are not joined bodies."
+ },
+ {
+  "id": "vc104-71",
+  "subtest": "VC",
+  "difficulty": 1,
+  "relationship": "ill-feeling",
+  "domain": "abstract",
+  "words": [
+   "anger",
+   "envy",
+   "resentment"
+  ],
+  "answer": "bitterness",
+  "distractors": [
+   "gratitude",
+   "surprise",
+   "curiosity",
+   "sympathy"
+  ],
+  "explanation": "All are hostile or sour feelings towards others. The others are warm or neutral."
+ },
+ {
+  "id": "vc104-72",
+  "subtest": "VC",
+  "difficulty": 2,
+  "relationship": "good-moral-qualities",
+  "domain": "abstract",
+  "words": [
+   "honesty",
+   "loyalty",
+   "generosity"
+  ],
+  "answer": "integrity",
+  "distractors": [
+   "talent",
+   "wealth",
+   "fame",
+   "cunning"
+  ],
+  "explanation": "All are admirable qualities of character. Talent is a gift of skill and the others are not virtues."
+ },
+ {
+  "id": "vc104-73",
+  "subtest": "VC",
+  "difficulty": 2,
+  "relationship": "great-happiness",
+  "domain": "abstract",
+  "words": [
+   "joy",
+   "bliss",
+   "elation"
+  ],
+  "answer": "rapture",
+  "distractors": [
+   "calm",
+   "relief",
+   "hope",
+   "pride"
+  ],
+  "explanation": "All are states of intense happiness. Calm, relief and hope are pleasant but not intense joy."
+ },
+ {
+  "id": "vc104-74",
+  "subtest": "VC",
+  "difficulty": 3,
+  "relationship": "calm-state",
+  "domain": "abstract",
+  "words": [
+   "serenity",
+   "tranquillity",
+   "composure"
+  ],
+  "answer": "equanimity",
+  "distractors": [
+   "excitement",
+   "boredom",
+   "fatigue",
+   "bravery"
+  ],
+  "explanation": "All are states of being calm and untroubled. Boredom and fatigue are low energy but not peace."
+ },
+ {
+  "id": "vc104-75",
+  "subtest": "VC",
+  "difficulty": 2,
+  "relationship": "lack-of-something",
+  "domain": "abstract",
+  "words": [
+   "scarcity",
+   "dearth",
+   "shortage"
+  ],
+  "answer": "paucity",
+  "distractors": [
+   "surplus",
+   "abundance",
+   "variety",
+   "expense"
+  ],
+  "explanation": "All mean there is not enough of something. Expense concerns cost and the others mean plenty or range."
+ },
+ {
+  "id": "vc104-76",
+  "subtest": "VC",
+  "difficulty": 2,
+  "relationship": "large-supply",
+  "domain": "abstract",
+  "words": [
+   "abundance",
+   "plenty",
+   "profusion"
+  ],
+  "answer": "wealth",
+  "distractors": [
+   "scarcity",
+   "balance",
+   "average",
+   "ration"
+  ],
+  "explanation": "All describe a great quantity of something. A ration is a fixed, limited share."
+ },
+ {
+  "id": "vc104-77",
+  "subtest": "VC",
+  "difficulty": 3,
+  "relationship": "stubborn-persistence",
+  "domain": "abstract",
+  "words": [
+   "perseverance",
+   "tenacity",
+   "persistence"
+  ],
+  "answer": "doggedness",
+  "distractors": [
+   "hesitation",
+   "patience",
+   "ambition",
+   "obedience"
+  ],
+  "explanation": "All mean continuing despite difficulty. Patience is waiting calmly and ambition is wanting success."
+ },
+ {
+  "id": "vc104-78",
+  "subtest": "VC",
+  "difficulty": 1,
+  "relationship": "sense-of-fear",
+  "domain": "abstract",
+  "words": [
+   "dread",
+   "terror",
+   "panic"
+  ],
+  "answer": "alarm",
+  "distractors": [
+   "sorrow",
+   "shame",
+   "disgust",
+   "boredom"
+  ],
+  "explanation": "All are kinds of fear. The others are different unpleasant feelings."
+ },
+ {
+  "id": "vc104-79",
+  "subtest": "VC",
+  "difficulty": 3,
+  "relationship": "skill-and-cleverness",
+  "domain": "abstract",
+  "words": [
+   "shrewdness",
+   "astuteness",
+   "acumen"
+  ],
+  "answer": "sagacity",
+  "distractors": [
+   "diligence",
+   "courage",
+   "popularity",
+   "candour"
+  ],
+  "explanation": "All mean sharp good judgement. Diligence is hard work and candour is frankness."
+ },
+ {
+  "id": "vc104-80",
+  "subtest": "VC",
+  "difficulty": 2,
+  "relationship": "state-of-disorder",
+  "domain": "abstract",
+  "words": [
+   "chaos",
+   "turmoil",
+   "uproar"
+  ],
+  "answer": "pandemonium",
+  "distractors": [
+   "routine",
+   "silence",
+   "hardship",
+   "danger"
+  ],
+  "explanation": "All are states of noisy or confused disorder. Hardship and danger can exist in perfect order."
+ },
+ {
+  "id": "vc104-81",
+  "subtest": "VC",
+  "difficulty": 3,
+  "relationship": "frankness-truthful-speech",
+  "domain": "abstract",
+  "words": [
+   "candour",
+   "frankness",
+   "openness"
+  ],
+  "answer": "forthrightness",
+  "distractors": [
+   "tact",
+   "secrecy",
+   "flattery",
+   "eloquence"
+  ],
+  "explanation": "All mean speaking truthfully and without holding back. Tact holds back to spare feelings and eloquence is skill in speech."
+ },
+ {
+  "id": "vc104-82",
+  "subtest": "VC",
+  "difficulty": 2,
+  "relationship": "beginning-points",
+  "domain": "abstract",
+  "words": [
+   "origin",
+   "onset",
+   "outset"
+  ],
+  "answer": "inception",
+  "distractors": [
+   "climax",
+   "finale",
+   "interval",
+   "outcome"
+  ],
+  "explanation": "All name the start of something. The others are its peak, pause or end."
+ },
+ {
+  "id": "vc104-83",
+  "subtest": "VC",
+  "difficulty": 1,
+  "relationship": "aim-or-goal",
+  "domain": "abstract",
+  "words": [
+   "aim",
+   "goal",
+   "objective"
+  ],
+  "answer": "target",
+  "distractors": [
+   "method",
+   "result",
+   "effort",
+   "obstacle"
+  ],
+  "explanation": "All are what someone is trying to achieve. A result is what actually happens, which may differ."
+ },
+ {
+  "id": "vc104-84",
+  "subtest": "VC",
+  "difficulty": 1,
+  "relationship": "short-messages-sent",
+  "domain": "communication",
+  "words": [
+   "letter",
+   "email",
+   "postcard"
+  ],
+  "answer": "memo",
+  "distractors": [
+   "diary",
+   "poster",
+   "label",
+   "novel"
+  ],
+  "explanation": "All are written messages sent to particular people. A poster or label is for whoever sees it and a diary is kept by its writer."
+ },
+ {
+  "id": "vc104-85",
+  "subtest": "VC",
+  "difficulty": 1,
+  "relationship": "containers-for-money",
+  "domain": "trade",
+  "words": [
+   "purse",
+   "wallet",
+   "safe"
+  ],
+  "answer": "money box",
+  "distractors": [
+   "coin",
+   "cheque",
+   "receipt",
+   "price tag"
+  ],
+  "explanation": "All are things used to keep money in. The others are money itself or records of amounts."
+ },
+ {
+  "id": "vc104-86",
+  "subtest": "VC",
+  "difficulty": 1,
+  "relationship": "people-who-teach",
+  "domain": "work",
+  "words": [
+   "teacher",
+   "tutor",
+   "instructor"
+  ],
+  "answer": "coach",
+  "distractors": [
+   "pupil",
+   "scholar",
+   "librarian",
+   "examiner"
+  ],
+  "explanation": "All help others to learn. An examiner only tests what has been learnt and the others study or look after books."
+ },
+ {
+  "id": "vc104-87",
+  "subtest": "VC",
+  "difficulty": 2,
+  "relationship": "temporary-use-for-payment",
+  "domain": "trade",
+  "words": [
+   "rent",
+   "hire",
+   "lease"
+  ],
+  "answer": "charter",
+  "distractors": [
+   "purchase",
+   "sell",
+   "borrow",
+   "donate"
+  ],
+  "explanation": "All involve paying to use something for a time without owning it. Borrowing need not involve payment and the others change ownership."
+ },
+ {
+  "id": "vc104-88",
+  "subtest": "VC",
+  "difficulty": 2,
+  "relationship": "feeling-for-others-misfortune",
+  "domain": "abstract",
+  "words": [
+   "sympathy",
+   "compassion",
+   "pity"
+  ],
+  "answer": "commiseration",
+  "distractors": [
+   "envy",
+   "admiration",
+   "gratitude",
+   "indifference"
+  ],
+  "explanation": "All are ways of feeling for someone who is suffering. The others do not respond to another's misfortune with sorrow."
+ },
+ {
+  "id": "vc104-89",
+  "subtest": "VC",
+  "difficulty": 3,
+  "relationship": "persuade-by-flattery",
+  "domain": "communication",
+  "words": [
+   "coax",
+   "cajole",
+   "wheedle"
+  ],
+  "answer": "sweet-talk",
+  "distractors": [
+   "threaten",
+   "order",
+   "argue",
+   "bribe"
+  ],
+  "explanation": "All mean to persuade by gentle words or flattery. The other methods use force, reasoning or payment."
+ },
+ {
+  "id": "vc104-90",
+  "subtest": "VC",
+  "difficulty": 3,
+  "relationship": "breaking-of-rules",
+  "domain": "law",
+  "words": [
+   "breach",
+   "violation",
+   "infringement"
+  ],
+  "answer": "contravention",
+  "distractors": [
+   "penalty",
+   "dispute",
+   "amendment",
+   "loophole"
+  ],
+  "explanation": "All mean the breaking of a rule or agreement. A loophole lets someone avoid a rule without breaking it."
+ }
+]

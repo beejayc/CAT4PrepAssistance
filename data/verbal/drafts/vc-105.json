@@ -1,0 +1,1802 @@
+[
+ {
+  "id": "vc105-01",
+  "subtest": "VC",
+  "difficulty": 1,
+  "relationship": "flightless-birds",
+  "domain": "science",
+  "words": [
+   "ostrich",
+   "emu",
+   "kiwi"
+  ],
+  "answer": "penguin",
+  "distractors": [
+   "eagle",
+   "bat",
+   "swan",
+   "parrot"
+  ],
+  "explanation": "All are birds that cannot fly, as is the penguin. Eagles, swans and parrots are birds but fly, and a bat is a flying mammal."
+ },
+ {
+  "id": "vc105-02",
+  "subtest": "VC",
+  "difficulty": 2,
+  "relationship": "sea-mammals",
+  "domain": "science",
+  "words": [
+   "dolphin",
+   "seal",
+   "walrus"
+  ],
+  "answer": "manatee",
+  "distractors": [
+   "shark",
+   "tuna",
+   "penguin",
+   "turtle"
+  ],
+  "explanation": "All are mammals that live in the sea, like the manatee. Sharks and tuna are fish, penguins are birds and turtles are reptiles."
+ },
+ {
+  "id": "vc105-03",
+  "subtest": "VC",
+  "difficulty": 1,
+  "relationship": "gas-giant-planets",
+  "domain": "science",
+  "words": [
+   "Jupiter",
+   "Saturn",
+   "Uranus"
+  ],
+  "answer": "Neptune",
+  "distractors": [
+   "Mars",
+   "Venus",
+   "Mercury",
+   "Moon"
+  ],
+  "explanation": "These are giant planets made mostly of gas and ice, as is Neptune. Mars, Venus and Mercury are small rocky planets and the Moon is not a planet."
+ },
+ {
+  "id": "vc105-04",
+  "subtest": "VC",
+  "difficulty": 1,
+  "relationship": "amphibians",
+  "domain": "science",
+  "words": [
+   "frog",
+   "toad",
+   "newt"
+  ],
+  "answer": "salamander",
+  "distractors": [
+   "lizard",
+   "crocodile",
+   "turtle",
+   "eel"
+  ],
+  "explanation": "All are amphibians, as is the salamander. Lizards, crocodiles and turtles are reptiles and an eel is a fish."
+ },
+ {
+  "id": "vc105-05",
+  "subtest": "VC",
+  "difficulty": 2,
+  "relationship": "insects",
+  "domain": "science",
+  "words": [
+   "ant",
+   "beetle",
+   "moth"
+  ],
+  "answer": "wasp",
+  "distractors": [
+   "spider",
+   "scorpion",
+   "centipede",
+   "snail"
+  ],
+  "explanation": "All are insects with six legs. Spiders and scorpions have eight legs, centipedes have many and snails have none."
+ },
+ {
+  "id": "vc105-06",
+  "subtest": "VC",
+  "difficulty": 2,
+  "relationship": "arachnids",
+  "domain": "science",
+  "words": [
+   "spider",
+   "scorpion",
+   "tick"
+  ],
+  "answer": "mite",
+  "distractors": [
+   "ant",
+   "flea",
+   "crab",
+   "millipede"
+  ],
+  "explanation": "All are arachnids with eight legs as adults, as is the mite. Ants and fleas are insects, and crabs and millipedes belong to other groups."
+ },
+ {
+  "id": "vc105-07",
+  "subtest": "VC",
+  "difficulty": 2,
+  "relationship": "metals-attracted-by-magnets",
+  "domain": "science",
+  "words": [
+   "iron",
+   "nickel",
+   "cobalt"
+  ],
+  "answer": "steel",
+  "distractors": [
+   "copper",
+   "aluminium",
+   "gold",
+   "silver"
+  ],
+  "explanation": "All are metals that a magnet attracts, and ordinary steel is too. Copper, aluminium, gold and silver are metals that magnets do not noticeably attract."
+ },
+ {
+  "id": "vc105-08",
+  "subtest": "VC",
+  "difficulty": 3,
+  "relationship": "alloys",
+  "domain": "science",
+  "words": [
+   "bronze",
+   "brass",
+   "steel"
+  ],
+  "answer": "pewter",
+  "distractors": [
+   "copper",
+   "tin",
+   "zinc",
+   "iron"
+  ],
+  "explanation": "All are alloys, which are mixtures made mainly of metal, as is pewter. Copper, tin, zinc and iron are pure elements used to make alloys."
+ },
+ {
+  "id": "vc105-09",
+  "subtest": "VC",
+  "difficulty": 2,
+  "relationship": "deciduous-trees",
+  "domain": "science",
+  "words": [
+   "oak",
+   "beech",
+   "birch"
+  ],
+  "answer": "maple",
+  "distractors": [
+   "pine",
+   "holly",
+   "spruce",
+   "fir"
+  ],
+  "explanation": "All are broadleaved trees that lose their leaves in autumn, as maples do. Pine, spruce, fir and holly keep theirs through winter."
+ },
+ {
+  "id": "vc105-10",
+  "subtest": "VC",
+  "difficulty": 2,
+  "relationship": "conifers",
+  "domain": "science",
+  "words": [
+   "pine",
+   "spruce",
+   "fir"
+  ],
+  "answer": "cedar",
+  "distractors": [
+   "oak",
+   "holly",
+   "palm",
+   "willow"
+  ],
+  "explanation": "All are conifers, which carry seeds in cones, as cedars do. Holly is evergreen but has berries, and oak, palm and willow are not conifers."
+ },
+ {
+  "id": "vc105-11",
+  "subtest": "VC",
+  "difficulty": 3,
+  "relationship": "root-vegetables",
+  "domain": "science",
+  "words": [
+   "carrot",
+   "parsnip",
+   "turnip"
+  ],
+  "answer": "radish",
+  "distractors": [
+   "potato",
+   "onion",
+   "celery",
+   "cabbage"
+  ],
+  "explanation": "In each we eat a swollen root, as with a radish. A potato is a stem tuber, an onion is a bulb, celery is a stalk and cabbage is leaves."
+ },
+ {
+  "id": "vc105-12",
+  "subtest": "VC",
+  "difficulty": 3,
+  "relationship": "fruits-used-as-vegetables",
+  "domain": "science",
+  "words": [
+   "tomato",
+   "cucumber",
+   "pumpkin"
+  ],
+  "answer": "pepper",
+  "distractors": [
+   "carrot",
+   "lettuce",
+   "potato",
+   "spinach"
+  ],
+  "explanation": "Each is eaten as a vegetable but is really a fruit holding seeds, like a pepper. Carrots, potatoes, lettuce and spinach are roots, tubers or leaves."
+ },
+ {
+  "id": "vc105-13",
+  "subtest": "VC",
+  "difficulty": 1,
+  "relationship": "sense-organs",
+  "domain": "science",
+  "words": [
+   "eye",
+   "ear",
+   "nose"
+  ],
+  "answer": "tongue",
+  "distractors": [
+   "heart",
+   "lung",
+   "liver",
+   "kidney"
+  ],
+  "explanation": "All are sense organs, and the tongue gives us taste. The heart, lungs, liver and kidneys are organs that do other jobs."
+ },
+ {
+  "id": "vc105-14",
+  "subtest": "VC",
+  "difficulty": 2,
+  "relationship": "bones",
+  "domain": "science",
+  "words": [
+   "skull",
+   "rib",
+   "femur"
+  ],
+  "answer": "pelvis",
+  "distractors": [
+   "heart",
+   "biceps",
+   "tendon",
+   "cartilage"
+  ],
+  "explanation": "All are bones or bony structures of the skeleton, as is the pelvis. The heart and biceps are muscle, and tendons and cartilage are softer tissues."
+ },
+ {
+  "id": "vc105-15",
+  "subtest": "VC",
+  "difficulty": 2,
+  "relationship": "digestive-tract-parts",
+  "domain": "science",
+  "words": [
+   "mouth",
+   "stomach",
+   "intestine"
+  ],
+  "answer": "oesophagus",
+  "distractors": [
+   "liver",
+   "lung",
+   "kidney",
+   "windpipe"
+  ],
+  "explanation": "Food passes through each of these, as it does through the oesophagus. The liver helps digestion but food does not pass through it, and the windpipe carries air."
+ },
+ {
+  "id": "vc105-16",
+  "subtest": "VC",
+  "difficulty": 1,
+  "relationship": "forms-of-precipitation",
+  "domain": "science",
+  "words": [
+   "rain",
+   "snow",
+   "hail"
+  ],
+  "answer": "sleet",
+  "distractors": [
+   "fog",
+   "wind",
+   "cloud",
+   "frost"
+  ],
+  "explanation": "All fall from clouds as water or ice, as sleet does. Fog and cloud hang in the air, frost forms on surfaces and wind is moving air."
+ },
+ {
+  "id": "vc105-17",
+  "subtest": "VC",
+  "difficulty": 2,
+  "relationship": "rotating-storms",
+  "domain": "science",
+  "words": [
+   "hurricane",
+   "typhoon",
+   "cyclone"
+  ],
+  "answer": "tornado",
+  "distractors": [
+   "blizzard",
+   "monsoon",
+   "drought",
+   "thunder"
+  ],
+  "explanation": "All are violently spinning wind storms, as is a tornado. A blizzard is driven snow, a monsoon is a seasonal wind, and thunder and drought do not spin."
+ },
+ {
+  "id": "vc105-18",
+  "subtest": "VC",
+  "difficulty": 2,
+  "relationship": "cloud-types",
+  "domain": "science",
+  "words": [
+   "cumulus",
+   "stratus",
+   "cirrus"
+  ],
+  "answer": "nimbus",
+  "distractors": [
+   "rainbow",
+   "aurora",
+   "breeze",
+   "monsoon"
+  ],
+  "explanation": "All are names of cloud types, as nimbus is. Rainbows and auroras are lights in the sky, and breezes and monsoons are winds."
+ },
+ {
+  "id": "vc105-19",
+  "subtest": "VC",
+  "difficulty": 1,
+  "relationship": "flowing-water",
+  "domain": "science",
+  "words": [
+   "river",
+   "stream",
+   "brook"
+  ],
+  "answer": "rivulet",
+  "distractors": [
+   "pond",
+   "lake",
+   "puddle",
+   "lagoon"
+  ],
+  "explanation": "All are natural channels of flowing water, as is a rivulet. Ponds, lakes, puddles and lagoons hold still water."
+ },
+ {
+  "id": "vc105-20",
+  "subtest": "VC",
+  "difficulty": 2,
+  "relationship": "land-surrounded-on-water",
+  "domain": "science",
+  "words": [
+   "peninsula",
+   "cape",
+   "headland"
+  ],
+  "answer": "promontory",
+  "distractors": [
+   "island",
+   "bay",
+   "gulf",
+   "valley"
+  ],
+  "explanation": "All are pieces of land that stick out into water while still joined to the mainland. An island is cut off, and bays and gulfs are water."
+ },
+ {
+  "id": "vc105-21",
+  "subtest": "VC",
+  "difficulty": 2,
+  "relationship": "water-inlets",
+  "domain": "science",
+  "words": [
+   "bay",
+   "gulf",
+   "cove"
+  ],
+  "answer": "fjord",
+  "distractors": [
+   "cape",
+   "delta",
+   "island",
+   "lake"
+  ],
+  "explanation": "All are areas of sea reaching into the land, as is a fjord. A cape and an island are land, a delta is deposited land and a lake is enclosed."
+ },
+ {
+  "id": "vc105-22",
+  "subtest": "VC",
+  "difficulty": 1,
+  "relationship": "raised-landforms",
+  "domain": "science",
+  "words": [
+   "hill",
+   "mountain",
+   "ridge"
+  ],
+  "answer": "mound",
+  "distractors": [
+   "valley",
+   "canyon",
+   "plain",
+   "gorge"
+  ],
+  "explanation": "All are land raised above its surroundings, as is a mound. Valleys, canyons and gorges are low cuts and a plain is flat."
+ },
+ {
+  "id": "vc105-23",
+  "subtest": "VC",
+  "difficulty": 2,
+  "relationship": "low-cut-landforms",
+  "domain": "science",
+  "words": [
+   "valley",
+   "gorge",
+   "canyon"
+  ],
+  "answer": "ravine",
+  "distractors": [
+   "plateau",
+   "cliff",
+   "dune",
+   "ridge"
+  ],
+  "explanation": "All are long low hollows in the land, often cut by water, as is a ravine. Plateaus, dunes and ridges are raised and a cliff is a single steep face."
+ },
+ {
+  "id": "vc105-24",
+  "subtest": "VC",
+  "difficulty": 1,
+  "relationship": "rocky-planets",
+  "domain": "science",
+  "words": [
+   "Mercury",
+   "Venus",
+   "Earth"
+  ],
+  "answer": "Mars",
+  "distractors": [
+   "Jupiter",
+   "Saturn",
+   "Neptune",
+   "Moon"
+  ],
+  "explanation": "All are rocky planets, as is Mars. Jupiter, Saturn and Neptune are giant planets and the Moon is not a planet."
+ },
+ {
+  "id": "vc105-25",
+  "subtest": "VC",
+  "difficulty": 3,
+  "relationship": "own-light",
+  "domain": "science",
+  "words": [
+   "Sun",
+   "Sirius",
+   "Polaris"
+  ],
+  "answer": "Vega",
+  "distractors": [
+   "Moon",
+   "Venus",
+   "Jupiter",
+   "comet"
+  ],
+  "explanation": "All are stars that make their own light, as is Vega. The Moon, Venus, Jupiter and comets shine by reflecting sunlight."
+ },
+ {
+  "id": "vc105-26",
+  "subtest": "VC",
+  "difficulty": 2,
+  "relationship": "reptiles",
+  "domain": "science",
+  "words": [
+   "snake",
+   "lizard",
+   "crocodile"
+  ],
+  "answer": "tortoise",
+  "distractors": [
+   "frog",
+   "newt",
+   "salamander",
+   "eel"
+  ],
+  "explanation": "All are reptiles, as is the tortoise. Frogs, newts and salamanders are amphibians and an eel is a fish."
+ },
+ {
+  "id": "vc105-27",
+  "subtest": "VC",
+  "difficulty": 2,
+  "relationship": "marsupials",
+  "domain": "science",
+  "words": [
+   "kangaroo",
+   "koala",
+   "wombat"
+  ],
+  "answer": "possum",
+  "distractors": [
+   "platypus",
+   "rabbit",
+   "sloth",
+   "beaver"
+  ],
+  "explanation": "All are marsupials, which raise their young in a pouch, as possums do. A platypus lays eggs, and rabbits, sloths and beavers have no pouch."
+ },
+ {
+  "id": "vc105-28",
+  "subtest": "VC",
+  "difficulty": 2,
+  "relationship": "rodents",
+  "domain": "science",
+  "words": [
+   "mouse",
+   "squirrel",
+   "beaver"
+  ],
+  "answer": "porcupine",
+  "distractors": [
+   "rabbit",
+   "mole",
+   "bat",
+   "weasel"
+  ],
+  "explanation": "All are rodents with front teeth that never stop growing, as porcupines are. Rabbits are not rodents, and moles, bats and weasels eat mainly animals."
+ },
+ {
+  "id": "vc105-29",
+  "subtest": "VC",
+  "difficulty": 1,
+  "relationship": "big-cats",
+  "domain": "science",
+  "words": [
+   "lion",
+   "tiger",
+   "leopard"
+  ],
+  "answer": "jaguar",
+  "distractors": [
+   "wolf",
+   "hyena",
+   "bear",
+   "otter"
+  ],
+  "explanation": "All are members of the cat family, as is the jaguar. Wolves, hyenas, bears and otters are meat eaters but not cats."
+ },
+ {
+  "id": "vc105-30",
+  "subtest": "VC",
+  "difficulty": 2,
+  "relationship": "dog-family",
+  "domain": "science",
+  "words": [
+   "wolf",
+   "fox",
+   "jackal"
+  ],
+  "answer": "coyote",
+  "distractors": [
+   "hyena",
+   "lynx",
+   "otter",
+   "badger"
+  ],
+  "explanation": "All belong to the dog family, as does the coyote. A hyena looks dog-like but is not a member, and lynxes, otters and badgers are in other families."
+ },
+ {
+  "id": "vc105-31",
+  "subtest": "VC",
+  "difficulty": 1,
+  "relationship": "farm-young-animals",
+  "domain": "science",
+  "words": [
+   "calf",
+   "lamb",
+   "foal"
+  ],
+  "answer": "piglet",
+  "distractors": [
+   "cow",
+   "sheep",
+   "horse",
+   "goat"
+  ],
+  "explanation": "All are names for young animals, as is piglet. Cow, sheep, horse and goat name the animal in general or the adult."
+ },
+ {
+  "id": "vc105-32",
+  "subtest": "VC",
+  "difficulty": 2,
+  "relationship": "animal-homes-underground",
+  "domain": "science",
+  "words": [
+   "rabbit",
+   "mole",
+   "badger"
+  ],
+  "answer": "meerkat",
+  "distractors": [
+   "giraffe",
+   "sparrow",
+   "deer",
+   "monkey"
+  ],
+  "explanation": "All dig burrows to live in, as meerkats do. Giraffes, sparrows, deer and monkeys do not dig homes."
+ },
+ {
+  "id": "vc105-33",
+  "subtest": "VC",
+  "difficulty": 3,
+  "relationship": "hibernating-mammals",
+  "domain": "science",
+  "words": [
+   "hedgehog",
+   "dormouse",
+   "bat"
+  ],
+  "answer": "marmot",
+  "distractors": [
+   "frog",
+   "tortoise",
+   "swallow",
+   "deer"
+  ],
+  "explanation": "All are mammals that hibernate, as does the marmot. Frogs and tortoises become dormant but are not mammals, swallows migrate and deer stay active."
+ },
+ {
+  "id": "vc105-34",
+  "subtest": "VC",
+  "difficulty": 3,
+  "relationship": "migratory-birds",
+  "domain": "science",
+  "words": [
+   "swallow",
+   "cuckoo",
+   "stork"
+  ],
+  "answer": "swift",
+  "distractors": [
+   "penguin",
+   "ostrich",
+   "butterfly",
+   "salmon"
+  ],
+  "explanation": "All are birds that make long seasonal journeys by air, as the swift does. Penguins and ostriches cannot fly, and butterflies and salmon migrate but are not birds."
+ },
+ {
+  "id": "vc105-35",
+  "subtest": "VC",
+  "difficulty": 2,
+  "relationship": "birds-of-prey",
+  "domain": "science",
+  "words": [
+   "eagle",
+   "hawk",
+   "falcon"
+  ],
+  "answer": "osprey",
+  "distractors": [
+   "parrot",
+   "pigeon",
+   "swan",
+   "crow"
+  ],
+  "explanation": "All are birds of prey with hooked bills and talons, as is the osprey. Parrots have hooked bills but eat mainly plants, and pigeons, swans and crows are not birds of prey."
+ },
+ {
+  "id": "vc105-36",
+  "subtest": "VC",
+  "difficulty": 1,
+  "relationship": "webbed-feet-birds",
+  "domain": "science",
+  "words": [
+   "duck",
+   "goose",
+   "swan"
+  ],
+  "answer": "pelican",
+  "distractors": [
+   "heron",
+   "robin",
+   "eagle",
+   "frog"
+  ],
+  "explanation": "All are birds with webbed feet for swimming, as is the pelican. Herons wade without fully webbed feet, robins and eagles have none and a frog is not a bird."
+ },
+ {
+  "id": "vc105-37",
+  "subtest": "VC",
+  "difficulty": 2,
+  "relationship": "shellfish-molluscs",
+  "domain": "science",
+  "words": [
+   "snail",
+   "mussel",
+   "oyster"
+  ],
+  "answer": "clam",
+  "distractors": [
+   "crab",
+   "shrimp",
+   "starfish",
+   "woodlouse"
+  ],
+  "explanation": "All are molluscs with shells, as is the clam. Crabs, shrimps and woodlice are crustaceans and a starfish is neither."
+ },
+ {
+  "id": "vc105-38",
+  "subtest": "VC",
+  "difficulty": 3,
+  "relationship": "molluscs-without-outer-shell",
+  "domain": "science",
+  "words": [
+   "octopus",
+   "squid",
+   "slug"
+  ],
+  "answer": "cuttlefish",
+  "distractors": [
+   "jellyfish",
+   "earthworm",
+   "leech",
+   "oyster"
+  ],
+  "explanation": "All are molluscs with no outer shell, as is the cuttlefish. Jellyfish, earthworms and leeches are not molluscs, and an oyster has an outer shell."
+ },
+ {
+  "id": "vc105-39",
+  "subtest": "VC",
+  "difficulty": 1,
+  "relationship": "crustaceans",
+  "domain": "science",
+  "words": [
+   "crab",
+   "lobster",
+   "shrimp"
+  ],
+  "answer": "prawn",
+  "distractors": [
+   "octopus",
+   "oyster",
+   "spider",
+   "squid"
+  ],
+  "explanation": "All are crustaceans, which have jointed legs and a hard outer covering, as prawns do. Octopuses, oysters and squid are molluscs and spiders are arachnids."
+ },
+ {
+  "id": "vc105-40",
+  "subtest": "VC",
+  "difficulty": 2,
+  "relationship": "parasites-blood",
+  "domain": "science",
+  "words": [
+   "leech",
+   "flea",
+   "tick"
+  ],
+  "answer": "mosquito",
+  "distractors": [
+   "bee",
+   "ladybird",
+   "earthworm",
+   "snail"
+  ],
+  "explanation": "All are small animals that feed on blood, as mosquitoes do. Bees, ladybirds, earthworms and snails do not."
+ },
+ {
+  "id": "vc105-41",
+  "subtest": "VC",
+  "difficulty": 3,
+  "relationship": "metamorphosis",
+  "domain": "science",
+  "words": [
+   "butterfly",
+   "frog",
+   "moth"
+  ],
+  "answer": "ladybird",
+  "distractors": [
+   "spider",
+   "snail",
+   "lizard",
+   "rabbit"
+  ],
+  "explanation": "All change shape completely from a larva or young form into a different adult, as a ladybird does. The others hatch or are born looking like small adults or keep the same body plan."
+ },
+ {
+  "id": "vc105-42",
+  "subtest": "VC",
+  "difficulty": 1,
+  "relationship": "fungi",
+  "domain": "science",
+  "words": [
+   "mushroom",
+   "toadstool",
+   "mould"
+  ],
+  "answer": "yeast",
+  "distractors": [
+   "moss",
+   "fern",
+   "seaweed",
+   "bacteria"
+  ],
+  "explanation": "All are fungi, as is yeast. Mosses and ferns are plants, seaweed is an alga and bacteria are tiny single cells of a different group."
+ },
+ {
+  "id": "vc105-43",
+  "subtest": "VC",
+  "difficulty": 2,
+  "relationship": "no-flowers-spore-plants",
+  "domain": "science",
+  "words": [
+   "fern",
+   "moss",
+   "liverwort"
+  ],
+  "answer": "horsetail",
+  "distractors": [
+   "daisy",
+   "grass",
+   "cactus",
+   "pine"
+  ],
+  "explanation": "All are plants that reproduce by spores, as horsetails do. Daisies, grasses and cacti flower, and pines make seeds in cones."
+ },
+ {
+  "id": "vc105-44",
+  "subtest": "VC",
+  "difficulty": 2,
+  "relationship": "bulb-plants",
+  "domain": "science",
+  "words": [
+   "daffodil",
+   "tulip",
+   "onion"
+  ],
+  "answer": "hyacinth",
+  "distractors": [
+   "rose",
+   "daisy",
+   "sunflower",
+   "carrot"
+  ],
+  "explanation": "All grow from bulbs, as hyacinths do. Roses, daisies and sunflowers do not, and a carrot is a root."
+ },
+ {
+  "id": "vc105-45",
+  "subtest": "VC",
+  "difficulty": 1,
+  "relationship": "flower-parts",
+  "domain": "science",
+  "words": [
+   "petal",
+   "stamen",
+   "sepal"
+  ],
+  "answer": "stigma",
+  "distractors": [
+   "root",
+   "leaf",
+   "stem",
+   "bark"
+  ],
+  "explanation": "All are parts of a flower, as is the stigma. Roots, leaves, stems and bark are parts of a plant but not of the flower."
+ },
+ {
+  "id": "vc105-46",
+  "subtest": "VC",
+  "difficulty": 1,
+  "relationship": "citrus-fruit",
+  "domain": "science",
+  "words": [
+   "lemon",
+   "lime",
+   "orange"
+  ],
+  "answer": "grapefruit",
+  "distractors": [
+   "apple",
+   "banana",
+   "melon",
+   "cherry"
+  ],
+  "explanation": "All are citrus fruits, as is the grapefruit. Apples, bananas, melons and cherries are fruits of other families."
+ },
+ {
+  "id": "vc105-47",
+  "subtest": "VC",
+  "difficulty": 1,
+  "relationship": "stone-fruit",
+  "domain": "science",
+  "words": [
+   "peach",
+   "plum",
+   "cherry"
+  ],
+  "answer": "apricot",
+  "distractors": [
+   "apple",
+   "orange",
+   "grape",
+   "strawberry"
+  ],
+  "explanation": "Each has a single hard stone around its seed, as an apricot does. Apples and oranges have pips, grapes have small seeds and strawberries carry seeds outside."
+ },
+ {
+  "id": "vc105-48",
+  "subtest": "VC",
+  "difficulty": 2,
+  "relationship": "edible-seeds-pulses",
+  "domain": "science",
+  "words": [
+   "pea",
+   "lentil",
+   "chickpea"
+  ],
+  "answer": "bean",
+  "distractors": [
+   "wheat",
+   "almond",
+   "pumpkin",
+   "spinach"
+  ],
+  "explanation": "All are seeds that grow in pods, called pulses, as beans do. Wheat is a cereal grain, an almond grows inside a stone fruit, and pumpkin and spinach are not pulses."
+ },
+ {
+  "id": "vc105-49",
+  "subtest": "VC",
+  "difficulty": 1,
+  "relationship": "cereal-grains",
+  "domain": "science",
+  "words": [
+   "wheat",
+   "barley",
+   "oats"
+  ],
+  "answer": "rye",
+  "distractors": [
+   "potato",
+   "pea",
+   "sugarcane",
+   "clover"
+  ],
+  "explanation": "All are cereal grasses grown for their grain, as is rye. Potatoes and peas are not grasses, sugarcane is grown for its stem and clover is not a cereal."
+ },
+ {
+  "id": "vc105-50",
+  "subtest": "VC",
+  "difficulty": 3,
+  "relationship": "natural-fibres-animal",
+  "domain": "science",
+  "words": [
+   "wool",
+   "silk",
+   "cashmere"
+  ],
+  "answer": "mohair",
+  "distractors": [
+   "cotton",
+   "linen",
+   "nylon",
+   "polyester"
+  ],
+  "explanation": "All are fibres that come from animals, as mohair does from goats. Cotton and linen come from plants, and nylon and polyester are man-made."
+ },
+ {
+  "id": "vc105-51",
+  "subtest": "VC",
+  "difficulty": 2,
+  "relationship": "plant-fibres",
+  "domain": "science",
+  "words": [
+   "cotton",
+   "linen",
+   "hemp"
+  ],
+  "answer": "jute",
+  "distractors": [
+   "wool",
+   "silk",
+   "nylon",
+   "leather"
+  ],
+  "explanation": "All are fibres obtained from plants, as is jute. Wool, silk and leather come from animals and nylon is man-made."
+ },
+ {
+  "id": "vc105-52",
+  "subtest": "VC",
+  "difficulty": 2,
+  "relationship": "man-made-materials",
+  "domain": "science",
+  "words": [
+   "nylon",
+   "polythene",
+   "polyester"
+  ],
+  "answer": "acrylic",
+  "distractors": [
+   "cotton",
+   "wool",
+   "leather",
+   "silk"
+  ],
+  "explanation": "All are man-made plastics or fibres, as is acrylic. Cotton, wool, leather and silk come from plants or animals."
+ },
+ {
+  "id": "vc105-53",
+  "subtest": "VC",
+  "difficulty": 1,
+  "relationship": "transparent",
+  "domain": "science",
+  "words": [
+   "glass",
+   "water",
+   "air"
+  ],
+  "answer": "diamond",
+  "distractors": [
+   "wood",
+   "iron",
+   "brick",
+   "chalk"
+  ],
+  "explanation": "All can be clear enough to see through, as diamond can. Wood, iron, brick and chalk are opaque."
+ },
+ {
+  "id": "vc105-54",
+  "subtest": "VC",
+  "difficulty": 2,
+  "relationship": "fossil-fuels",
+  "domain": "science",
+  "words": [
+   "coal",
+   "petrol",
+   "diesel"
+  ],
+  "answer": "kerosene",
+  "distractors": [
+   "wood",
+   "uranium",
+   "straw",
+   "charcoal"
+  ],
+  "explanation": "All are fuels that come from fossil deposits, as kerosene does. Wood, straw and charcoal come from recently living plants, and uranium is a nuclear fuel."
+ },
+ {
+  "id": "vc105-55",
+  "subtest": "VC",
+  "difficulty": 2,
+  "relationship": "renewable-energy",
+  "domain": "science",
+  "words": [
+   "wind",
+   "solar",
+   "tidal"
+  ],
+  "answer": "geothermal",
+  "distractors": [
+   "coal",
+   "oil",
+   "uranium",
+   "gas"
+  ],
+  "explanation": "All are renewable energy sources, as is geothermal heat. Coal, oil, gas and uranium will run out."
+ },
+ {
+  "id": "vc105-56",
+  "subtest": "VC",
+  "difficulty": 1,
+  "relationship": "gases-at-room-temperature",
+  "domain": "science",
+  "words": [
+   "oxygen",
+   "nitrogen",
+   "hydrogen"
+  ],
+  "answer": "helium",
+  "distractors": [
+   "mercury",
+   "carbon",
+   "iron",
+   "water"
+  ],
+  "explanation": "All are elements that are gases at room temperature, as is helium. Mercury is a liquid, carbon and iron are solids and water is not an element."
+ },
+ {
+  "id": "vc105-57",
+  "subtest": "VC",
+  "difficulty": 3,
+  "relationship": "elements-not-compounds",
+  "domain": "science",
+  "words": [
+   "gold",
+   "oxygen",
+   "carbon"
+  ],
+  "answer": "sulphur",
+  "distractors": [
+   "water",
+   "salt",
+   "steel",
+   "air"
+  ],
+  "explanation": "All are pure elements, as is sulphur. Water and salt are compounds, and steel and air are mixtures."
+ },
+ {
+  "id": "vc105-58",
+  "subtest": "VC",
+  "difficulty": 3,
+  "relationship": "igneous-rocks",
+  "domain": "science",
+  "words": [
+   "granite",
+   "basalt",
+   "pumice"
+  ],
+  "answer": "obsidian",
+  "distractors": [
+   "chalk",
+   "marble",
+   "slate",
+   "sandstone"
+  ],
+  "explanation": "All are igneous rocks formed from cooled molten rock, as is obsidian. Chalk and sandstone are sedimentary, and marble and slate are metamorphic."
+ },
+ {
+  "id": "vc105-59",
+  "subtest": "VC",
+  "difficulty": 3,
+  "relationship": "sedimentary-rocks",
+  "domain": "science",
+  "words": [
+   "chalk",
+   "sandstone",
+   "limestone"
+  ],
+  "answer": "shale",
+  "distractors": [
+   "granite",
+   "marble",
+   "basalt",
+   "slate"
+  ],
+  "explanation": "All are sedimentary rocks built from layers of deposits, as is shale. Granite and basalt are igneous, and marble and slate are metamorphic."
+ },
+ {
+  "id": "vc105-60",
+  "subtest": "VC",
+  "difficulty": 3,
+  "relationship": "gemstones-from-living",
+  "domain": "science",
+  "words": [
+   "pearl",
+   "amber",
+   "coral"
+  ],
+  "answer": "ivory",
+  "distractors": [
+   "ruby",
+   "emerald",
+   "opal",
+   "quartz"
+  ],
+  "explanation": "All are precious materials made by living things, as ivory is. Rubies, emeralds, opals and quartz are minerals formed in rock."
+ },
+ {
+  "id": "vc105-61",
+  "subtest": "VC",
+  "difficulty": 2,
+  "relationship": "phase-changes",
+  "domain": "science",
+  "words": [
+   "melting",
+   "freezing",
+   "boiling"
+  ],
+  "answer": "condensing",
+  "distractors": [
+   "burning",
+   "rusting",
+   "rotting",
+   "cooking"
+  ],
+  "explanation": "All are changes of state that can be reversed, as condensing is. Burning, rusting, rotting and cooking make new substances."
+ },
+ {
+  "id": "vc105-62",
+  "subtest": "VC",
+  "difficulty": 2,
+  "relationship": "irreversible-changes",
+  "domain": "science",
+  "words": [
+   "burning",
+   "rusting",
+   "rotting"
+  ],
+  "answer": "baking",
+  "distractors": [
+   "melting",
+   "freezing",
+   "dissolving",
+   "evaporating"
+  ],
+  "explanation": "All are changes that make new substances and are not easily reversed, as baking does. The others are physical changes that can be undone."
+ },
+ {
+  "id": "vc105-63",
+  "subtest": "VC",
+  "difficulty": 1,
+  "relationship": "instruments-measure",
+  "domain": "science",
+  "words": [
+   "thermometer",
+   "barometer",
+   "speedometer"
+  ],
+  "answer": "ammeter",
+  "distractors": [
+   "telescope",
+   "microscope",
+   "magnet",
+   "whistle"
+  ],
+  "explanation": "All are instruments that give a measured reading, as an ammeter does for electric current. Telescopes and microscopes magnify, and magnets and whistles measure nothing."
+ },
+ {
+  "id": "vc105-64",
+  "subtest": "VC",
+  "difficulty": 2,
+  "relationship": "units-of-force-energy",
+  "domain": "science",
+  "words": [
+   "newton",
+   "joule",
+   "watt"
+  ],
+  "answer": "volt",
+  "distractors": [
+   "metre",
+   "litre",
+   "gram",
+   "hour"
+  ],
+  "explanation": "All are units named after scientists, as is the volt. Metre, litre, gram and hour are units not named after people."
+ },
+ {
+  "id": "vc105-65",
+  "subtest": "VC",
+  "difficulty": 3,
+  "relationship": "magnifying-optics",
+  "domain": "science",
+  "words": [
+   "telescope",
+   "microscope",
+   "binoculars"
+  ],
+  "answer": "magnifier",
+  "distractors": [
+   "periscope",
+   "mirror",
+   "thermometer",
+   "window"
+  ],
+  "explanation": "All are used to make things look larger, as a magnifier is. A periscope and a mirror redirect light, a window only lets it through and a thermometer measures temperature."
+ },
+ {
+  "id": "vc105-66",
+  "subtest": "VC",
+  "difficulty": 1,
+  "relationship": "space-rocks",
+  "domain": "science",
+  "words": [
+   "asteroid",
+   "meteorite",
+   "comet"
+  ],
+  "answer": "meteoroid",
+  "distractors": [
+   "star",
+   "galaxy",
+   "nebula",
+   "planet"
+  ],
+  "explanation": "All are small bodies, mainly rock, metal or ice, from space, as is a meteoroid. Stars, galaxies, nebulae and planets are far larger."
+ },
+ {
+  "id": "vc105-67",
+  "subtest": "VC",
+  "difficulty": 3,
+  "relationship": "moons-of-planets",
+  "domain": "science",
+  "words": [
+   "Titan",
+   "Europa",
+   "Ganymede"
+  ],
+  "answer": "Callisto",
+  "distractors": [
+   "Pluto",
+   "Venus",
+   "Ceres",
+   "Sirius"
+  ],
+  "explanation": "All are moons of giant planets, as is Callisto. Pluto and Ceres are dwarf planets, Venus is a planet and Sirius is a star."
+ },
+ {
+  "id": "vc105-68",
+  "subtest": "VC",
+  "difficulty": 2,
+  "relationship": "blood-components",
+  "domain": "science",
+  "words": [
+   "plasma",
+   "platelet",
+   "antibody"
+  ],
+  "answer": "haemoglobin",
+  "distractors": [
+   "saliva",
+   "bile",
+   "sweat",
+   "mucus"
+  ],
+  "explanation": "All are found in the blood, as haemoglobin is in red cells. Saliva, bile, sweat and mucus are other body fluids."
+ },
+ {
+  "id": "vc105-69",
+  "subtest": "VC",
+  "difficulty": 2,
+  "relationship": "body-joints",
+  "domain": "science",
+  "words": [
+   "knee",
+   "elbow",
+   "wrist"
+  ],
+  "answer": "ankle",
+  "distractors": [
+   "thigh",
+   "shin",
+   "forearm",
+   "chest"
+  ],
+  "explanation": "All are joints where bones meet and move, as is the ankle. The thigh, shin, forearm and chest are regions between or away from single joints."
+ },
+ {
+  "id": "vc105-70",
+  "subtest": "VC",
+  "difficulty": 1,
+  "relationship": "teeth-types",
+  "domain": "science",
+  "words": [
+   "incisor",
+   "canine",
+   "molar"
+  ],
+  "answer": "premolar",
+  "distractors": [
+   "gum",
+   "tongue",
+   "jaw",
+   "enamel"
+  ],
+  "explanation": "All are kinds of tooth, as is the premolar. Gums, tongue and jaw are not teeth, and enamel is only the coating of a tooth."
+ },
+ {
+  "id": "vc105-71",
+  "subtest": "VC",
+  "difficulty": 3,
+  "relationship": "involuntary-actions",
+  "domain": "science",
+  "words": [
+   "sneezing",
+   "blinking",
+   "shivering"
+  ],
+  "answer": "yawning",
+  "distractors": [
+   "jumping",
+   "writing",
+   "whistling",
+   "kicking"
+  ],
+  "explanation": "All can happen automatically without our deciding, as yawning does. Jumping, writing, whistling and kicking are done on purpose."
+ },
+ {
+  "id": "vc105-72",
+  "subtest": "VC",
+  "difficulty": 2,
+  "relationship": "parts-of-eye",
+  "domain": "science",
+  "words": [
+   "retina",
+   "iris",
+   "pupil"
+  ],
+  "answer": "cornea",
+  "distractors": [
+   "eardrum",
+   "eyebrow",
+   "nostril",
+   "cochlea"
+  ],
+  "explanation": "All are parts of the eyeball, as is the cornea. An eyebrow is near the eye but not part of it, and the others belong to the ear or nose."
+ },
+ {
+  "id": "vc105-73",
+  "subtest": "VC",
+  "difficulty": 3,
+  "relationship": "parts-of-ear",
+  "domain": "science",
+  "words": [
+   "eardrum",
+   "cochlea",
+   "hammer"
+  ],
+  "answer": "anvil",
+  "distractors": [
+   "retina",
+   "larynx",
+   "sinus",
+   "tonsil"
+  ],
+  "explanation": "All are parts inside the ear, as is the anvil bone. A retina is in the eye and the larynx, sinus and tonsil are in the throat or nose."
+ },
+ {
+  "id": "vc105-74",
+  "subtest": "VC",
+  "difficulty": 1,
+  "relationship": "natural-disasters-from-earth",
+  "domain": "science",
+  "words": [
+   "earthquake",
+   "eruption",
+   "tsunami"
+  ],
+  "answer": "landslide",
+  "distractors": [
+   "hurricane",
+   "drought",
+   "blizzard",
+   "tornado"
+  ],
+  "explanation": "All are sudden hazards involving movement of the Earth or its surface, as a landslide is. The others are caused by weather."
+ },
+ {
+  "id": "vc105-75",
+  "subtest": "VC",
+  "difficulty": 2,
+  "relationship": "frozen-water-forms",
+  "domain": "science",
+  "words": [
+   "glacier",
+   "iceberg",
+   "icicle"
+  ],
+  "answer": "hailstone",
+  "distractors": [
+   "puddle",
+   "geyser",
+   "steam",
+   "dew"
+  ],
+  "explanation": "All are made of ice, as a hailstone is. Puddles, geysers, steam and dew are water in liquid or gas form."
+ },
+ {
+  "id": "vc105-76",
+  "subtest": "VC",
+  "difficulty": 3,
+  "relationship": "herbivores",
+  "domain": "science",
+  "words": [
+   "cow",
+   "rabbit",
+   "deer"
+  ],
+  "answer": "giraffe",
+  "distractors": [
+   "bear",
+   "pig",
+   "wolf",
+   "fox"
+  ],
+  "explanation": "All are mammals that eat only plants as their natural diet, as the giraffe does. Bears, pigs and foxes eat both plants and animals, and wolves eat meat."
+ },
+ {
+  "id": "vc105-77",
+  "subtest": "VC",
+  "difficulty": 2,
+  "relationship": "cud-chewers",
+  "domain": "science",
+  "words": [
+   "cow",
+   "sheep",
+   "goat"
+  ],
+  "answer": "deer",
+  "distractors": [
+   "horse",
+   "rabbit",
+   "pig",
+   "elephant"
+  ],
+  "explanation": "All chew the cud, bringing food back from a special stomach, as deer do. Horses, rabbits, pigs and elephants eat plants but do not chew the cud."
+ },
+ {
+  "id": "vc105-78",
+  "subtest": "VC",
+  "difficulty": 1,
+  "relationship": "animals-with-horns-antlers",
+  "domain": "science",
+  "words": [
+   "bull",
+   "ram",
+   "stag"
+  ],
+  "answer": "rhinoceros",
+  "distractors": [
+   "horse",
+   "camel",
+   "zebra",
+   "donkey"
+  ],
+  "explanation": "All are large animals that can carry horns or antlers, as the rhinoceros does. Horses, camels, zebras and donkeys have none."
+ },
+ {
+  "id": "vc105-79",
+  "subtest": "VC",
+  "difficulty": 3,
+  "relationship": "cold-blooded-fish",
+  "domain": "science",
+  "words": [
+   "shark",
+   "salmon",
+   "eel"
+  ],
+  "answer": "seahorse",
+  "distractors": [
+   "whale",
+   "dolphin",
+   "starfish",
+   "jellyfish"
+  ],
+  "explanation": "All are fish, as is the seahorse despite its unusual shape. Whales and dolphins are mammals, and starfish and jellyfish are not fish."
+ },
+ {
+  "id": "vc105-80",
+  "subtest": "VC",
+  "difficulty": 3,
+  "relationship": "animals-backbone",
+  "domain": "science",
+  "words": [
+   "frog",
+   "eagle",
+   "trout"
+  ],
+  "answer": "mouse",
+  "distractors": [
+   "worm",
+   "snail",
+   "crab",
+   "beetle"
+  ],
+  "explanation": "All have a backbone, as a mouse does. Worms, snails, crabs and beetles are invertebrates."
+ },
+ {
+  "id": "vc105-81",
+  "subtest": "VC",
+  "difficulty": 1,
+  "relationship": "invertebrates",
+  "domain": "science",
+  "words": [
+   "worm",
+   "snail",
+   "jellyfish"
+  ],
+  "answer": "starfish",
+  "distractors": [
+   "snake",
+   "eel",
+   "seahorse",
+   "newt"
+  ],
+  "explanation": "All are animals without a backbone, as is the starfish. Snakes, eels, seahorses and newts all have one."
+ },
+ {
+  "id": "vc105-82",
+  "subtest": "VC",
+  "difficulty": 2,
+  "relationship": "luminous-living",
+  "domain": "science",
+  "words": [
+   "firefly",
+   "glow-worm",
+   "anglerfish"
+  ],
+  "answer": "lanternfish",
+  "distractors": [
+   "moth",
+   "cricket",
+   "goldfish",
+   "cat"
+  ],
+  "explanation": "All are animals that make their own light, as the lanternfish does. Moths, crickets, goldfish and cats do not, although a cat's eyes can reflect light."
+ },
+ {
+  "id": "vc105-83",
+  "subtest": "VC",
+  "difficulty": 2,
+  "relationship": "evergreen-plants",
+  "domain": "science",
+  "words": [
+   "holly",
+   "ivy",
+   "pine"
+  ],
+  "answer": "laurel",
+  "distractors": [
+   "oak",
+   "birch",
+   "beech",
+   "daffodil"
+  ],
+  "explanation": "All keep their green leaves all year, as laurel does. Oak, birch and beech shed their leaves in autumn and a daffodil dies back."
+ },
+ {
+  "id": "vc105-84",
+  "subtest": "VC",
+  "difficulty": 2,
+  "relationship": "pollinators",
+  "domain": "science",
+  "words": [
+   "bee",
+   "butterfly",
+   "hummingbird"
+  ],
+  "answer": "hoverfly",
+  "distractors": [
+   "spider",
+   "worm",
+   "frog",
+   "snail"
+  ],
+  "explanation": "All feed on nectar and carry pollen between flowers, as the hoverfly does. Spiders, worms, frogs and snails are not nectar-feeding pollinators."
+ },
+ {
+  "id": "vc105-85",
+  "subtest": "VC",
+  "difficulty": 3,
+  "relationship": "poor-electrical-conductors",
+  "domain": "science",
+  "words": [
+   "rubber",
+   "plastic",
+   "glass"
+  ],
+  "answer": "porcelain",
+  "distractors": [
+   "copper",
+   "graphite",
+   "aluminium",
+   "steel"
+  ],
+  "explanation": "All are insulators that do not let electricity pass easily, as porcelain does. Copper, aluminium and steel are metals, and graphite also conducts."
+ },
+ {
+  "id": "vc105-86",
+  "subtest": "VC",
+  "difficulty": 2,
+  "relationship": "heart-and-vessels",
+  "domain": "science",
+  "words": [
+   "heart",
+   "artery",
+   "vein"
+  ],
+  "answer": "capillary",
+  "distractors": [
+   "lung",
+   "nerve",
+   "muscle",
+   "windpipe"
+  ],
+  "explanation": "All are parts of the system that carries blood round the body, as capillaries are. Lungs, nerves and windpipe belong to other systems, and muscle moves the body."
+ },
+ {
+  "id": "vc105-87",
+  "subtest": "VC",
+  "difficulty": 2,
+  "relationship": "space-explorers-objects",
+  "domain": "science",
+  "words": [
+   "satellite",
+   "probe",
+   "rover"
+  ],
+  "answer": "lander",
+  "distractors": [
+   "comet",
+   "asteroid",
+   "meteor",
+   "planet"
+  ],
+  "explanation": "All are machines built by people and sent into space, as a lander is. Comets, asteroids, meteors and planets are natural."
+ },
+ {
+  "id": "vc105-88",
+  "subtest": "VC",
+  "difficulty": 1,
+  "relationship": "weather-descriptions",
+  "domain": "science",
+  "words": [
+   "sunny",
+   "windy",
+   "foggy"
+  ],
+  "answer": "cloudy",
+  "distractors": [
+   "winter",
+   "thermometer",
+   "forecast",
+   "climate"
+  ],
+  "explanation": "All are words describing what the weather is like, as cloudy does. Winter is a season, a thermometer is an instrument and forecast and climate are not descriptions of a day."
+ },
+ {
+  "id": "vc105-89",
+  "subtest": "VC",
+  "difficulty": 1,
+  "relationship": "muscles",
+  "domain": "science",
+  "words": [
+   "biceps",
+   "triceps",
+   "hamstring"
+  ],
+  "answer": "calf",
+  "distractors": [
+   "femur",
+   "lung",
+   "tendon",
+   "kidney"
+  ],
+  "explanation": "All are muscles, as is the calf. The femur is a bone, a tendon joins muscle to bone and the lung and kidney are organs."
+ },
+ {
+  "id": "vc105-90",
+  "subtest": "VC",
+  "difficulty": 3,
+  "relationship": "animals-that-lay-eggs",
+  "domain": "science",
+  "words": [
+   "turtle",
+   "penguin",
+   "salmon"
+  ],
+  "answer": "platypus",
+  "distractors": [
+   "dolphin",
+   "bat",
+   "whale",
+   "kangaroo"
+  ],
+  "explanation": "All lay eggs, as the platypus does even though it is a mammal. Dolphins, bats, whales and kangaroos give birth to live young."
+ }
+]

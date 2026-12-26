@@ -1,0 +1,1802 @@
+[
+ {
+  "id": "va105-01",
+  "subtest": "VA",
+  "difficulty": 3,
+  "relationship": "problem-remedy",
+  "domain": "everyday",
+  "words": [
+   "grievance",
+   "redress",
+   "misunderstanding"
+  ],
+  "answer": "clarification",
+  "distractors": [
+   "quarrel",
+   "confusion",
+   "argument",
+   "mistake"
+  ],
+  "explanation": "A grievance is put right by redress; a misunderstanding is put right by clarification."
+ },
+ {
+  "id": "va105-02",
+  "subtest": "VA",
+  "difficulty": 1,
+  "relationship": "cause-effect",
+  "domain": "everyday",
+  "words": [
+   "rehearsal",
+   "confidence",
+   "neglect"
+  ],
+  "answer": "decay",
+  "distractors": [
+   "ruin",
+   "abandonment",
+   "garden",
+   "carelessness"
+  ],
+  "explanation": "Rehearsal results in confidence; neglect results in decay."
+ },
+ {
+  "id": "va105-03",
+  "subtest": "VA",
+  "difficulty": 2,
+  "relationship": "cause-effect",
+  "domain": "everyday",
+  "words": [
+   "fatigue",
+   "yawning",
+   "embarrassment"
+  ],
+  "answer": "blushing",
+  "distractors": [
+   "shame",
+   "mistake",
+   "shyness",
+   "apology"
+  ],
+  "explanation": "Fatigue causes yawning; embarrassment causes blushing."
+ },
+ {
+  "id": "va105-04",
+  "subtest": "VA",
+  "difficulty": 2,
+  "relationship": "defining-lack",
+  "domain": "everyday",
+  "words": [
+   "tactless",
+   "diplomacy",
+   "gullible"
+  ],
+  "answer": "suspicion",
+  "distractors": [
+   "trickery",
+   "belief",
+   "fool",
+   "fraud"
+  ],
+  "explanation": "A tactless person lacks diplomacy; a gullible person lacks suspicion."
+ },
+ {
+  "id": "va105-05",
+  "subtest": "VA",
+  "difficulty": 3,
+  "relationship": "adult-young",
+  "domain": "nature",
+  "words": [
+   "pigeon",
+   "squab",
+   "hawk"
+  ],
+  "answer": "eyas",
+  "distractors": [
+   "falconer",
+   "talon",
+   "prey",
+   "nest"
+  ],
+  "explanation": "A young pigeon is a squab; a young hawk is an eyas."
+ },
+ {
+  "id": "va105-06",
+  "subtest": "VA",
+  "difficulty": 1,
+  "relationship": "problem-remedy",
+  "domain": "everyday",
+  "words": [
+   "darkness",
+   "lamp",
+   "cold"
+  ],
+  "answer": "heater",
+  "distractors": [
+   "winter",
+   "ice",
+   "shiver",
+   "snow"
+  ],
+  "explanation": "A lamp is the remedy for darkness; a heater is the remedy for cold."
+ },
+ {
+  "id": "va105-07",
+  "subtest": "VA",
+  "difficulty": 1,
+  "relationship": "defining-lack",
+  "domain": "everyday",
+  "words": [
+   "coward",
+   "courage",
+   "liar"
+  ],
+  "answer": "truthfulness",
+  "distractors": [
+   "lie",
+   "trick",
+   "excuse",
+   "story"
+  ],
+  "explanation": "A coward lacks courage; a liar lacks truthfulness."
+ },
+ {
+  "id": "va105-08",
+  "subtest": "VA",
+  "difficulty": 3,
+  "relationship": "adult-young",
+  "domain": "nature",
+  "words": [
+   "oak",
+   "sapling",
+   "fish"
+  ],
+  "answer": "fry",
+  "distractors": [
+   "shoal",
+   "gill",
+   "roe",
+   "fin"
+  ],
+  "explanation": "A sapling is a young oak; a fry is a young fish."
+ },
+ {
+  "id": "va105-09",
+  "subtest": "VA",
+  "difficulty": 1,
+  "relationship": "cause-effect",
+  "domain": "everyday",
+  "words": [
+   "joke",
+   "laughter",
+   "tragedy"
+  ],
+  "answer": "grief",
+  "distractors": [
+   "theatre",
+   "disaster",
+   "play",
+   "actor"
+  ],
+  "explanation": "A joke produces laughter; a tragedy produces grief."
+ },
+ {
+  "id": "va105-10",
+  "subtest": "VA",
+  "difficulty": 3,
+  "relationship": "defining-quality",
+  "domain": "everyday",
+  "words": [
+   "oracle",
+   "foresight",
+   "polymath"
+  ],
+  "answer": "versatility",
+  "distractors": [
+   "university",
+   "mathematics",
+   "book",
+   "specialist"
+  ],
+  "explanation": "An oracle is known for foresight; a polymath is known for versatility across many subjects."
+ },
+ {
+  "id": "va105-11",
+  "subtest": "VA",
+  "difficulty": 1,
+  "relationship": "cause-effect",
+  "domain": "everyday",
+  "words": [
+   "exercise",
+   "fitness",
+   "practice"
+  ],
+  "answer": "skill",
+  "distractors": [
+   "coach",
+   "rehearsal",
+   "piano",
+   "training"
+  ],
+  "explanation": "Regular exercise brings about fitness; regular practice brings about skill."
+ },
+ {
+  "id": "va105-12",
+  "subtest": "VA",
+  "difficulty": 2,
+  "relationship": "symbol-meaning",
+  "domain": "everyday",
+  "words": [
+   "laurel",
+   "victory",
+   "olive"
+  ],
+  "answer": "truce",
+  "distractors": [
+   "oil",
+   "tree",
+   "grove",
+   "fruit"
+  ],
+  "explanation": "A laurel wreath signifies victory; an olive branch signifies a truce."
+ },
+ {
+  "id": "va105-13",
+  "subtest": "VA",
+  "difficulty": 2,
+  "relationship": "defining-quality",
+  "domain": "everyday",
+  "words": [
+   "gossamer",
+   "delicacy",
+   "granite"
+  ],
+  "answer": "sturdiness",
+  "distractors": [
+   "quarry",
+   "rock",
+   "statue",
+   "mountain"
+  ],
+  "explanation": "Gossamer is known for its delicacy; granite is known for its sturdiness."
+ },
+ {
+  "id": "va105-14",
+  "subtest": "VA",
+  "difficulty": 3,
+  "relationship": "defining-lack",
+  "domain": "everyday",
+  "words": [
+   "interloper",
+   "invitation",
+   "stowaway"
+  ],
+  "answer": "ticket",
+  "distractors": [
+   "ship",
+   "cargo",
+   "harbour",
+   "voyage"
+  ],
+  "explanation": "An interloper is present without an invitation; a stowaway travels without a ticket."
+ },
+ {
+  "id": "va105-15",
+  "subtest": "VA",
+  "difficulty": 1,
+  "relationship": "defining-lack",
+  "domain": "everyday",
+  "words": [
+   "silence",
+   "noise",
+   "darkness"
+  ],
+  "answer": "light",
+  "distractors": [
+   "night",
+   "shadow",
+   "lamp",
+   "sleep"
+  ],
+  "explanation": "Silence is the absence of noise; darkness is the absence of light."
+ },
+ {
+  "id": "va105-16",
+  "subtest": "VA",
+  "difficulty": 3,
+  "relationship": "defining-lack",
+  "domain": "everyday",
+  "words": [
+   "charlatan",
+   "honesty",
+   "philistine"
+  ],
+  "answer": "culture",
+  "distractors": [
+   "museum",
+   "insult",
+   "money",
+   "painting"
+  ],
+  "explanation": "A charlatan is lacking in honesty; a philistine is lacking in culture."
+ },
+ {
+  "id": "va105-17",
+  "subtest": "VA",
+  "difficulty": 1,
+  "relationship": "cause-effect",
+  "domain": "everyday",
+  "words": [
+   "tickle",
+   "giggle",
+   "fright"
+  ],
+  "answer": "scream",
+  "distractors": [
+   "fear",
+   "horror",
+   "monster",
+   "nightmare"
+  ],
+  "explanation": "A tickle can make someone giggle; a fright can make someone scream."
+ },
+ {
+  "id": "va105-18",
+  "subtest": "VA",
+  "difficulty": 1,
+  "relationship": "defining-quality",
+  "domain": "nature",
+  "words": [
+   "sponge",
+   "absorbency",
+   "elastic"
+  ],
+  "answer": "stretchiness",
+  "distractors": [
+   "band",
+   "waistband",
+   "rubber",
+   "snap"
+  ],
+  "explanation": "The defining quality of a sponge is absorbency; that of elastic is stretchiness."
+ },
+ {
+  "id": "va105-19",
+  "subtest": "VA",
+  "difficulty": 2,
+  "relationship": "problem-remedy",
+  "domain": "everyday",
+  "words": [
+   "squeak",
+   "oil",
+   "crease"
+  ],
+  "answer": "iron",
+  "distractors": [
+   "fold",
+   "paper",
+   "shirt",
+   "wrinkle"
+  ],
+  "explanation": "Oil cures a squeak; an iron removes a crease."
+ },
+ {
+  "id": "va105-20",
+  "subtest": "VA",
+  "difficulty": 2,
+  "relationship": "symbol-meaning",
+  "domain": "everyday",
+  "words": [
+   "dove",
+   "peace",
+   "owl"
+  ],
+  "answer": "wisdom",
+  "distractors": [
+   "hunting",
+   "feather",
+   "forest",
+   "hoot"
+  ],
+  "explanation": "A dove is a symbol of peace; an owl is a symbol of wisdom."
+ },
+ {
+  "id": "va105-21",
+  "subtest": "VA",
+  "difficulty": 2,
+  "relationship": "cause-effect",
+  "domain": "everyday",
+  "words": [
+   "insult",
+   "resentment",
+   "compliment"
+  ],
+  "answer": "pleasure",
+  "distractors": [
+   "praise",
+   "flattery",
+   "remark",
+   "kindness"
+  ],
+  "explanation": "An insult causes resentment; a compliment causes pleasure."
+ },
+ {
+  "id": "va105-22",
+  "subtest": "VA",
+  "difficulty": 2,
+  "relationship": "defining-lack",
+  "domain": "nature",
+  "words": [
+   "desert",
+   "rainfall",
+   "vacuum"
+  ],
+  "answer": "air",
+  "distractors": [
+   "space",
+   "pump",
+   "cleaner",
+   "dust"
+  ],
+  "explanation": "A desert is marked by a lack of rainfall; a vacuum is marked by a lack of air."
+ },
+ {
+  "id": "va105-23",
+  "subtest": "VA",
+  "difficulty": 1,
+  "relationship": "problem-remedy",
+  "domain": "everyday",
+  "words": [
+   "fracture",
+   "splint",
+   "cut"
+  ],
+  "answer": "bandage",
+  "distractors": [
+   "knife",
+   "blood",
+   "scar",
+   "wound"
+  ],
+  "explanation": "A splint is used to treat a fracture; a bandage is used to treat a cut."
+ },
+ {
+  "id": "va105-24",
+  "subtest": "VA",
+  "difficulty": 2,
+  "relationship": "defining-lack",
+  "domain": "everyday",
+  "words": [
+   "naive",
+   "worldliness",
+   "reckless"
+  ],
+  "answer": "caution",
+  "distractors": [
+   "danger",
+   "speed",
+   "courage",
+   "accident"
+  ],
+  "explanation": "A naive person lacks worldliness; a reckless person lacks caution."
+ },
+ {
+  "id": "va105-25",
+  "subtest": "VA",
+  "difficulty": 1,
+  "relationship": "problem-remedy",
+  "domain": "everyday",
+  "words": [
+   "hunger",
+   "meal",
+   "dirt"
+  ],
+  "answer": "wash",
+  "distractors": [
+   "soil",
+   "mud",
+   "stain",
+   "apron"
+  ],
+  "explanation": "A meal gets rid of hunger; a wash gets rid of dirt."
+ },
+ {
+  "id": "va105-26",
+  "subtest": "VA",
+  "difficulty": 1,
+  "relationship": "problem-remedy",
+  "domain": "everyday",
+  "words": [
+   "leak",
+   "patch",
+   "weeds"
+  ],
+  "answer": "weeding",
+  "distractors": [
+   "garden",
+   "flower",
+   "watering",
+   "seed"
+  ],
+  "explanation": "A patch deals with a leak; weeding deals with weeds."
+ },
+ {
+  "id": "va105-27",
+  "subtest": "VA",
+  "difficulty": 2,
+  "relationship": "adult-young",
+  "domain": "nature",
+  "words": [
+   "hare",
+   "leveret",
+   "goose"
+  ],
+  "answer": "gosling",
+  "distractors": [
+   "gander",
+   "flock",
+   "duckling",
+   "feather"
+  ],
+  "explanation": "A young hare is a leveret; a young goose is a gosling."
+ },
+ {
+  "id": "va105-28",
+  "subtest": "VA",
+  "difficulty": 3,
+  "relationship": "symbol-meaning",
+  "domain": "everyday",
+  "words": [
+   "serpent",
+   "treachery",
+   "lamb"
+  ],
+  "answer": "innocence",
+  "distractors": [
+   "wool",
+   "shepherd",
+   "flock",
+   "meadow"
+  ],
+  "explanation": "A serpent is an emblem of treachery; a lamb is an emblem of innocence."
+ },
+ {
+  "id": "va105-29",
+  "subtest": "VA",
+  "difficulty": 1,
+  "relationship": "adult-young",
+  "domain": "nature",
+  "words": [
+   "horse",
+   "foal",
+   "sheep"
+  ],
+  "answer": "lamb",
+  "distractors": [
+   "ewe",
+   "ram",
+   "wool",
+   "flock"
+  ],
+  "explanation": "A young horse is a foal; a young sheep is a lamb."
+ },
+ {
+  "id": "va105-30",
+  "subtest": "VA",
+  "difficulty": 2,
+  "relationship": "cause-effect",
+  "domain": "nature",
+  "words": [
+   "overgrazing",
+   "desertification",
+   "deforestation"
+  ],
+  "answer": "erosion",
+  "distractors": [
+   "logging",
+   "timber",
+   "axe",
+   "forestry"
+  ],
+  "explanation": "Overgrazing can cause desertification; deforestation can cause soil erosion."
+ },
+ {
+  "id": "va105-31",
+  "subtest": "VA",
+  "difficulty": 2,
+  "relationship": "symbol-meaning",
+  "domain": "everyday",
+  "words": [
+   "anchor",
+   "steadfastness",
+   "phoenix"
+  ],
+  "answer": "rebirth",
+  "distractors": [
+   "flame",
+   "ash",
+   "legend",
+   "bird"
+  ],
+  "explanation": "An anchor symbolises steadfastness; a phoenix symbolises rebirth."
+ },
+ {
+  "id": "va105-32",
+  "subtest": "VA",
+  "difficulty": 3,
+  "relationship": "defining-lack",
+  "domain": "everyday",
+  "words": [
+   "impostor",
+   "authenticity",
+   "tyro"
+  ],
+  "answer": "expertise",
+  "distractors": [
+   "beginner",
+   "lesson",
+   "youth",
+   "enthusiasm"
+  ],
+  "explanation": "An impostor lacks authenticity; a tyro, or beginner, lacks expertise."
+ },
+ {
+  "id": "va105-33",
+  "subtest": "VA",
+  "difficulty": 3,
+  "relationship": "defining-lack",
+  "domain": "everyday",
+  "words": [
+   "novice",
+   "experience",
+   "sceptic"
+  ],
+  "answer": "belief",
+  "distractors": [
+   "doubt",
+   "question",
+   "enquiry",
+   "argument"
+  ],
+  "explanation": "A novice lacks experience; a sceptic lacks belief."
+ },
+ {
+  "id": "va105-34",
+  "subtest": "VA",
+  "difficulty": 2,
+  "relationship": "defining-lack",
+  "domain": "everyday",
+  "words": [
+   "insipid",
+   "flavour",
+   "monotonous"
+  ],
+  "answer": "variety",
+  "distractors": [
+   "sound",
+   "speech",
+   "boredom",
+   "repetition"
+  ],
+  "explanation": "Something insipid lacks flavour; something monotonous lacks variety."
+ },
+ {
+  "id": "va105-35",
+  "subtest": "VA",
+  "difficulty": 1,
+  "relationship": "adult-young",
+  "domain": "nature",
+  "words": [
+   "goat",
+   "kid",
+   "bear"
+  ],
+  "answer": "cub",
+  "distractors": [
+   "den",
+   "paw",
+   "honey",
+   "grizzly"
+  ],
+  "explanation": "A young goat is a kid; a young bear is a cub."
+ },
+ {
+  "id": "va105-36",
+  "subtest": "VA",
+  "difficulty": 3,
+  "relationship": "symbol-meaning",
+  "domain": "everyday",
+  "words": [
+   "cornucopia",
+   "abundance",
+   "hourglass"
+  ],
+  "answer": "transience",
+  "distractors": [
+   "sand",
+   "glass",
+   "clock",
+   "patience"
+  ],
+  "explanation": "A cornucopia stands for abundance; an hourglass stands for transience, the passing of life."
+ },
+ {
+  "id": "va105-37",
+  "subtest": "VA",
+  "difficulty": 1,
+  "relationship": "cause-effect",
+  "domain": "nature",
+  "words": [
+   "spark",
+   "fire",
+   "germ"
+  ],
+  "answer": "disease",
+  "distractors": [
+   "doctor",
+   "soap",
+   "microbe",
+   "medicine"
+  ],
+  "explanation": "A spark can start a fire; a germ can start a disease."
+ },
+ {
+  "id": "va105-38",
+  "subtest": "VA",
+  "difficulty": 2,
+  "relationship": "symbol-meaning",
+  "domain": "everyday",
+  "words": [
+   "sunrise",
+   "beginning",
+   "sunset"
+  ],
+  "answer": "ending",
+  "distractors": [
+   "evening",
+   "horizon",
+   "west",
+   "colour"
+  ],
+  "explanation": "Sunrise is used to symbolise a beginning; sunset is used to symbolise an ending."
+ },
+ {
+  "id": "va105-39",
+  "subtest": "VA",
+  "difficulty": 2,
+  "relationship": "problem-remedy",
+  "domain": "everyday",
+  "words": [
+   "error",
+   "correction",
+   "damage"
+  ],
+  "answer": "repair",
+  "distractors": [
+   "harm",
+   "accident",
+   "breakage",
+   "blame"
+  ],
+  "explanation": "An error is put right by correction; damage is put right by repair."
+ },
+ {
+  "id": "va105-40",
+  "subtest": "VA",
+  "difficulty": 1,
+  "relationship": "defining-lack",
+  "domain": "everyday",
+  "words": [
+   "bald",
+   "hair",
+   "toothless"
+  ],
+  "answer": "teeth",
+  "distractors": [
+   "gums",
+   "dentist",
+   "smile",
+   "mouth"
+  ],
+  "explanation": "A bald head has no hair; a toothless mouth has no teeth."
+ },
+ {
+  "id": "va105-41",
+  "subtest": "VA",
+  "difficulty": 3,
+  "relationship": "defining-lack",
+  "domain": "everyday",
+  "words": [
+   "parched",
+   "moisture",
+   "gaunt"
+  ],
+  "answer": "flesh",
+  "distractors": [
+   "bone",
+   "hunger",
+   "face",
+   "illness"
+  ],
+  "explanation": "Something parched lacks moisture; someone gaunt lacks flesh."
+ },
+ {
+  "id": "va105-42",
+  "subtest": "VA",
+  "difficulty": 2,
+  "relationship": "problem-remedy",
+  "domain": "nature",
+  "words": [
+   "scurvy",
+   "citrus",
+   "anaemia"
+  ],
+  "answer": "iron",
+  "distractors": [
+   "blood",
+   "pallor",
+   "tiredness",
+   "doctor"
+  ],
+  "explanation": "Citrus fruit remedies scurvy; iron remedies the common kind of anaemia."
+ },
+ {
+  "id": "va105-43",
+  "subtest": "VA",
+  "difficulty": 3,
+  "relationship": "defining-quality",
+  "domain": "everyday",
+  "words": [
+   "sycophant",
+   "flattery",
+   "braggart"
+  ],
+  "answer": "boasting",
+  "distractors": [
+   "medal",
+   "modesty",
+   "audience",
+   "success"
+  ],
+  "explanation": "A sycophant is known for flattery; a braggart is known for boasting."
+ },
+ {
+  "id": "va105-44",
+  "subtest": "VA",
+  "difficulty": 2,
+  "relationship": "problem-remedy",
+  "domain": "everyday",
+  "words": [
+   "myopia",
+   "spectacles",
+   "deafness"
+  ],
+  "answer": "hearing-aid",
+  "distractors": [
+   "ear",
+   "noise",
+   "earplug",
+   "music"
+  ],
+  "explanation": "Spectacles help to correct myopia; a hearing aid helps with deafness."
+ },
+ {
+  "id": "va105-45",
+  "subtest": "VA",
+  "difficulty": 2,
+  "relationship": "cause-effect",
+  "domain": "nature",
+  "words": [
+   "evaporation",
+   "cloud",
+   "sedimentation"
+  ],
+  "answer": "delta",
+  "distractors": [
+   "river",
+   "silt",
+   "pebble",
+   "current"
+  ],
+  "explanation": "Evaporation leads to the forming of a cloud; sedimentation leads to the forming of a delta."
+ },
+ {
+  "id": "va105-46",
+  "subtest": "VA",
+  "difficulty": 1,
+  "relationship": "symbol-meaning",
+  "domain": "everyday",
+  "words": [
+   "skull",
+   "danger",
+   "heart"
+  ],
+  "answer": "love",
+  "distractors": [
+   "blood",
+   "pulse",
+   "chest",
+   "doctor"
+  ],
+  "explanation": "A skull sign stands for danger; a heart sign stands for love."
+ },
+ {
+  "id": "va105-47",
+  "subtest": "VA",
+  "difficulty": 2,
+  "relationship": "cause-effect",
+  "domain": "everyday",
+  "words": [
+   "negligence",
+   "accident",
+   "diligence"
+  ],
+  "answer": "success",
+  "distractors": [
+   "effort",
+   "homework",
+   "student",
+   "carefulness"
+  ],
+  "explanation": "Negligence tends to lead to an accident; diligence tends to lead to success."
+ },
+ {
+  "id": "va105-48",
+  "subtest": "VA",
+  "difficulty": 1,
+  "relationship": "defining-quality",
+  "domain": "nature",
+  "words": [
+   "diamond",
+   "hardness",
+   "feather"
+  ],
+  "answer": "lightness",
+  "distractors": [
+   "bird",
+   "wing",
+   "pillow",
+   "flight"
+  ],
+  "explanation": "A diamond is noted for its hardness; a feather is noted for its lightness."
+ },
+ {
+  "id": "va105-49",
+  "subtest": "VA",
+  "difficulty": 2,
+  "relationship": "problem-remedy",
+  "domain": "everyday",
+  "words": [
+   "drought",
+   "irrigation",
+   "flooding"
+  ],
+  "answer": "drainage",
+  "distractors": [
+   "rainfall",
+   "river",
+   "umbrella",
+   "boat"
+  ],
+  "explanation": "Irrigation is a remedy for drought; drainage is a remedy for flooding."
+ },
+ {
+  "id": "va105-50",
+  "subtest": "VA",
+  "difficulty": 2,
+  "relationship": "defining-lack",
+  "domain": "everyday",
+  "words": [
+   "barren",
+   "vegetation",
+   "destitute"
+  ],
+  "answer": "money",
+  "distractors": [
+   "charity",
+   "begging",
+   "poverty",
+   "beggar"
+  ],
+  "explanation": "Barren land is without vegetation; a destitute person is without money."
+ },
+ {
+  "id": "va105-51",
+  "subtest": "VA",
+  "difficulty": 2,
+  "relationship": "symbol-meaning",
+  "domain": "everyday",
+  "words": [
+   "lion",
+   "courage",
+   "fox"
+  ],
+  "answer": "cunning",
+  "distractors": [
+   "hunt",
+   "den",
+   "cub",
+   "tail"
+  ],
+  "explanation": "A lion is a symbol of courage; a fox is a symbol of cunning."
+ },
+ {
+  "id": "va105-52",
+  "subtest": "VA",
+  "difficulty": 2,
+  "relationship": "defining-quality",
+  "domain": "everyday",
+  "words": [
+   "sage",
+   "wisdom",
+   "stoic"
+  ],
+  "answer": "endurance",
+  "distractors": [
+   "complaint",
+   "pain",
+   "philosopher",
+   "misfortune"
+  ],
+  "explanation": "A sage is known for wisdom; a stoic is known for endurance."
+ },
+ {
+  "id": "va105-53",
+  "subtest": "VA",
+  "difficulty": 2,
+  "relationship": "symbol-meaning",
+  "domain": "everyday",
+  "words": [
+   "halo",
+   "holiness",
+   "horns"
+  ],
+  "answer": "wickedness",
+  "distractors": [
+   "goat",
+   "bull",
+   "antlers",
+   "head"
+  ],
+  "explanation": "A halo drawn on a figure signals holiness; horns drawn on a figure signal wickedness."
+ },
+ {
+  "id": "va105-54",
+  "subtest": "VA",
+  "difficulty": 1,
+  "relationship": "problem-remedy",
+  "domain": "everyday",
+  "words": [
+   "thirst",
+   "drink",
+   "fatigue"
+  ],
+  "answer": "rest",
+  "distractors": [
+   "work",
+   "yawn",
+   "tiredness",
+   "effort"
+  ],
+  "explanation": "A drink relieves thirst; rest relieves fatigue."
+ },
+ {
+  "id": "va105-55",
+  "subtest": "VA",
+  "difficulty": 3,
+  "relationship": "problem-remedy",
+  "domain": "everyday",
+  "words": [
+   "insolvency",
+   "bailout",
+   "impasse"
+  ],
+  "answer": "compromise",
+  "distractors": [
+   "deadlock",
+   "dispute",
+   "refusal",
+   "obstacle"
+  ],
+  "explanation": "A bailout can rescue someone from insolvency; a compromise can rescue people from an impasse."
+ },
+ {
+  "id": "va105-56",
+  "subtest": "VA",
+  "difficulty": 2,
+  "relationship": "adult-young",
+  "domain": "nature",
+  "words": [
+   "salmon",
+   "parr",
+   "frog"
+  ],
+  "answer": "tadpole",
+  "distractors": [
+   "toad",
+   "pond",
+   "spawn",
+   "newt"
+  ],
+  "explanation": "A young salmon is a parr; a young frog is a tadpole."
+ },
+ {
+  "id": "va105-57",
+  "subtest": "VA",
+  "difficulty": 1,
+  "relationship": "adult-young",
+  "domain": "nature",
+  "words": [
+   "swan",
+   "cygnet",
+   "eel"
+  ],
+  "answer": "elver",
+  "distractors": [
+   "fish",
+   "river",
+   "snake",
+   "net"
+  ],
+  "explanation": "A young swan is a cygnet; a young eel is an elver."
+ },
+ {
+  "id": "va105-58",
+  "subtest": "VA",
+  "difficulty": 2,
+  "relationship": "defining-lack",
+  "domain": "everyday",
+  "words": [
+   "hermit",
+   "company",
+   "insomniac"
+  ],
+  "answer": "sleep",
+  "distractors": [
+   "bed",
+   "night",
+   "pillow",
+   "dream"
+  ],
+  "explanation": "A hermit is someone who goes without company; an insomniac is someone who goes without sleep."
+ },
+ {
+  "id": "va105-59",
+  "subtest": "VA",
+  "difficulty": 2,
+  "relationship": "cause-effect",
+  "domain": "nature",
+  "words": [
+   "vibration",
+   "sound",
+   "combustion"
+  ],
+  "answer": "heat",
+  "distractors": [
+   "fuel",
+   "oxygen",
+   "match",
+   "engine"
+  ],
+  "explanation": "Vibration produces sound; combustion produces heat."
+ },
+ {
+  "id": "va105-60",
+  "subtest": "VA",
+  "difficulty": 3,
+  "relationship": "defining-lack",
+  "domain": "everyday",
+  "words": [
+   "dilettante",
+   "commitment",
+   "curmudgeon"
+  ],
+  "answer": "cheerfulness",
+  "distractors": [
+   "grumbling",
+   "age",
+   "complaint",
+   "temper"
+  ],
+  "explanation": "A dilettante lacks commitment; a curmudgeon lacks cheerfulness."
+ },
+ {
+  "id": "va105-61",
+  "subtest": "VA",
+  "difficulty": 2,
+  "relationship": "cause-effect",
+  "domain": "nature",
+  "words": [
+   "erosion",
+   "gully",
+   "subsidence"
+  ],
+  "answer": "sinkhole",
+  "distractors": [
+   "foundation",
+   "soil",
+   "mining",
+   "surveyor"
+  ],
+  "explanation": "Erosion can carve out a gully; subsidence can produce a sinkhole."
+ },
+ {
+  "id": "va105-62",
+  "subtest": "VA",
+  "difficulty": 2,
+  "relationship": "adult-young",
+  "domain": "nature",
+  "words": [
+   "eagle",
+   "eaglet",
+   "owl"
+  ],
+  "answer": "owlet",
+  "distractors": [
+   "hoot",
+   "barn",
+   "roost",
+   "beak"
+  ],
+  "explanation": "A young eagle is an eaglet; a young owl is an owlet."
+ },
+ {
+  "id": "va105-63",
+  "subtest": "VA",
+  "difficulty": 3,
+  "relationship": "cause-effect",
+  "domain": "everyday",
+  "words": [
+   "monotony",
+   "tedium",
+   "novelty"
+  ],
+  "answer": "curiosity",
+  "distractors": [
+   "invention",
+   "newness",
+   "gadget",
+   "fashion"
+  ],
+  "explanation": "Monotony gives rise to tedium; novelty gives rise to curiosity."
+ },
+ {
+  "id": "va105-64",
+  "subtest": "VA",
+  "difficulty": 3,
+  "relationship": "defining-lack",
+  "domain": "everyday",
+  "words": [
+   "indolent",
+   "energy",
+   "callous"
+  ],
+  "answer": "compassion",
+  "distractors": [
+   "cruelty",
+   "skin",
+   "injury",
+   "hardness"
+  ],
+  "explanation": "An indolent person lacks energy; a callous person lacks compassion."
+ },
+ {
+  "id": "va105-65",
+  "subtest": "VA",
+  "difficulty": 2,
+  "relationship": "defining-quality",
+  "domain": "everyday",
+  "words": [
+   "miser",
+   "stinginess",
+   "glutton"
+  ],
+  "answer": "greed",
+  "distractors": [
+   "feast",
+   "stomach",
+   "food",
+   "banquet"
+  ],
+  "explanation": "A miser is defined by stinginess; a glutton is defined by greed."
+ },
+ {
+  "id": "va105-66",
+  "subtest": "VA",
+  "difficulty": 3,
+  "relationship": "defining-quality",
+  "domain": "everyday",
+  "words": [
+   "raconteur",
+   "eloquence",
+   "virtuoso"
+  ],
+  "answer": "mastery",
+  "distractors": [
+   "violin",
+   "concert",
+   "applause",
+   "orchestra"
+  ],
+  "explanation": "A raconteur is distinguished by eloquence; a virtuoso is distinguished by mastery."
+ },
+ {
+  "id": "va105-67",
+  "subtest": "VA",
+  "difficulty": 2,
+  "relationship": "symbol-meaning",
+  "domain": "everyday",
+  "words": [
+   "ampersand",
+   "and",
+   "asterisk"
+  ],
+  "answer": "footnote",
+  "distractors": [
+   "dot",
+   "comma",
+   "keyboard",
+   "sentence"
+  ],
+  "explanation": "An ampersand is the sign for the word 'and'; an asterisk is the sign pointing to a footnote."
+ },
+ {
+  "id": "va105-68",
+  "subtest": "VA",
+  "difficulty": 1,
+  "relationship": "defining-quality",
+  "domain": "everyday",
+  "words": [
+   "hero",
+   "bravery",
+   "genius"
+  ],
+  "answer": "brilliance",
+  "distractors": [
+   "invention",
+   "school",
+   "scientist",
+   "discovery"
+  ],
+  "explanation": "A hero is known for bravery; a genius is known for brilliance."
+ },
+ {
+  "id": "va105-69",
+  "subtest": "VA",
+  "difficulty": 3,
+  "relationship": "cause-effect",
+  "domain": "everyday",
+  "words": [
+   "scarcity",
+   "rationing",
+   "surplus"
+  ],
+  "answer": "waste",
+  "distractors": [
+   "excess",
+   "warehouse",
+   "economics",
+   "harvest"
+  ],
+  "explanation": "Scarcity can result in rationing; surplus can result in waste."
+ },
+ {
+  "id": "va105-70",
+  "subtest": "VA",
+  "difficulty": 1,
+  "relationship": "symbol-meaning",
+  "domain": "everyday",
+  "words": [
+   "lightbulb",
+   "idea",
+   "padlock"
+  ],
+  "answer": "security",
+  "distractors": [
+   "key",
+   "gate",
+   "thief",
+   "metal"
+  ],
+  "explanation": "A lightbulb icon stands for an idea; a padlock icon stands for security."
+ },
+ {
+  "id": "va105-71",
+  "subtest": "VA",
+  "difficulty": 1,
+  "relationship": "cause-effect",
+  "domain": "nature",
+  "words": [
+   "friction",
+   "heat",
+   "gravity"
+  ],
+  "answer": "falling",
+  "distractors": [
+   "planet",
+   "mass",
+   "space",
+   "Earth"
+  ],
+  "explanation": "Friction causes heat; gravity causes falling."
+ },
+ {
+  "id": "va105-72",
+  "subtest": "VA",
+  "difficulty": 1,
+  "relationship": "defining-lack",
+  "domain": "everyday",
+  "words": [
+   "orphan",
+   "parents",
+   "vagrant"
+  ],
+  "answer": "home",
+  "distractors": [
+   "road",
+   "blanket",
+   "beggar",
+   "journey"
+  ],
+  "explanation": "An orphan is a person with no parents; a vagrant is a person with no home."
+ },
+ {
+  "id": "va105-73",
+  "subtest": "VA",
+  "difficulty": 3,
+  "relationship": "problem-remedy",
+  "domain": "everyday",
+  "words": [
+   "enmity",
+   "reconciliation",
+   "ambiguity"
+  ],
+  "answer": "elucidation",
+  "distractors": [
+   "puzzle",
+   "vagueness",
+   "doubt",
+   "riddle"
+  ],
+  "explanation": "Reconciliation ends enmity; elucidation ends ambiguity."
+ },
+ {
+  "id": "va105-74",
+  "subtest": "VA",
+  "difficulty": 2,
+  "relationship": "defining-quality",
+  "domain": "everyday",
+  "words": [
+   "martinet",
+   "strictness",
+   "spendthrift"
+  ],
+  "answer": "extravagance",
+  "distractors": [
+   "purse",
+   "savings",
+   "debt",
+   "shopping"
+  ],
+  "explanation": "A martinet is defined by strictness; a spendthrift is defined by extravagance."
+ },
+ {
+  "id": "va105-75",
+  "subtest": "VA",
+  "difficulty": 2,
+  "relationship": "problem-remedy",
+  "domain": "everyday",
+  "words": [
+   "poison",
+   "antidote",
+   "boredom"
+  ],
+  "answer": "diversion",
+  "distractors": [
+   "yawn",
+   "dullness",
+   "waiting",
+   "lesson"
+  ],
+  "explanation": "An antidote counters poison; a diversion counters boredom."
+ },
+ {
+  "id": "va105-76",
+  "subtest": "VA",
+  "difficulty": 1,
+  "relationship": "symbol-meaning",
+  "domain": "everyday",
+  "words": [
+   "tick",
+   "correct",
+   "cross"
+  ],
+  "answer": "wrong",
+  "distractors": [
+   "angry",
+   "pencil",
+   "red",
+   "shape"
+  ],
+  "explanation": "A tick means correct; a cross on marked work means wrong."
+ },
+ {
+  "id": "va105-77",
+  "subtest": "VA",
+  "difficulty": 2,
+  "relationship": "cause-effect",
+  "domain": "everyday",
+  "words": [
+   "overcrowding",
+   "congestion",
+   "understaffing"
+  ],
+  "answer": "delay",
+  "distractors": [
+   "manager",
+   "worker",
+   "vacancy",
+   "hiring"
+  ],
+  "explanation": "Overcrowding leads to congestion; understaffing leads to delay."
+ },
+ {
+  "id": "va105-78",
+  "subtest": "VA",
+  "difficulty": 2,
+  "relationship": "adult-young",
+  "domain": "nature",
+  "words": [
+   "butterfly",
+   "caterpillar",
+   "fly"
+  ],
+  "answer": "maggot",
+  "distractors": [
+   "wasp",
+   "insect",
+   "swarm",
+   "wing"
+  ],
+  "explanation": "The young form of a butterfly is a caterpillar; the young form of a fly is a maggot."
+ },
+ {
+  "id": "va105-79",
+  "subtest": "VA",
+  "difficulty": 3,
+  "relationship": "symbol-meaning",
+  "domain": "everyday",
+  "words": [
+   "sceptre",
+   "sovereignty",
+   "scales"
+  ],
+  "answer": "justice",
+  "distractors": [
+   "weight",
+   "kitchen",
+   "merchant",
+   "measurement"
+  ],
+  "explanation": "A sceptre represents sovereignty; a pair of scales represents justice."
+ },
+ {
+  "id": "va105-80",
+  "subtest": "VA",
+  "difficulty": 3,
+  "relationship": "defining-quality",
+  "domain": "everyday",
+  "words": [
+   "zealot",
+   "fervour",
+   "pedant"
+  ],
+  "answer": "fussiness",
+  "distractors": [
+   "lesson",
+   "grammar",
+   "scholar",
+   "textbook"
+  ],
+  "explanation": "A zealot is marked by fervour; a pedant is marked by fussiness over small details."
+ },
+ {
+  "id": "va105-81",
+  "subtest": "VA",
+  "difficulty": 2,
+  "relationship": "defining-quality",
+  "domain": "everyday",
+  "words": [
+   "chameleon",
+   "adaptability",
+   "mule"
+  ],
+  "answer": "stubbornness",
+  "distractors": [
+   "donkey",
+   "cart",
+   "burden",
+   "stable"
+  ],
+  "explanation": "A chameleon is a byword for adaptability; a mule is a byword for stubbornness."
+ },
+ {
+  "id": "va105-82",
+  "subtest": "VA",
+  "difficulty": 2,
+  "relationship": "defining-lack",
+  "domain": "nature",
+  "words": [
+   "drought",
+   "water",
+   "famine"
+  ],
+  "answer": "food",
+  "distractors": [
+   "farm",
+   "hunger",
+   "soil",
+   "crops"
+  ],
+  "explanation": "A drought is a severe shortage of water; a famine is a severe shortage of food."
+ },
+ {
+  "id": "va105-83",
+  "subtest": "VA",
+  "difficulty": 2,
+  "relationship": "cause-effect",
+  "domain": "nature",
+  "words": [
+   "earthquake",
+   "tsunami",
+   "downpour"
+  ],
+  "answer": "flood",
+  "distractors": [
+   "umbrella",
+   "cloud",
+   "thunder",
+   "drain"
+  ],
+  "explanation": "An undersea earthquake can cause a tsunami; a heavy downpour can cause a flood."
+ },
+ {
+  "id": "va105-84",
+  "subtest": "VA",
+  "difficulty": 1,
+  "relationship": "adult-young",
+  "domain": "nature",
+  "words": [
+   "deer",
+   "fawn",
+   "kangaroo"
+  ],
+  "answer": "joey",
+  "distractors": [
+   "pouch",
+   "wallaby",
+   "marsupial",
+   "hop"
+  ],
+  "explanation": "A young deer is a fawn; a young kangaroo is a joey."
+ },
+ {
+  "id": "va105-85",
+  "subtest": "VA",
+  "difficulty": 2,
+  "relationship": "defining-lack",
+  "domain": "everyday",
+  "words": [
+   "amateur",
+   "payment",
+   "anonymous"
+  ],
+  "answer": "name",
+  "distractors": [
+   "letter",
+   "secret",
+   "author",
+   "message"
+  ],
+  "explanation": "An amateur acts without payment; something anonymous comes without a name."
+ },
+ {
+  "id": "va105-86",
+  "subtest": "VA",
+  "difficulty": 2,
+  "relationship": "problem-remedy",
+  "domain": "everyday",
+  "words": [
+   "ignorance",
+   "education",
+   "poverty"
+  ],
+  "answer": "employment",
+  "distractors": [
+   "begging",
+   "hunger",
+   "wealth",
+   "debt"
+  ],
+  "explanation": "Education is a lasting remedy for ignorance; employment is a lasting remedy for poverty."
+ },
+ {
+  "id": "va105-87",
+  "subtest": "VA",
+  "difficulty": 1,
+  "relationship": "adult-young",
+  "domain": "nature",
+  "words": [
+   "cat",
+   "kitten",
+   "seal"
+  ],
+  "answer": "pup",
+  "distractors": [
+   "otter",
+   "flipper",
+   "walrus",
+   "fish"
+  ],
+  "explanation": "A young cat is a kitten; a young seal is a pup."
+ },
+ {
+  "id": "va105-88",
+  "subtest": "VA",
+  "difficulty": 1,
+  "relationship": "symbol-meaning",
+  "domain": "everyday",
+  "words": [
+   "crown",
+   "royalty",
+   "gavel"
+  ],
+  "answer": "authority",
+  "distractors": [
+   "hammer",
+   "wood",
+   "auction",
+   "noise"
+  ],
+  "explanation": "A crown is an emblem of royalty; a gavel is an emblem of authority."
+ },
+ {
+  "id": "va105-89",
+  "subtest": "VA",
+  "difficulty": 3,
+  "relationship": "cause-effect",
+  "domain": "everyday",
+  "words": [
+   "provocation",
+   "retaliation",
+   "stimulus"
+  ],
+  "answer": "response",
+  "distractors": [
+   "nerve",
+   "experiment",
+   "incentive",
+   "sense"
+  ],
+  "explanation": "A provocation triggers retaliation; a stimulus triggers a response."
+ },
+ {
+  "id": "va105-90",
+  "subtest": "VA",
+  "difficulty": 2,
+  "relationship": "defining-lack",
+  "domain": "everyday",
+  "words": [
+   "fickle",
+   "constancy",
+   "brusque"
+  ],
+  "answer": "politeness",
+  "distractors": [
+   "rudeness",
+   "haste",
+   "speech",
+   "abruptness"
+  ],
+  "explanation": "A fickle person lacks constancy; a brusque person lacks politeness."
+ }
+]

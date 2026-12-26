@@ -1,0 +1,466 @@
+[
+ {
+  "ref": "q001",
+  "answer": "lessen",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q002",
+  "answer": "deform",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q003",
+  "answer": "lacerate",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q004",
+  "answer": "bawl",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q005",
+  "answer": "peruse",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q006",
+  "answer": "fabricate",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q007",
+  "answer": "nab",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q008",
+  "answer": "entreat",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q009",
+  "answer": "caper",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q010",
+  "answer": "pretend",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q011",
+  "answer": "frustrate",
+  "alsoDefensible": [
+   "hinder"
+  ]
+ },
+ {
+  "ref": "q012",
+  "answer": "snivel",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q013",
+  "answer": "whack",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q014",
+  "answer": "mobilise",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q015",
+  "answer": "snigger",
+  "alsoDefensible": [
+   "guffaw"
+  ]
+ },
+ {
+  "ref": "q016",
+  "answer": "model",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q017",
+  "answer": "lurch",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q018",
+  "answer": "scoff",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q019",
+  "answer": "disperse",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q020",
+  "answer": "mollify",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q021",
+  "answer": "disavow",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q022",
+  "answer": "fudge",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q023",
+  "answer": "drift",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q024",
+  "answer": "stumble",
+  "alsoDefensible": [
+   "mumble"
+  ]
+ },
+ {
+  "ref": "q025",
+  "answer": "scrawl",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q026",
+  "answer": "hatch",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q027",
+  "answer": "savour",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q028",
+  "answer": "espy",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q029",
+  "answer": "shun",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q030",
+  "answer": "bark",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q031",
+  "answer": "admonish",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q032",
+  "answer": "fix",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q033",
+  "answer": "laud",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q034",
+  "answer": "blather",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q035",
+  "answer": "amplify",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q036",
+  "answer": "sling",
+  "alsoDefensible": [
+   "toss"
+  ]
+ },
+ {
+  "ref": "q037",
+  "answer": "skitter",
+  "alsoDefensible": [
+   "dart"
+  ]
+ },
+ {
+  "ref": "q038",
+  "answer": "slog",
+  "alsoDefensible": [
+   "stomp"
+  ]
+ },
+ {
+  "ref": "q039",
+  "answer": "prance",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q040",
+  "answer": "concoct",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q041",
+  "answer": "trail",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q042",
+  "answer": "shamble",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q043",
+  "answer": "tarry",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q044",
+  "answer": "belittle",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q045",
+  "answer": "spur",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q046",
+  "answer": "scour",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q047",
+  "answer": "enfeeble",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q048",
+  "answer": "revolutionise",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q049",
+  "answer": "compound",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q050",
+  "answer": "wolf",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q051",
+  "answer": "sidestep",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q052",
+  "answer": "tumble",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q053",
+  "answer": "drowse",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q054",
+  "answer": "pinch",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q055",
+  "answer": "waver",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q056",
+  "answer": "sneak",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q057",
+  "answer": "flick",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q058",
+  "answer": "twirl",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q059",
+  "answer": "clench",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q060",
+  "answer": "assuage",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q061",
+  "answer": "goggle",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q062",
+  "answer": "squish",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q063",
+  "answer": "ornament",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q064",
+  "answer": "undertake",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q065",
+  "answer": "skim",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q066",
+  "answer": "allude",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q067",
+  "answer": "forgo",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q068",
+  "answer": "gabble",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q069",
+  "answer": "drudge",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q070",
+  "answer": "peter out",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q071",
+  "answer": "swank",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q072",
+  "answer": "impart",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q073",
+  "answer": "train",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q074",
+  "answer": "hoard",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q075",
+  "answer": "squirm",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q076",
+  "answer": "repeat",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q077",
+  "answer": "glance",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q078",
+  "answer": "douse",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q079",
+  "answer": "shorten",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q080",
+  "answer": "cube",
+  "alsoDefensible": [
+   "slice"
+  ]
+ },
+ {
+  "ref": "q081",
+  "answer": "frown",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q082",
+  "answer": "mosey",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q083",
+  "answer": "contradict",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q084",
+  "answer": "fiddle",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q085",
+  "answer": "gripe",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q086",
+  "answer": "waffle",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q087",
+  "answer": "mount",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q088",
+  "answer": "mutter",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q089",
+  "answer": "adjust",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q090",
+  "answer": "sew",
+  "alsoDefensible": []
+ }
+]

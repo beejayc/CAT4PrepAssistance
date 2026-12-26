@@ -1,0 +1,1802 @@
+[
+ {
+  "id": "vc102-01",
+  "subtest": "VC",
+  "difficulty": 1,
+  "relationship": "worn-out-clothes",
+  "domain": "language",
+  "words": [
+   "shabby",
+   "threadbare",
+   "tattered"
+  ],
+  "answer": "frayed",
+  "distractors": [
+   "unfashionable",
+   "crumpled",
+   "stained",
+   "baggy"
+  ],
+  "explanation": "All mean damaged by long wear, as frayed does. Crumpled, stained and baggy items need not be worn out."
+ },
+ {
+  "id": "vc102-02",
+  "subtest": "VC",
+  "difficulty": 2,
+  "relationship": "changes-mood-often",
+  "domain": "language",
+  "words": [
+   "fickle",
+   "capricious",
+   "volatile"
+  ],
+  "answer": "mercurial",
+  "distractors": [
+   "stubborn",
+   "impulsive",
+   "sensitive",
+   "fragile"
+  ],
+  "explanation": "All describe sudden, unpredictable change, as mercurial does. Impulsive means acting without thought, not changing repeatedly."
+ },
+ {
+  "id": "vc102-03",
+  "subtest": "VC",
+  "difficulty": 2,
+  "relationship": "too-easily-fooled",
+  "domain": "language",
+  "words": [
+   "gullible",
+   "credulous",
+   "naive"
+  ],
+  "answer": "ingenuous",
+  "distractors": [
+   "foolish",
+   "trusty",
+   "forgetful",
+   "sceptical"
+  ],
+  "explanation": "All describe an innocent readiness to believe, as ingenuous does. Foolish is general lack of sense, and trusty means reliable."
+ },
+ {
+  "id": "vc102-04",
+  "subtest": "VC",
+  "difficulty": 1,
+  "relationship": "unwilling-to-spend",
+  "domain": "language",
+  "words": [
+   "stingy",
+   "miserly",
+   "tight-fisted"
+  ],
+  "answer": "parsimonious",
+  "distractors": [
+   "thrifty",
+   "prudent",
+   "greedy",
+   "wealthy"
+  ],
+  "explanation": "All three criticise someone for hating to spend, as parsimonious does. Thrifty and prudent praise careful spending, and greedy means wanting more."
+ },
+ {
+  "id": "vc102-05",
+  "subtest": "VC",
+  "difficulty": 3,
+  "relationship": "not-willing",
+  "domain": "language",
+  "words": [
+   "reluctant",
+   "unwilling",
+   "disinclined"
+  ],
+  "answer": "loath",
+  "distractors": [
+   "unable",
+   "idle",
+   "fearful",
+   "undecided"
+  ],
+  "explanation": "All describe not wanting to do something, as loath does. Unable is lacking the power, and undecided means not yet having made a choice."
+ },
+ {
+  "id": "vc102-06",
+  "subtest": "VC",
+  "difficulty": 2,
+  "relationship": "just-enough",
+  "domain": "language",
+  "words": [
+   "adequate",
+   "sufficient",
+   "satisfactory"
+  ],
+  "answer": "passable",
+  "distractors": [
+   "outstanding",
+   "meagre",
+   "perfect",
+   "surplus"
+  ],
+  "explanation": "All describe meeting a basic standard without excelling, as passable does. Outstanding and perfect exceed it, and meagre falls short."
+ },
+ {
+  "id": "vc102-07",
+  "subtest": "VC",
+  "difficulty": 1,
+  "relationship": "unwilling-to-work",
+  "domain": "language",
+  "words": [
+   "lazy",
+   "idle",
+   "indolent"
+  ],
+  "answer": "slothful",
+  "distractors": [
+   "sleepy",
+   "sluggish",
+   "unemployed",
+   "relaxed"
+  ],
+  "explanation": "All describe a dislike of effort, as slothful does. Sluggish is slow, unemployed is without a job, and relaxed is not a fault."
+ },
+ {
+  "id": "vc102-08",
+  "subtest": "VC",
+  "difficulty": 2,
+  "relationship": "not-proud",
+  "domain": "language",
+  "words": [
+   "humble",
+   "modest",
+   "unassuming"
+  ],
+  "answer": "self-effacing",
+  "distractors": [
+   "timid",
+   "ashamed",
+   "ordinary",
+   "submissive"
+  ],
+  "explanation": "All describe not drawing attention to one's own merits, as self-effacing does. Timid is fearful and submissive gives way to others."
+ },
+ {
+  "id": "vc102-09",
+  "subtest": "VC",
+  "difficulty": 2,
+  "relationship": "rude-and-bold",
+  "domain": "language",
+  "words": [
+   "impudent",
+   "insolent",
+   "cheeky"
+  ],
+  "answer": "impertinent",
+  "distractors": [
+   "blunt",
+   "surly",
+   "daring",
+   "arrogant"
+  ],
+  "explanation": "All mean showing bold disrespect, as impertinent does. Blunt is only frank, surly is bad-tempered, and arrogant is self-important."
+ },
+ {
+  "id": "vc102-10",
+  "subtest": "VC",
+  "difficulty": 2,
+  "relationship": "seen-rarely",
+  "domain": "language",
+  "words": [
+   "uncommon",
+   "infrequent",
+   "sporadic"
+  ],
+  "answer": "occasional",
+  "distractors": [
+   "unique",
+   "strange",
+   "regular",
+   "extinct"
+  ],
+  "explanation": "All mean not happening or found often, as occasional does. Unique means only one, and strange means odd."
+ },
+ {
+  "id": "vc102-11",
+  "subtest": "VC",
+  "difficulty": 3,
+  "relationship": "forgiving-spirit",
+  "domain": "language",
+  "words": [
+   "magnanimous",
+   "forbearing",
+   "merciful"
+  ],
+  "answer": "clement",
+  "distractors": [
+   "gentle",
+   "sorry",
+   "just",
+   "indifferent"
+  ],
+  "explanation": "All describe holding back from punishing or resenting, as clement does. Gentle is mild in manner, and a just person may punish fairly."
+ },
+ {
+  "id": "vc102-12",
+  "subtest": "VC",
+  "difficulty": 2,
+  "relationship": "in-short-supply",
+  "domain": "language",
+  "words": [
+   "scarce",
+   "meagre",
+   "sparse"
+  ],
+  "answer": "scanty",
+  "distractors": [
+   "tiny",
+   "costly",
+   "plentiful",
+   "absent"
+  ],
+  "explanation": "All mean not enough or thinly spread, as scanty does. Absent means none at all, and costly is about price."
+ },
+ {
+  "id": "vc102-13",
+  "subtest": "VC",
+  "difficulty": 2,
+  "relationship": "talks-very-little",
+  "domain": "language",
+  "words": [
+   "taciturn",
+   "reticent",
+   "uncommunicative"
+  ],
+  "answer": "laconic",
+  "distractors": [
+   "bashful",
+   "sullen",
+   "eloquent",
+   "attentive"
+  ],
+  "explanation": "All describe someone who says little, as laconic does. Bashful and sullen name a feeling or mood that may cause silence, not the sparing speech itself."
+ },
+ {
+  "id": "vc102-14",
+  "subtest": "VC",
+  "difficulty": 2,
+  "relationship": "showy-to-impress",
+  "domain": "language",
+  "words": [
+   "ostentatious",
+   "flamboyant",
+   "flashy"
+  ],
+  "answer": "showy",
+  "distractors": [
+   "elegant",
+   "colourful",
+   "expensive",
+   "confident"
+  ],
+  "explanation": "All describe display meant to attract notice, as showy does. Elegant, colourful and expensive things need not be showing off."
+ },
+ {
+  "id": "vc102-15",
+  "subtest": "VC",
+  "difficulty": 2,
+  "relationship": "untidy-appearance",
+  "domain": "language",
+  "words": [
+   "dishevelled",
+   "unkempt",
+   "bedraggled"
+  ],
+  "answer": "tousled",
+  "distractors": [
+   "shabby",
+   "grimy",
+   "plain",
+   "ragged"
+  ],
+  "explanation": "All describe a disordered state of hair or dress, as tousled does. Shabby and ragged mean worn out, and grimy means dirty."
+ },
+ {
+  "id": "vc102-16",
+  "subtest": "VC",
+  "difficulty": 1,
+  "relationship": "hard-working",
+  "domain": "language",
+  "words": [
+   "diligent",
+   "industrious",
+   "assiduous"
+  ],
+  "answer": "sedulous",
+  "distractors": [
+   "talented",
+   "eager",
+   "ambitious",
+   "punctual"
+  ],
+  "explanation": "All describe steady, careful effort, as sedulous does. Eager and ambitious are about wanting to succeed, not the work actually put in."
+ },
+ {
+  "id": "vc102-17",
+  "subtest": "VC",
+  "difficulty": 1,
+  "relationship": "sad-about-the-past",
+  "domain": "language",
+  "words": [
+   "remorseful",
+   "contrite",
+   "repentant"
+  ],
+  "answer": "penitent",
+  "distractors": [
+   "mournful",
+   "wistful",
+   "ashamed",
+   "downcast"
+  ],
+  "explanation": "All mean sorry for something one has done, as penitent does. Ashamed can lack any wish to make amends, and mournful is grief for a loss."
+ },
+ {
+  "id": "vc102-18",
+  "subtest": "VC",
+  "difficulty": 3,
+  "relationship": "extremely-careful-over-detail",
+  "domain": "language",
+  "words": [
+   "meticulous",
+   "scrupulous",
+   "painstaking"
+  ],
+  "answer": "punctilious",
+  "distractors": [
+   "fussy",
+   "patient",
+   "neat",
+   "quick"
+  ],
+  "explanation": "All describe great care over every detail, as punctilious does. Fussy is a complaint about being hard to please, and patient or neat people may still miss details."
+ },
+ {
+  "id": "vc102-19",
+  "subtest": "VC",
+  "difficulty": 1,
+  "relationship": "easily-annoyed",
+  "domain": "language",
+  "words": [
+   "irritable",
+   "touchy",
+   "tetchy"
+  ],
+  "answer": "irascible",
+  "distractors": [
+   "annoying",
+   "gloomy",
+   "furious",
+   "fussy"
+  ],
+  "explanation": "All mean quick to take offence or lose patience, as irascible does. Annoying causes irritation, and furious is a present state, not a tendency."
+ },
+ {
+  "id": "vc102-20",
+  "subtest": "VC",
+  "difficulty": 3,
+  "relationship": "seems-right-but-is-not",
+  "domain": "language",
+  "words": [
+   "specious",
+   "fallacious",
+   "unsound"
+  ],
+  "answer": "spurious",
+  "distractors": [
+   "doubtful",
+   "persuasive",
+   "deceitful",
+   "unproven"
+  ],
+  "explanation": "All describe reasoning or claims that are not actually valid, as spurious does. Doubtful and unproven claims may yet be true, and persuasive ones may be sound."
+ },
+ {
+  "id": "vc102-21",
+  "subtest": "VC",
+  "difficulty": 3,
+  "relationship": "found-everywhere",
+  "domain": "language",
+  "words": [
+   "ubiquitous",
+   "omnipresent",
+   "universal"
+  ],
+  "answer": "pervasive",
+  "distractors": [
+   "popular",
+   "numerous",
+   "global",
+   "familiar"
+  ],
+  "explanation": "All describe something present everywhere, as pervasive does. Popular, numerous and familiar things may still be missing from many places."
+ },
+ {
+  "id": "vc102-22",
+  "subtest": "VC",
+  "difficulty": 1,
+  "relationship": "enjoys-company",
+  "domain": "language",
+  "words": [
+   "sociable",
+   "gregarious",
+   "outgoing"
+  ],
+  "answer": "convivial",
+  "distractors": [
+   "popular",
+   "talkative",
+   "polite",
+   "confident"
+  ],
+  "explanation": "All describe enjoying being with others, as convivial does. Popular is being liked, and talkative and confident people need not seek company."
+ },
+ {
+  "id": "vc102-23",
+  "subtest": "VC",
+  "difficulty": 1,
+  "relationship": "very-brave",
+  "domain": "language",
+  "words": [
+   "valiant",
+   "gallant",
+   "plucky"
+  ],
+  "answer": "intrepid",
+  "distractors": [
+   "rash",
+   "strong",
+   "proud",
+   "loyal"
+  ],
+  "explanation": "All mean showing courage, as intrepid does. Rash means acting without care, and strong or loyal need not be brave."
+ },
+ {
+  "id": "vc102-24",
+  "subtest": "VC",
+  "difficulty": 2,
+  "relationship": "too-proud",
+  "domain": "language",
+  "words": [
+   "haughty",
+   "supercilious",
+   "disdainful"
+  ],
+  "answer": "condescending",
+  "distractors": [
+   "dignified",
+   "confident",
+   "aloof",
+   "boastful"
+  ],
+  "explanation": "All describe looking down on others, as condescending does. Aloof is distant and boastful is bragging, neither necessarily scornful."
+ },
+ {
+  "id": "vc102-25",
+  "subtest": "VC",
+  "difficulty": 1,
+  "relationship": "extremely-tired",
+  "domain": "language",
+  "words": [
+   "exhausted",
+   "drained",
+   "shattered"
+  ],
+  "answer": "spent",
+  "distractors": [
+   "drowsy",
+   "listless",
+   "bored",
+   "weakened"
+  ],
+  "explanation": "All mean with no energy left after effort, as spent does. Drowsy means sleepy, listless means lacking interest or energy without effort, and weakened is only partly reduced."
+ },
+ {
+  "id": "vc102-26",
+  "subtest": "VC",
+  "difficulty": 3,
+  "relationship": "short-lived",
+  "domain": "language",
+  "words": [
+   "fleeting",
+   "transient",
+   "ephemeral"
+  ],
+  "answer": "evanescent",
+  "distractors": [
+   "sudden",
+   "brisk",
+   "gradual",
+   "rare"
+  ],
+  "explanation": "All mean lasting only a very short time, as evanescent does. Sudden is about onset, and brisk is about speed."
+ },
+ {
+  "id": "vc102-27",
+  "subtest": "VC",
+  "difficulty": 1,
+  "relationship": "wishing-harm",
+  "domain": "language",
+  "words": [
+   "spiteful",
+   "malicious",
+   "vindictive"
+  ],
+  "answer": "malevolent",
+  "distractors": [
+   "harsh",
+   "strict",
+   "selfish",
+   "moody"
+  ],
+  "explanation": "All describe a wish to hurt others, as malevolent does. Harsh and strict may be well meant, and selfish ignores others without wishing harm."
+ },
+ {
+  "id": "vc102-28",
+  "subtest": "VC",
+  "difficulty": 1,
+  "relationship": "very-bad",
+  "domain": "language",
+  "words": [
+   "dreadful",
+   "appalling",
+   "atrocious"
+  ],
+  "answer": "abysmal",
+  "distractors": [
+   "mediocre",
+   "faulty",
+   "unpleasant",
+   "disappointing"
+  ],
+  "explanation": "All mean extremely poor, as abysmal does. Mediocre, faulty and disappointing are much less severe."
+ },
+ {
+  "id": "vc102-29",
+  "subtest": "VC",
+  "difficulty": 3,
+  "relationship": "keeps-apart",
+  "domain": "language",
+  "words": [
+   "solitary",
+   "reclusive",
+   "withdrawn"
+  ],
+  "answer": "cloistered",
+  "distractors": [
+   "lonely",
+   "shy",
+   "homeless",
+   "quiet"
+  ],
+  "explanation": "All describe choosing to keep apart from others, as cloistered does. Lonely is unwanted isolation, and shy or quiet people may seek company."
+ },
+ {
+  "id": "vc102-30",
+  "subtest": "VC",
+  "difficulty": 3,
+  "relationship": "generous-in-giving",
+  "domain": "language",
+  "words": [
+   "munificent",
+   "bountiful",
+   "open-handed"
+  ],
+  "answer": "lavish",
+  "distractors": [
+   "wealthy",
+   "merciful",
+   "thrifty",
+   "grateful"
+  ],
+  "explanation": "All describe giving in large amounts, as lavish does. Wealthy people need not give, and merciful is forgiveness rather than gifts."
+ },
+ {
+  "id": "vc102-31",
+  "subtest": "VC",
+  "difficulty": 2,
+  "relationship": "pleasant-sounding",
+  "domain": "language",
+  "words": [
+   "melodious",
+   "mellifluous",
+   "tuneful"
+  ],
+  "answer": "euphonious",
+  "distractors": [
+   "quiet",
+   "sonic",
+   "rhythmic",
+   "shrill"
+  ],
+  "explanation": "All mean sweet to hear, as euphonious does. Quiet and rhythmic sounds need not be sweet, and shrill is unpleasant."
+ },
+ {
+  "id": "vc102-32",
+  "subtest": "VC",
+  "difficulty": 3,
+  "relationship": "cleverly-deceitful",
+  "domain": "language",
+  "words": [
+   "cunning",
+   "wily",
+   "crafty"
+  ],
+  "answer": "artful",
+  "distractors": [
+   "astute",
+   "dishonest",
+   "skilful",
+   "secretive"
+  ],
+  "explanation": "All mean clever at getting one's way by trickery, as artful does. Astute lacks deceit, and dishonest lacks cleverness."
+ },
+ {
+  "id": "vc102-33",
+  "subtest": "VC",
+  "difficulty": 3,
+  "relationship": "too-eager-to-please",
+  "domain": "language",
+  "words": [
+   "obsequious",
+   "servile",
+   "fawning"
+  ],
+  "answer": "sycophantic",
+  "distractors": [
+   "courteous",
+   "obliging",
+   "meek",
+   "loyal"
+  ],
+  "explanation": "All criticise excessive flattery or submission to win favour, as sycophantic does. Courteous and obliging are sincere good qualities."
+ },
+ {
+  "id": "vc102-34",
+  "subtest": "VC",
+  "difficulty": 3,
+  "relationship": "plain-without-luxury",
+  "domain": "language",
+  "words": [
+   "austere",
+   "spartan",
+   "ascetic"
+  ],
+  "answer": "frugal",
+  "distractors": [
+   "shabby",
+   "poor",
+   "gloomy",
+   "strict"
+  ],
+  "explanation": "All describe doing with little and avoiding luxury, as frugal does. Poor means lacking money rather than choosing simplicity, and shabby means worn."
+ },
+ {
+  "id": "vc102-35",
+  "subtest": "VC",
+  "difficulty": 2,
+  "relationship": "open-and-honest",
+  "domain": "language",
+  "words": [
+   "candid",
+   "frank",
+   "forthright"
+  ],
+  "answer": "plain-spoken",
+  "distractors": [
+   "tactless",
+   "polite",
+   "gullible",
+   "loud"
+  ],
+  "explanation": "All mean saying openly what one thinks, as plain-spoken does. Tactless adds that offence is caused carelessly."
+ },
+ {
+  "id": "vc102-36",
+  "subtest": "VC",
+  "difficulty": 1,
+  "relationship": "lacking-interest",
+  "domain": "language",
+  "words": [
+   "apathetic",
+   "indifferent",
+   "uninterested"
+  ],
+  "answer": "nonchalant",
+  "distractors": [
+   "impartial",
+   "weary",
+   "hostile",
+   "patient"
+  ],
+  "explanation": "All show a lack of concern or interest, as nonchalant does. Impartial means unbiased, which can go with keen interest."
+ },
+ {
+  "id": "vc102-37",
+  "subtest": "VC",
+  "difficulty": 3,
+  "relationship": "brief-and-full-of-meaning",
+  "domain": "language",
+  "words": [
+   "succinct",
+   "concise",
+   "pithy"
+  ],
+  "answer": "terse",
+  "distractors": [
+   "curtailed",
+   "vague",
+   "fluent",
+   "simplistic"
+  ],
+  "explanation": "All describe expression using few words, as terse does. Curtailed means cut off early, and simplistic means oversimplified."
+ },
+ {
+  "id": "vc102-38",
+  "subtest": "VC",
+  "difficulty": 2,
+  "relationship": "too-much",
+  "domain": "language",
+  "words": [
+   "excessive",
+   "surplus",
+   "superfluous"
+  ],
+  "answer": "redundant",
+  "distractors": [
+   "ample",
+   "lavish",
+   "abundant",
+   "enormous"
+  ],
+  "explanation": "All mean more than is needed, as redundant does. Ample, lavish and abundant can be welcome amounts."
+ },
+ {
+  "id": "vc102-39",
+  "subtest": "VC",
+  "difficulty": 2,
+  "relationship": "friendly-and-pleasant",
+  "domain": "language",
+  "words": [
+   "affable",
+   "genial",
+   "amiable"
+  ],
+  "answer": "cordial",
+  "distractors": [
+   "popular",
+   "chatty",
+   "obliging",
+   "cheerful"
+  ],
+  "explanation": "All describe a warm, friendly manner towards others, as cordial does. Cheerful is a mood, obliging is helpfulness and chatty is talkativeness."
+ },
+ {
+  "id": "vc102-40",
+  "subtest": "VC",
+  "difficulty": 2,
+  "relationship": "ordinary-through-overuse",
+  "domain": "language",
+  "words": [
+   "hackneyed",
+   "trite",
+   "clichéd"
+  ],
+  "answer": "banal",
+  "distractors": [
+   "familiar",
+   "ancient",
+   "simple",
+   "popular"
+  ],
+  "explanation": "All describe things made dull by overuse, as banal does. Familiar, popular and simple things need not be dull."
+ },
+ {
+  "id": "vc102-41",
+  "subtest": "VC",
+  "difficulty": 2,
+  "relationship": "good-manners",
+  "domain": "language",
+  "words": [
+   "courteous",
+   "civil",
+   "polite"
+  ],
+  "answer": "mannerly",
+  "distractors": [
+   "friendly",
+   "flattering",
+   "humble",
+   "generous"
+  ],
+  "explanation": "All describe good manners, as mannerly does. Friendly means warm, flattering means full of praise and humble means not proud."
+ },
+ {
+  "id": "vc102-42",
+  "subtest": "VC",
+  "difficulty": 1,
+  "relationship": "brags",
+  "domain": "language",
+  "words": [
+   "boastful",
+   "conceited",
+   "vain"
+  ],
+  "answer": "bumptious",
+  "distractors": [
+   "proud",
+   "shy",
+   "successful",
+   "ambitious"
+  ],
+  "explanation": "All criticise an inflated view of oneself, as bumptious does. Proud can be a justified, good feeling."
+ },
+ {
+  "id": "vc102-43",
+  "subtest": "VC",
+  "difficulty": 1,
+  "relationship": "very-frightened",
+  "domain": "language",
+  "words": [
+   "terrified",
+   "panic-stricken",
+   "scared-stiff"
+  ],
+  "answer": "petrified",
+  "distractors": [
+   "wary",
+   "uneasy",
+   "nervous",
+   "startled"
+  ],
+  "explanation": "All describe being overcome by fear, as petrified does. Wary, uneasy and nervous are milder, and startled is only sudden surprise."
+ },
+ {
+  "id": "vc102-44",
+  "subtest": "VC",
+  "difficulty": 2,
+  "relationship": "very-large",
+  "domain": "language",
+  "words": [
+   "colossal",
+   "mammoth",
+   "gargantuan"
+  ],
+  "answer": "elephantine",
+  "distractors": [
+   "sizeable",
+   "ample",
+   "lofty",
+   "abundant"
+  ],
+  "explanation": "All mean enormously big, as elephantine does. Sizeable and ample are only fairly large, lofty is high and abundant is plentiful."
+ },
+ {
+  "id": "vc102-45",
+  "subtest": "VC",
+  "difficulty": 2,
+  "relationship": "lively",
+  "domain": "language",
+  "words": [
+   "vivacious",
+   "spirited",
+   "animated"
+  ],
+  "answer": "effervescent",
+  "distractors": [
+   "excitable",
+   "friendly",
+   "restless",
+   "noisy"
+  ],
+  "explanation": "All describe cheerful liveliness, as effervescent does. Restless is unable to settle, and noisy is only loud."
+ },
+ {
+  "id": "vc102-46",
+  "subtest": "VC",
+  "difficulty": 3,
+  "relationship": "moves-gracefully",
+  "domain": "language",
+  "words": [
+   "lithe",
+   "supple",
+   "nimble"
+  ],
+  "answer": "limber",
+  "distractors": [
+   "sturdy",
+   "brisk",
+   "dainty",
+   "hasty"
+  ],
+  "explanation": "All describe a body that bends and moves easily, as limber does. Brisk and hasty are about speed, and dainty about delicacy."
+ },
+ {
+  "id": "vc102-47",
+  "subtest": "VC",
+  "difficulty": 3,
+  "relationship": "bold-without-thought",
+  "domain": "language",
+  "words": [
+   "rash",
+   "reckless",
+   "foolhardy"
+  ],
+  "answer": "temerarious",
+  "distractors": [
+   "valiant",
+   "spontaneous",
+   "clumsy",
+   "fearless"
+  ],
+  "explanation": "All describe daring that foolishly ignores danger, as temerarious does. Valiant and fearless are not criticisms, and spontaneous means unplanned rather than dangerous."
+ },
+ {
+  "id": "vc102-48",
+  "subtest": "VC",
+  "difficulty": 1,
+  "relationship": "very-good",
+  "domain": "language",
+  "words": [
+   "superb",
+   "splendid",
+   "marvellous"
+  ],
+  "answer": "magnificent",
+  "distractors": [
+   "adequate",
+   "pleasant",
+   "acceptable",
+   "famous"
+  ],
+  "explanation": "All are strong praise meaning extremely good, as magnificent is. Pleasant, adequate and acceptable are much weaker."
+ },
+ {
+  "id": "vc102-49",
+  "subtest": "VC",
+  "difficulty": 1,
+  "relationship": "more-than-enough",
+  "domain": "language",
+  "words": [
+   "plentiful",
+   "abundant",
+   "copious"
+  ],
+  "answer": "profuse",
+  "distractors": [
+   "sufficient",
+   "adequate",
+   "huge",
+   "excessive"
+  ],
+  "explanation": "All mean existing in large amounts, as profuse does. Sufficient and adequate are just enough, and excessive means too much."
+ },
+ {
+  "id": "vc102-50",
+  "subtest": "VC",
+  "difficulty": 2,
+  "relationship": "without-mercy",
+  "domain": "language",
+  "words": [
+   "ruthless",
+   "pitiless",
+   "merciless"
+  ],
+  "answer": "remorseless",
+  "distractors": [
+   "strict",
+   "severe",
+   "violent",
+   "thoughtless"
+  ],
+  "explanation": "All mean showing no pity, as remorseless does. Strict and severe can still be merciful."
+ },
+ {
+  "id": "vc102-51",
+  "subtest": "VC",
+  "difficulty": 3,
+  "relationship": "deserving-blame",
+  "domain": "language",
+  "words": [
+   "reprehensible",
+   "blameworthy",
+   "culpable"
+  ],
+  "answer": "censurable",
+  "distractors": [
+   "accused",
+   "regrettable",
+   "unlucky",
+   "unpopular"
+  ],
+  "explanation": "All mean deserving criticism, as censurable does. Accused people may be innocent, and regrettable events need be nobody's fault."
+ },
+ {
+  "id": "vc102-52",
+  "subtest": "VC",
+  "difficulty": 2,
+  "relationship": "attractively-thin",
+  "domain": "language",
+  "words": [
+   "slender",
+   "slim",
+   "svelte"
+  ],
+  "answer": "willowy",
+  "distractors": [
+   "scrawny",
+   "gaunt",
+   "lanky",
+   "puny"
+  ],
+  "explanation": "All are flattering words for a slim figure, as willowy does. Scrawny, gaunt and lanky are unflattering."
+ },
+ {
+  "id": "vc102-53",
+  "subtest": "VC",
+  "difficulty": 3,
+  "relationship": "believes-the-worst-of-motives",
+  "domain": "language",
+  "words": [
+   "cynical",
+   "suspicious",
+   "jaundiced"
+  ],
+  "answer": "mistrustful",
+  "distractors": [
+   "pessimistic",
+   "cautious",
+   "bitter",
+   "envious"
+  ],
+  "explanation": "All mean unwilling to trust other people's intentions, as mistrustful does. Pessimistic expects bad outcomes, and cautious or bitter people may still trust others."
+ },
+ {
+  "id": "vc102-54",
+  "subtest": "VC",
+  "difficulty": 2,
+  "relationship": "hard-to-please",
+  "domain": "language",
+  "words": [
+   "fussy",
+   "finicky",
+   "choosy"
+  ],
+  "answer": "fastidious",
+  "distractors": [
+   "meticulous",
+   "grumpy",
+   "greedy",
+   "dainty"
+  ],
+  "explanation": "All describe being very particular about what one accepts, as fastidious does. Meticulous is care over work, and grumpy is mood."
+ },
+ {
+  "id": "vc102-55",
+  "subtest": "VC",
+  "difficulty": 2,
+  "relationship": "surprised-greatly",
+  "domain": "language",
+  "words": [
+   "astonished",
+   "astounded",
+   "flabbergasted"
+  ],
+  "answer": "dumbfounded",
+  "distractors": [
+   "puzzled",
+   "alarmed",
+   "impressed",
+   "curious"
+  ],
+  "explanation": "All mean extremely surprised, as dumbfounded does. Puzzled, alarmed and impressed need not involve great surprise."
+ },
+ {
+  "id": "vc102-56",
+  "subtest": "VC",
+  "difficulty": 2,
+  "relationship": "lacking-courage",
+  "domain": "language",
+  "words": [
+   "cowardly",
+   "craven",
+   "spineless"
+  ],
+  "answer": "pusillanimous",
+  "distractors": [
+   "cautious",
+   "bashful",
+   "treacherous",
+   "feeble"
+  ],
+  "explanation": "All scorn a lack of courage, as pusillanimous does. Cautious is sensible care, and feeble is physical or general weakness."
+ },
+ {
+  "id": "vc102-57",
+  "subtest": "VC",
+  "difficulty": 1,
+  "relationship": "refuses-to-change-mind",
+  "domain": "language",
+  "words": [
+   "stubborn",
+   "headstrong",
+   "pig-headed"
+  ],
+  "answer": "obstinate",
+  "distractors": [
+   "persistent",
+   "confident",
+   "resolute",
+   "disobedient"
+  ],
+  "explanation": "All criticise an unwillingness to yield, as obstinate does. Persistent and resolute are usually praise for determination."
+ },
+ {
+  "id": "vc102-58",
+  "subtest": "VC",
+  "difficulty": 2,
+  "relationship": "calm-and-peaceful",
+  "domain": "language",
+  "words": [
+   "tranquil",
+   "serene",
+   "placid"
+  ],
+  "answer": "halcyon",
+  "distractors": [
+   "deserted",
+   "silent",
+   "sleepy",
+   "mild"
+  ],
+  "explanation": "All describe undisturbed calm, as halcyon does. Deserted concerns people, silent concerns sound, and mild means gentle."
+ },
+ {
+  "id": "vc102-59",
+  "subtest": "VC",
+  "difficulty": 3,
+  "relationship": "only-average",
+  "domain": "language",
+  "words": [
+   "mediocre",
+   "middling",
+   "unremarkable"
+  ],
+  "answer": "run-of-the-mill",
+  "distractors": [
+   "inferior",
+   "exceptional",
+   "unpopular",
+   "unfamiliar"
+  ],
+  "explanation": "All mean neither specially good nor bad, as run-of-the-mill does. Inferior is below average and exceptional is above it."
+ },
+ {
+  "id": "vc102-60",
+  "subtest": "VC",
+  "difficulty": 1,
+  "relationship": "very-thin",
+  "domain": "language",
+  "words": [
+   "gaunt",
+   "emaciated",
+   "skeletal"
+  ],
+  "answer": "cadaverous",
+  "distractors": [
+   "slender",
+   "slim",
+   "lean",
+   "petite"
+  ],
+  "explanation": "All mean unhealthily thin, as cadaverous does. Slender, slim and lean are healthy, and petite means small."
+ },
+ {
+  "id": "vc102-61",
+  "subtest": "VC",
+  "difficulty": 1,
+  "relationship": "talks-too-much",
+  "domain": "language",
+  "words": [
+   "chatty",
+   "garrulous",
+   "talkative"
+  ],
+  "answer": "loquacious",
+  "distractors": [
+   "articulate",
+   "boisterous",
+   "persuasive",
+   "inquisitive"
+  ],
+  "explanation": "All mean fond of talking a great deal, as does loquacious. Articulate means speaking clearly, and boisterous means noisy and lively."
+ },
+ {
+  "id": "vc102-62",
+  "subtest": "VC",
+  "difficulty": 2,
+  "relationship": "not-taking-sides",
+  "domain": "language",
+  "words": [
+   "impartial",
+   "unbiased",
+   "neutral"
+  ],
+  "answer": "even-handed",
+  "distractors": [
+   "aloof",
+   "indecisive",
+   "lenient",
+   "tolerant"
+  ],
+  "explanation": "All mean favouring no side, as even-handed does. Indecisive means unable to choose, and lenient means not strict."
+ },
+ {
+  "id": "vc102-63",
+  "subtest": "VC",
+  "difficulty": 3,
+  "relationship": "very-hungry",
+  "domain": "language",
+  "words": [
+   "ravenous",
+   "famished",
+   "starving"
+  ],
+  "answer": "voracious",
+  "distractors": [
+   "greedy",
+   "peckish",
+   "thirsty",
+   "gluttonous"
+  ],
+  "explanation": "All mean extremely hungry, as voracious does. Peckish is only slightly hungry, and greedy and gluttonous are about wanting more than needed."
+ },
+ {
+  "id": "vc102-64",
+  "subtest": "VC",
+  "difficulty": 1,
+  "relationship": "cannot-understand",
+  "domain": "language",
+  "words": [
+   "baffled",
+   "bewildered",
+   "perplexed"
+  ],
+  "answer": "nonplussed",
+  "distractors": [
+   "surprised",
+   "doubtful",
+   "forgetful",
+   "distracted"
+  ],
+  "explanation": "All mean so puzzled as not to know what to think, as nonplussed does. Surprised and doubtful people may understand perfectly well."
+ },
+ {
+  "id": "vc102-65",
+  "subtest": "VC",
+  "difficulty": 2,
+  "relationship": "greatly-respected",
+  "domain": "language",
+  "words": [
+   "esteemed",
+   "revered",
+   "venerated"
+  ],
+  "answer": "honoured",
+  "distractors": [
+   "famous",
+   "feared",
+   "elderly",
+   "powerful"
+  ],
+  "explanation": "All mean held in high respect, as honoured does. Famous, feared and powerful people are not necessarily respected."
+ },
+ {
+  "id": "vc102-66",
+  "subtest": "VC",
+  "difficulty": 2,
+  "relationship": "not-sincere",
+  "domain": "language",
+  "words": [
+   "hypocritical",
+   "insincere",
+   "two-faced"
+  ],
+  "answer": "disingenuous",
+  "distractors": [
+   "mistaken",
+   "fickle",
+   "secretive",
+   "tactless"
+  ],
+  "explanation": "All describe showing a false front, as disingenuous does. Fickle means changeable, and secretive people hide things without pretending."
+ },
+ {
+  "id": "vc102-67",
+  "subtest": "VC",
+  "difficulty": 2,
+  "relationship": "wise-judgement",
+  "domain": "language",
+  "words": [
+   "astute",
+   "shrewd",
+   "perceptive"
+  ],
+  "answer": "discerning",
+  "distractors": [
+   "learned",
+   "cunning",
+   "studious",
+   "experienced"
+  ],
+  "explanation": "All praise sharp judgement, as discerning does. Learned and studious are about study, and cunning suggests trickery."
+ },
+ {
+  "id": "vc102-68",
+  "subtest": "VC",
+  "difficulty": 3,
+  "relationship": "calm-under-pressure",
+  "domain": "language",
+  "words": [
+   "unflappable",
+   "composed",
+   "collected"
+  ],
+  "answer": "imperturbable",
+  "distractors": [
+   "listless",
+   "cautious",
+   "stern",
+   "lethargic"
+  ],
+  "explanation": "All describe keeping calm when things go wrong, as imperturbable does. Listless and lethargic are calm only from lack of energy."
+ },
+ {
+  "id": "vc102-69",
+  "subtest": "VC",
+  "difficulty": 3,
+  "relationship": "understood-by-few",
+  "domain": "language",
+  "words": [
+   "obscure",
+   "abstruse",
+   "recondite"
+  ],
+  "answer": "arcane",
+  "distractors": [
+   "complicated",
+   "vague",
+   "unknown",
+   "lengthy"
+  ],
+  "explanation": "All describe knowledge understood by very few, as arcane does. Complicated things may be widely understood, vague means imprecise and lengthy means long."
+ },
+ {
+  "id": "vc102-70",
+  "subtest": "VC",
+  "difficulty": 1,
+  "relationship": "very-old-fashioned",
+  "domain": "language",
+  "words": [
+   "outdated",
+   "antiquated",
+   "obsolete"
+  ],
+  "answer": "archaic",
+  "distractors": [
+   "vintage",
+   "historic",
+   "elderly",
+   "classic"
+  ],
+  "explanation": "All mean no longer current, as archaic does. Vintage and classic things are still valued, and elderly describes people."
+ },
+ {
+  "id": "vc102-71",
+  "subtest": "VC",
+  "difficulty": 3,
+  "relationship": "ready-to-fight",
+  "domain": "language",
+  "words": [
+   "belligerent",
+   "pugnacious",
+   "combative"
+  ],
+  "answer": "truculent",
+  "distractors": [
+   "competitive",
+   "assertive",
+   "defensive",
+   "boisterous"
+  ],
+  "explanation": "All describe an eagerness to quarrel or fight, as truculent does. Competitive and assertive people want to win or be heard without seeking a fight."
+ },
+ {
+  "id": "vc102-72",
+  "subtest": "VC",
+  "difficulty": 1,
+  "relationship": "not-truthful",
+  "domain": "language",
+  "words": [
+   "dishonest",
+   "deceitful",
+   "untruthful"
+  ],
+  "answer": "mendacious",
+  "distractors": [
+   "mistaken",
+   "secretive",
+   "forgetful",
+   "unreliable"
+  ],
+  "explanation": "All describe saying what is untrue on purpose, as mendacious does. Mistaken is unintended, and secretive only hides things."
+ },
+ {
+  "id": "vc102-73",
+  "subtest": "VC",
+  "difficulty": 2,
+  "relationship": "violently-angry",
+  "domain": "language",
+  "words": [
+   "livid",
+   "incensed",
+   "enraged"
+  ],
+  "answer": "irate",
+  "distractors": [
+   "piqued",
+   "testy",
+   "sulky",
+   "sour"
+  ],
+  "explanation": "All describe strong anger, as irate does. Piqued is mild, testy means easily irritated, and sulky is silent resentment."
+ },
+ {
+  "id": "vc102-74",
+  "subtest": "VC",
+  "difficulty": 2,
+  "relationship": "lasting-for-ever",
+  "domain": "language",
+  "words": [
+   "eternal",
+   "everlasting",
+   "perpetual"
+  ],
+  "answer": "undying",
+  "distractors": [
+   "durable",
+   "ancient",
+   "lengthy",
+   "frequent"
+  ],
+  "explanation": "All mean never ending, as undying does. Durable and lengthy things still end, and ancient means very old."
+ },
+ {
+  "id": "vc102-75",
+  "subtest": "VC",
+  "difficulty": 2,
+  "relationship": "noisy",
+  "domain": "language",
+  "words": [
+   "raucous",
+   "strident",
+   "clamorous"
+  ],
+  "answer": "vociferous",
+  "distractors": [
+   "sonorous",
+   "cheerful",
+   "talkative",
+   "audible"
+  ],
+  "explanation": "All describe harsh or insistent noise, as vociferous does. Sonorous is deep and pleasant, and audible only means able to be heard."
+ },
+ {
+  "id": "vc102-76",
+  "subtest": "VC",
+  "difficulty": 2,
+  "relationship": "gentle-longing-sadness",
+  "domain": "language",
+  "words": [
+   "wistful",
+   "nostalgic",
+   "yearning"
+  ],
+  "answer": "pining",
+  "distractors": [
+   "mournful",
+   "regretful",
+   "dreamy",
+   "despairing"
+  ],
+  "explanation": "All involve longing for something absent, as pining does. Mournful and regretful are sorrow without necessarily longing."
+ },
+ {
+  "id": "vc102-77",
+  "subtest": "VC",
+  "difficulty": 2,
+  "relationship": "secretly-harmful",
+  "domain": "language",
+  "words": [
+   "insidious",
+   "stealthy",
+   "surreptitious"
+  ],
+  "answer": "furtive",
+  "distractors": [
+   "blatant",
+   "cautious",
+   "timid",
+   "malicious"
+  ],
+  "explanation": "All describe things done without being noticed, as furtive does. Malicious means intending harm but not hidden, and cautious need not be secret."
+ },
+ {
+  "id": "vc102-78",
+  "subtest": "VC",
+  "difficulty": 1,
+  "relationship": "careful-before-acting",
+  "domain": "language",
+  "words": [
+   "cautious",
+   "wary",
+   "circumspect"
+  ],
+  "answer": "chary",
+  "distractors": [
+   "timid",
+   "slow",
+   "clever",
+   "fearful"
+  ],
+  "explanation": "All mean careful to avoid risk, as chary does. Timid and fearful are about fright, and slow is about speed."
+ },
+ {
+  "id": "vc102-79",
+  "subtest": "VC",
+  "difficulty": 2,
+  "relationship": "doubts-claims",
+  "domain": "language",
+  "words": [
+   "sceptical",
+   "dubious",
+   "doubtful"
+  ],
+  "answer": "unconvinced",
+  "distractors": [
+   "hesitant",
+   "confused",
+   "curious",
+   "dishonest"
+  ],
+  "explanation": "All mean not ready to believe something, as unconvinced does. Hesitant is slow to act, confused is failing to understand, and curious only wants to know."
+ },
+ {
+  "id": "vc102-80",
+  "subtest": "VC",
+  "difficulty": 1,
+  "relationship": "mildly-angry",
+  "domain": "language",
+  "words": [
+   "irked",
+   "miffed",
+   "peeved"
+  ],
+  "answer": "nettled",
+  "distractors": [
+   "livid",
+   "irate",
+   "incensed",
+   "gloomy"
+  ],
+  "explanation": "All mean slightly annoyed, as nettled does. Livid, irate and incensed are far stronger anger."
+ },
+ {
+  "id": "vc102-81",
+  "subtest": "VC",
+  "difficulty": 2,
+  "relationship": "kind-and-well-meaning",
+  "domain": "language",
+  "words": [
+   "benevolent",
+   "benign",
+   "kindly"
+  ],
+  "answer": "well-disposed",
+  "distractors": [
+   "well-behaved",
+   "popular",
+   "innocent",
+   "polite"
+  ],
+  "explanation": "All describe goodwill towards others, as well-disposed does. Well-behaved and polite concern conduct, and innocent means doing no wrong."
+ },
+ {
+  "id": "vc102-82",
+  "subtest": "VC",
+  "difficulty": 2,
+  "relationship": "the-very-best",
+  "domain": "language",
+  "words": [
+   "peerless",
+   "matchless",
+   "unrivalled"
+  ],
+  "answer": "incomparable",
+  "distractors": [
+   "admirable",
+   "superior",
+   "popular",
+   "rare"
+  ],
+  "explanation": "All mean better than every other, as incomparable does. Superior is better than some, and rare is uncommon."
+ },
+ {
+  "id": "vc102-83",
+  "subtest": "VC",
+  "difficulty": 3,
+  "relationship": "hopelessly-sad",
+  "domain": "language",
+  "words": [
+   "despondent",
+   "dejected",
+   "crestfallen"
+  ],
+  "answer": "disconsolate",
+  "distractors": [
+   "pessimistic",
+   "pensive",
+   "sullen",
+   "apathetic"
+  ],
+  "explanation": "All mean low in spirits after disappointment, as disconsolate does. Pessimistic is an expectation, pensive is thoughtful, and apathetic is without feeling."
+ },
+ {
+  "id": "vc102-84",
+  "subtest": "VC",
+  "difficulty": 1,
+  "relationship": "clumsy-movement",
+  "domain": "language",
+  "words": [
+   "clumsy",
+   "awkward",
+   "ungainly"
+  ],
+  "answer": "lumbering",
+  "distractors": [
+   "sluggish",
+   "careless",
+   "delicate",
+   "hesitant"
+  ],
+  "explanation": "All describe movement without grace, as lumbering does. Sluggish is only slow, and careless is a lack of attention."
+ },
+ {
+  "id": "vc102-85",
+  "subtest": "VC",
+  "difficulty": 2,
+  "relationship": "worry-about-future",
+  "domain": "language",
+  "words": [
+   "apprehensive",
+   "anxious",
+   "uneasy"
+  ],
+  "answer": "fretful",
+  "distractors": [
+   "remorseful",
+   "nostalgic",
+   "alarming",
+   "indifferent"
+  ],
+  "explanation": "All describe a worried state, as fretful does. Remorseful looks back at wrongdoing, and alarming describes what causes worry."
+ },
+ {
+  "id": "vc102-86",
+  "subtest": "VC",
+  "difficulty": 2,
+  "relationship": "extremely-happy",
+  "domain": "language",
+  "words": [
+   "elated",
+   "euphoric",
+   "ecstatic"
+  ],
+  "answer": "jubilant",
+  "distractors": [
+   "content",
+   "hopeful",
+   "cheerful",
+   "serene"
+  ],
+  "explanation": "All express intense joy, as jubilant does. Content, cheerful and serene are milder states."
+ },
+ {
+  "id": "vc102-87",
+  "subtest": "VC",
+  "difficulty": 2,
+  "relationship": "deeply-sad",
+  "domain": "language",
+  "words": [
+   "mournful",
+   "sorrowful",
+   "grieving"
+  ],
+  "answer": "doleful",
+  "distractors": [
+   "sorry",
+   "sulky",
+   "thoughtful",
+   "weary"
+  ],
+  "explanation": "All express deep sadness, as doleful does. Sorry is regret or sympathy, sulky is resentful and thoughtful is not sad."
+ },
+ {
+  "id": "vc102-88",
+  "subtest": "VC",
+  "difficulty": 1,
+  "relationship": "dull",
+  "domain": "language",
+  "words": [
+   "tedious",
+   "monotonous",
+   "dreary"
+  ],
+  "answer": "humdrum",
+  "distractors": [
+   "difficult",
+   "lengthy",
+   "serious",
+   "silent"
+  ],
+  "explanation": "All mean boring, as humdrum does. Lengthy, difficult and serious things may still be interesting."
+ },
+ {
+  "id": "vc102-89",
+  "subtest": "VC",
+  "difficulty": 2,
+  "relationship": "admirably-determined",
+  "domain": "language",
+  "words": [
+   "resolute",
+   "steadfast",
+   "tenacious"
+  ],
+  "answer": "unwavering",
+  "distractors": [
+   "obstinate",
+   "reckless",
+   "hopeful",
+   "ambitious"
+  ],
+  "explanation": "All praise firmness of purpose, as unwavering does. Obstinate is the critical version, and ambitious is about goals rather than firmness."
+ },
+ {
+  "id": "vc102-90",
+  "subtest": "VC",
+  "difficulty": 1,
+  "relationship": "very-small",
+  "domain": "language",
+  "words": [
+   "minute",
+   "diminutive",
+   "minuscule"
+  ],
+  "answer": "tiny",
+  "distractors": [
+   "slight",
+   "narrow",
+   "brief",
+   "scarce"
+  ],
+  "explanation": "All mean extremely small in size, as tiny does. Slight is slim or minor, narrow is one dimension, and scarce is about supply."
+ }
+]

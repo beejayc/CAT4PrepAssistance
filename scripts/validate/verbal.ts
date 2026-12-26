@@ -9,6 +9,8 @@ export interface Draft {
   subtest: 'VC' | 'VA';
   difficulty: 1 | 2 | 3;
   relationship: string;
+  /** Subject area, used to limit science-heavy questions. */
+  domain?: string;
   /** VC: the three group words. VA: A, B and C in "A is to B as C is to ?". */
   words: string[];
   answer: string;
@@ -61,19 +63,25 @@ export function blindCopy(drafts: Draft[], seed: number) {
 export const newHistory = () => ({
   stems: new Set<string>(),
   answers: new Map<string, number>(),
+  /** Word pairs already used: any two VC words, or the first pair of an analogy. */
+  pairs: new Set<string>(),
   counts: { VC: 0, VA: 0 },
+  /** Draft ids removed after review, with the reason. */
+  withdrawn: new Map<string, string>(),
 });
 
 /** Accepts only questions whose key the validator found alone. Rejects are never repaired. */
 export function judge(drafts: Draft[], verdicts: Verdict[], seed: number, history = newHistory()) {
   const accepted: Question[] = [];
   const rejected: RejectedDraft[] = [];
-  const { stems, answers, counts } = history;
+  const { stems, answers, pairs, counts } = history;
   const prepared = new Map(prepare(drafts, seed).map((p) => [p.draft, p]));
 
   for (const draft of drafts) {
     const { ref, options } = prepared.get(draft)!;
     const reasons: string[] = [];
+    const withdrawn = history.withdrawn.get(draft.id);
+    if (withdrawn) reasons.push(`withdrawn: ${withdrawn}`);
     const verdict = verdicts.find((v) => v.ref === ref);
     if (!verdict) reasons.push('no verdict from the validator');
     else {
@@ -85,6 +93,11 @@ export function judge(drafts: Draft[], verdicts: Verdict[], seed: number, histor
     const stemKey = `${draft.subtest}:${draft.words.map(clean).sort().join('|')}`;
     const answerKey = `${draft.subtest}:${clean(draft.answer)}`;
     if (stems.has(stemKey)) reasons.push('repeated set of words');
+    const [a, b, c] = draft.words.map(clean);
+    const ownPairs = draft.subtest === 'VC' ? [[a, b], [a, c], [b, c]].map((p) => `VC:${p.sort().join('|')}`) : [`VA:${a}>${b}`];
+    if (!stems.has(stemKey) && ownPairs.some((p) => pairs.has(p))) {
+      reasons.push(draft.subtest === 'VC' ? 'shares two words with an earlier question' : 'first pair already used');
+    }
     if ((answers.get(answerKey) ?? 0) >= MAX_ANSWER_USES) reasons.push(`answer used more than ${MAX_ANSWER_USES} times`);
     if (options.some((o) => draft.words.map(clean).includes(clean(o)))) reasons.push('an option is a question word');
     if ([...draft.words, ...options, draft.explanation].some((t) => AMERICAN.test(t))) reasons.push('American spelling');
@@ -94,7 +107,7 @@ export function judge(drafts: Draft[], verdicts: Verdict[], seed: number, histor
       id: `${draft.subtest}-${String(counts[draft.subtest] + 1).padStart(4, '0')}`,
       subtest: draft.subtest,
       difficulty: draft.difficulty,
-      ruleTags: [draft.relationship],
+      ruleTags: draft.domain ? [draft.relationship, `domain:${draft.domain}`] : [draft.relationship],
       seed,
       stem: { kind: 'words', text: stemText(draft) },
       options: options.map((text) => ({ kind: 'text', text })),
@@ -110,6 +123,7 @@ export function judge(drafts: Draft[], verdicts: Verdict[], seed: number, histor
       continue;
     }
     stems.add(stemKey);
+    for (const pair of ownPairs) pairs.add(pair);
     answers.set(answerKey, (answers.get(answerKey) ?? 0) + 1);
     counts[draft.subtest]++;
     accepted.push(question);

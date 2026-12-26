@@ -1,0 +1,1802 @@
+[
+ {
+  "id": "va104-01",
+  "subtest": "VA",
+  "difficulty": 2,
+  "relationship": "worker-product",
+  "domain": "everyday",
+  "words": [
+   "glassblower",
+   "vase",
+   "blacksmith"
+  ],
+  "answer": "horseshoe",
+  "distractors": [
+   "anvil",
+   "forge",
+   "iron",
+   "horse"
+  ],
+  "explanation": "A glassblower shapes hot glass into a vase; a blacksmith shapes hot metal into a horseshoe."
+ },
+ {
+  "id": "va104-02",
+  "subtest": "VA",
+  "difficulty": 3,
+  "relationship": "worker-material",
+  "domain": "everyday",
+  "words": [
+   "weaver",
+   "yarn",
+   "basket maker"
+  ],
+  "answer": "willow",
+  "distractors": [
+   "basket",
+   "loom",
+   "picnic",
+   "handle"
+  ],
+  "explanation": "A weaver interlaces yarn; a basket maker interlaces willow."
+ },
+ {
+  "id": "va104-03",
+  "subtest": "VA",
+  "difficulty": 2,
+  "relationship": "worker-workplace",
+  "domain": "everyday",
+  "words": [
+   "fruit grower",
+   "orchard",
+   "forester"
+  ],
+  "answer": "plantation",
+  "distractors": [
+   "timber",
+   "axe",
+   "bark",
+   "log"
+  ],
+  "explanation": "A fruit grower looks after trees in an orchard; a forester looks after trees in a plantation."
+ },
+ {
+  "id": "va104-04",
+  "subtest": "VA",
+  "difficulty": 1,
+  "relationship": "worker-workplace",
+  "domain": "everyday",
+  "words": [
+   "teacher",
+   "classroom",
+   "surgeon"
+  ],
+  "answer": "operating theatre",
+  "distractors": [
+   "ambulance",
+   "scalpel",
+   "patient",
+   "anaesthetic"
+  ],
+  "explanation": "A teacher does their main work in a classroom; a surgeon does theirs in an operating theatre."
+ },
+ {
+  "id": "va104-05",
+  "subtest": "VA",
+  "difficulty": 2,
+  "relationship": "worker-tool",
+  "domain": "everyday",
+  "words": [
+   "rower",
+   "oar",
+   "cyclist"
+  ],
+  "answer": "pedal",
+  "distractors": [
+   "helmet",
+   "saddle",
+   "wheel",
+   "road"
+  ],
+  "explanation": "A rower drives a boat by working an oar; a cyclist drives a bicycle by working a pedal."
+ },
+ {
+  "id": "va104-06",
+  "subtest": "VA",
+  "difficulty": 1,
+  "relationship": "object-purpose",
+  "domain": "everyday",
+  "words": [
+   "ladle",
+   "serve",
+   "grater"
+  ],
+  "answer": "shred",
+  "distractors": [
+   "cheese",
+   "kitchen",
+   "blade",
+   "knife"
+  ],
+  "explanation": "A ladle is a utensil used to serve food; a grater is a utensil used to shred it."
+ },
+ {
+  "id": "va104-07",
+  "subtest": "VA",
+  "difficulty": 2,
+  "relationship": "worker-tool",
+  "domain": "everyday",
+  "words": [
+   "miner",
+   "pickaxe",
+   "farmer"
+  ],
+  "answer": "plough",
+  "distractors": [
+   "harvest",
+   "field",
+   "barn",
+   "sickle"
+  ],
+  "explanation": "A miner breaks up rock with a pickaxe; a farmer breaks up soil with a plough."
+ },
+ {
+  "id": "va104-08",
+  "subtest": "VA",
+  "difficulty": 2,
+  "relationship": "worker-tool",
+  "domain": "everyday",
+  "words": [
+   "jeweller",
+   "loupe",
+   "birdwatcher"
+  ],
+  "answer": "binoculars",
+  "distractors": [
+   "nest",
+   "feather",
+   "hide",
+   "notebook"
+  ],
+  "explanation": "A jeweller looks closely through a loupe; a birdwatcher looks closely through binoculars."
+ },
+ {
+  "id": "va104-09",
+  "subtest": "VA",
+  "difficulty": 1,
+  "relationship": "worker-material",
+  "domain": "everyday",
+  "words": [
+   "stonemason",
+   "stone",
+   "roofer"
+  ],
+  "answer": "slate",
+  "distractors": [
+   "roof",
+   "ladder",
+   "gutter",
+   "rafter"
+  ],
+  "explanation": "A stonemason builds with pieces of stone; a roofer covers buildings with pieces of slate."
+ },
+ {
+  "id": "va104-10",
+  "subtest": "VA",
+  "difficulty": 1,
+  "relationship": "object-purpose",
+  "domain": "everyday",
+  "words": [
+   "sunglasses",
+   "glare",
+   "earplugs"
+  ],
+  "answer": "noise",
+  "distractors": [
+   "ears",
+   "sleep",
+   "foam",
+   "music"
+  ],
+  "explanation": "Sunglasses shield you from glare; earplugs shield you from noise."
+ },
+ {
+  "id": "va104-11",
+  "subtest": "VA",
+  "difficulty": 2,
+  "relationship": "worker-product",
+  "domain": "everyday",
+  "words": [
+   "lyricist",
+   "lyrics",
+   "cartoonist"
+  ],
+  "answer": "comic strip",
+  "distractors": [
+   "pencil",
+   "newspaper",
+   "humour",
+   "ink"
+  ],
+  "explanation": "A lyricist writes lyrics; a cartoonist draws comic strips."
+ },
+ {
+  "id": "va104-12",
+  "subtest": "VA",
+  "difficulty": 1,
+  "relationship": "worker-product",
+  "domain": "everyday",
+  "words": [
+   "baker",
+   "loaf",
+   "miller"
+  ],
+  "answer": "flour",
+  "distractors": [
+   "wheat",
+   "windmill",
+   "bread",
+   "grindstone"
+  ],
+  "explanation": "A baker's finished product is a loaf; a miller's finished product is flour."
+ },
+ {
+  "id": "va104-13",
+  "subtest": "VA",
+  "difficulty": 1,
+  "relationship": "instrument-measures",
+  "domain": "everyday",
+  "words": [
+   "ammeter",
+   "current",
+   "voltmeter"
+  ],
+  "answer": "voltage",
+  "distractors": [
+   "battery",
+   "resistance",
+   "circuit",
+   "wire"
+  ],
+  "explanation": "An ammeter measures current; a voltmeter measures voltage."
+ },
+ {
+  "id": "va104-14",
+  "subtest": "VA",
+  "difficulty": 3,
+  "relationship": "object-purpose",
+  "domain": "everyday",
+  "words": [
+   "hinge",
+   "swinging",
+   "axle"
+  ],
+  "answer": "rotation",
+  "distractors": [
+   "vehicle",
+   "hub",
+   "spoke",
+   "road"
+  ],
+  "explanation": "A hinge is there to allow swinging; an axle is there to allow rotation."
+ },
+ {
+  "id": "va104-15",
+  "subtest": "VA",
+  "difficulty": 1,
+  "relationship": "object-purpose",
+  "domain": "everyday",
+  "words": [
+   "oven",
+   "bake",
+   "freezer"
+  ],
+  "answer": "preserve",
+  "distractors": [
+   "ice",
+   "food",
+   "cold",
+   "fridge"
+  ],
+  "explanation": "An oven is used to bake food; a freezer is used to preserve it."
+ },
+ {
+  "id": "va104-16",
+  "subtest": "VA",
+  "difficulty": 2,
+  "relationship": "object-purpose",
+  "domain": "everyday",
+  "words": [
+   "bellows",
+   "fan",
+   "pump"
+  ],
+  "answer": "inflate",
+  "distractors": [
+   "tyre",
+   "air",
+   "bicycle",
+   "nozzle"
+  ],
+  "explanation": "Bellows are used to fan a fire; a pump is used to inflate things."
+ },
+ {
+  "id": "va104-17",
+  "subtest": "VA",
+  "difficulty": 1,
+  "relationship": "specialist-subject",
+  "domain": "everyday",
+  "words": [
+   "cosmologist",
+   "universe",
+   "meteorologist"
+  ],
+  "answer": "weather",
+  "distractors": [
+   "meteor",
+   "forecast",
+   "satellite",
+   "barometer"
+  ],
+  "explanation": "A cosmologist studies the universe; a meteorologist studies the weather."
+ },
+ {
+  "id": "va104-18",
+  "subtest": "VA",
+  "difficulty": 1,
+  "relationship": "worker-tool",
+  "domain": "everyday",
+  "words": [
+   "auctioneer",
+   "gavel",
+   "referee"
+  ],
+  "answer": "whistle",
+  "distractors": [
+   "pitch",
+   "player",
+   "penalty",
+   "goal"
+  ],
+  "explanation": "An auctioneer bangs a gavel to signal a decision; a referee blows a whistle to do so."
+ },
+ {
+  "id": "va104-19",
+  "subtest": "VA",
+  "difficulty": 2,
+  "relationship": "object-purpose",
+  "domain": "everyday",
+  "words": [
+   "scabbard",
+   "sword",
+   "envelope"
+  ],
+  "answer": "letter",
+  "distractors": [
+   "stamp",
+   "post",
+   "address",
+   "paper"
+  ],
+  "explanation": "A scabbard is a covering that holds and protects a sword; an envelope does this for a letter."
+ },
+ {
+  "id": "va104-20",
+  "subtest": "VA",
+  "difficulty": 2,
+  "relationship": "worker-tool",
+  "domain": "everyday",
+  "words": [
+   "window cleaner",
+   "squeegee",
+   "chimney sweep"
+  ],
+  "answer": "brush",
+  "distractors": [
+   "soot",
+   "ladder",
+   "flue",
+   "roof"
+  ],
+  "explanation": "A window cleaner cleans glass with a squeegee; a chimney sweep cleans a chimney with a brush."
+ },
+ {
+  "id": "va104-21",
+  "subtest": "VA",
+  "difficulty": 1,
+  "relationship": "worker-product",
+  "domain": "everyday",
+  "words": [
+   "wheelwright",
+   "wheel",
+   "shipwright"
+  ],
+  "answer": "ship",
+  "distractors": [
+   "sail",
+   "harbour",
+   "sailor",
+   "anchor"
+  ],
+  "explanation": "A wheelwright builds wheels; a shipwright builds ships."
+ },
+ {
+  "id": "va104-22",
+  "subtest": "VA",
+  "difficulty": 2,
+  "relationship": "object-purpose",
+  "domain": "everyday",
+  "words": [
+   "trellis",
+   "climber",
+   "perch"
+  ],
+  "answer": "bird",
+  "distractors": [
+   "cage",
+   "feather",
+   "nest",
+   "seed"
+  ],
+  "explanation": "A trellis is a support for a climbing plant; a perch is a support for a bird."
+ },
+ {
+  "id": "va104-23",
+  "subtest": "VA",
+  "difficulty": 2,
+  "relationship": "worker-tool",
+  "domain": "everyday",
+  "words": [
+   "gardener",
+   "secateurs",
+   "tailor"
+  ],
+  "answer": "shears",
+  "distractors": [
+   "fabric",
+   "needle",
+   "suit",
+   "thimble"
+  ],
+  "explanation": "A gardener cuts stems with secateurs; a tailor cuts cloth with shears."
+ },
+ {
+  "id": "va104-24",
+  "subtest": "VA",
+  "difficulty": 2,
+  "relationship": "worker-product",
+  "domain": "everyday",
+  "words": [
+   "playwright",
+   "script",
+   "cartographer"
+  ],
+  "answer": "map",
+  "distractors": [
+   "compass",
+   "explorer",
+   "journey",
+   "territory"
+  ],
+  "explanation": "A playwright produces a script; a cartographer produces a map."
+ },
+ {
+  "id": "va104-25",
+  "subtest": "VA",
+  "difficulty": 2,
+  "relationship": "object-purpose",
+  "domain": "everyday",
+  "words": [
+   "scarecrow",
+   "birds",
+   "repellent"
+  ],
+  "answer": "mosquitoes",
+  "distractors": [
+   "spray",
+   "bite",
+   "skin",
+   "net"
+  ],
+  "explanation": "A scarecrow keeps birds away; a repellent keeps mosquitoes away."
+ },
+ {
+  "id": "va104-26",
+  "subtest": "VA",
+  "difficulty": 3,
+  "relationship": "object-purpose",
+  "domain": "everyday",
+  "words": [
+   "windbreak",
+   "wind",
+   "awning"
+  ],
+  "answer": "sunshine",
+  "distractors": [
+   "shop",
+   "canvas",
+   "window",
+   "shadow"
+  ],
+  "explanation": "A windbreak shelters people from wind; an awning shelters them from sunshine."
+ },
+ {
+  "id": "va104-27",
+  "subtest": "VA",
+  "difficulty": 2,
+  "relationship": "worker-product",
+  "domain": "everyday",
+  "words": [
+   "perfumer",
+   "fragrance",
+   "confectioner"
+  ],
+  "answer": "sweets",
+  "distractors": [
+   "sugar",
+   "shop",
+   "factory",
+   "flavour"
+  ],
+  "explanation": "A perfumer creates fragrances; a confectioner creates sweets."
+ },
+ {
+  "id": "va104-28",
+  "subtest": "VA",
+  "difficulty": 1,
+  "relationship": "object-purpose",
+  "domain": "everyday",
+  "words": [
+   "dam",
+   "flooding",
+   "vaccine"
+  ],
+  "answer": "disease",
+  "distractors": [
+   "needle",
+   "doctor",
+   "injection",
+   "hospital"
+  ],
+  "explanation": "A dam helps to prevent flooding; a vaccine helps to prevent disease."
+ },
+ {
+  "id": "va104-29",
+  "subtest": "VA",
+  "difficulty": 3,
+  "relationship": "object-purpose",
+  "domain": "everyday",
+  "words": [
+   "preface",
+   "introduce",
+   "appendix"
+  ],
+  "answer": "supplement",
+  "distractors": [
+   "contents",
+   "ending",
+   "organ",
+   "index"
+  ],
+  "explanation": "A preface is there to introduce a book; an appendix is there to supplement it with extra material."
+ },
+ {
+  "id": "va104-30",
+  "subtest": "VA",
+  "difficulty": 2,
+  "relationship": "worker-tool",
+  "domain": "everyday",
+  "words": [
+   "surgeon",
+   "scalpel",
+   "sculptor"
+  ],
+  "answer": "chisel",
+  "distractors": [
+   "statue",
+   "marble",
+   "studio",
+   "museum"
+  ],
+  "explanation": "A scalpel is the cutting tool of a surgeon; a chisel is the cutting tool of a sculptor."
+ },
+ {
+  "id": "va104-31",
+  "subtest": "VA",
+  "difficulty": 2,
+  "relationship": "instrument-measures",
+  "domain": "everyday",
+  "words": [
+   "hygrometer",
+   "humidity",
+   "anemometer"
+  ],
+  "answer": "wind speed",
+  "distractors": [
+   "wind direction",
+   "weather",
+   "storm",
+   "altitude"
+  ],
+  "explanation": "A hygrometer measures humidity; an anemometer measures wind speed."
+ },
+ {
+  "id": "va104-32",
+  "subtest": "VA",
+  "difficulty": 2,
+  "relationship": "object-purpose",
+  "domain": "everyday",
+  "words": [
+   "plinth",
+   "statue",
+   "easel"
+  ],
+  "answer": "canvas",
+  "distractors": [
+   "painter",
+   "brush",
+   "studio",
+   "paint"
+  ],
+  "explanation": "A plinth holds up a statue; an easel holds up a canvas."
+ },
+ {
+  "id": "va104-33",
+  "subtest": "VA",
+  "difficulty": 2,
+  "relationship": "object-purpose",
+  "domain": "everyday",
+  "words": [
+   "silencer",
+   "noise",
+   "filter"
+  ],
+  "answer": "impurities",
+  "distractors": [
+   "water",
+   "coffee",
+   "paper",
+   "tap"
+  ],
+  "explanation": "A silencer removes or cuts down noise; a filter removes or cuts down impurities."
+ },
+ {
+  "id": "va104-34",
+  "subtest": "VA",
+  "difficulty": 1,
+  "relationship": "object-purpose",
+  "domain": "everyday",
+  "words": [
+   "yeast",
+   "rise",
+   "detergent"
+  ],
+  "answer": "clean",
+  "distractors": [
+   "soap",
+   "laundry",
+   "foam",
+   "dirt"
+  ],
+  "explanation": "Yeast is added to make dough rise; detergent is added to make things clean."
+ },
+ {
+  "id": "va104-35",
+  "subtest": "VA",
+  "difficulty": 3,
+  "relationship": "instrument-measures",
+  "domain": "everyday",
+  "words": [
+   "calliper",
+   "thickness",
+   "hydrometer"
+  ],
+  "answer": "density",
+  "distractors": [
+   "humidity",
+   "water",
+   "depth",
+   "temperature"
+  ],
+  "explanation": "A calliper measures thickness; a hydrometer measures the density of a liquid."
+ },
+ {
+  "id": "va104-36",
+  "subtest": "VA",
+  "difficulty": 2,
+  "relationship": "instrument-measures",
+  "domain": "everyday",
+  "words": [
+   "wind vane",
+   "wind direction",
+   "echo sounder"
+  ],
+  "answer": "depth",
+  "distractors": [
+   "ship",
+   "sound",
+   "seabed",
+   "tide"
+  ],
+  "explanation": "A wind vane shows wind direction; an echo sounder uses sound to find the depth of water."
+ },
+ {
+  "id": "va104-37",
+  "subtest": "VA",
+  "difficulty": 1,
+  "relationship": "worker-tool",
+  "domain": "everyday",
+  "words": [
+   "drummer",
+   "sticks",
+   "violinist"
+  ],
+  "answer": "bow",
+  "distractors": [
+   "strings",
+   "chin",
+   "music",
+   "orchestra"
+  ],
+  "explanation": "A drummer makes the instrument sound using sticks; a violinist does so using a bow."
+ },
+ {
+  "id": "va104-38",
+  "subtest": "VA",
+  "difficulty": 2,
+  "relationship": "worker-product",
+  "domain": "everyday",
+  "words": [
+   "locksmith",
+   "key",
+   "optician"
+  ],
+  "answer": "spectacles",
+  "distractors": [
+   "eyes",
+   "sight",
+   "chart",
+   "mirror"
+  ],
+  "explanation": "A locksmith supplies and fits keys; an optician supplies and fits spectacles."
+ },
+ {
+  "id": "va104-39",
+  "subtest": "VA",
+  "difficulty": 2,
+  "relationship": "specialist-subject",
+  "domain": "everyday",
+  "words": [
+   "horologist",
+   "clocks",
+   "apiarist"
+  ],
+  "answer": "bees",
+  "distractors": [
+   "honey",
+   "hive",
+   "wax",
+   "sting"
+  ],
+  "explanation": "A horologist looks after clocks; an apiarist looks after bees."
+ },
+ {
+  "id": "va104-40",
+  "subtest": "VA",
+  "difficulty": 2,
+  "relationship": "object-purpose",
+  "domain": "everyday",
+  "words": [
+   "valve",
+   "flow",
+   "thermostat"
+  ],
+  "answer": "temperature",
+  "distractors": [
+   "heater",
+   "boiler",
+   "radiator",
+   "switch"
+  ],
+  "explanation": "A valve controls flow; a thermostat controls temperature."
+ },
+ {
+  "id": "va104-41",
+  "subtest": "VA",
+  "difficulty": 2,
+  "relationship": "worker-workplace",
+  "domain": "everyday",
+  "words": [
+   "conductor",
+   "podium",
+   "lecturer"
+  ],
+  "answer": "lectern",
+  "distractors": [
+   "university",
+   "lecture",
+   "microphone",
+   "student"
+  ],
+  "explanation": "A conductor stands at a podium to lead; a lecturer stands at a lectern to speak."
+ },
+ {
+  "id": "va104-42",
+  "subtest": "VA",
+  "difficulty": 2,
+  "relationship": "instrument-measures",
+  "domain": "everyday",
+  "words": [
+   "measuring cylinder",
+   "volume",
+   "balance"
+  ],
+  "answer": "mass",
+  "distractors": [
+   "beaker",
+   "liquid",
+   "density",
+   "gram"
+  ],
+  "explanation": "A measuring cylinder measures the quantity volume; a balance measures the quantity mass."
+ },
+ {
+  "id": "va104-43",
+  "subtest": "VA",
+  "difficulty": 1,
+  "relationship": "worker-material",
+  "domain": "everyday",
+  "words": [
+   "potter",
+   "clay",
+   "joiner"
+  ],
+  "answer": "timber",
+  "distractors": [
+   "saw",
+   "door",
+   "workshop",
+   "bench"
+  ],
+  "explanation": "A potter's main material is clay; a joiner's main material is timber."
+ },
+ {
+  "id": "va104-44",
+  "subtest": "VA",
+  "difficulty": 2,
+  "relationship": "worker-product",
+  "domain": "everyday",
+  "words": [
+   "composer",
+   "symphony",
+   "choreographer"
+  ],
+  "answer": "dance",
+  "distractors": [
+   "dancer",
+   "theatre",
+   "costume",
+   "rehearsal"
+  ],
+  "explanation": "A composer creates a symphony; a choreographer creates a dance."
+ },
+ {
+  "id": "va104-45",
+  "subtest": "VA",
+  "difficulty": 2,
+  "relationship": "worker-tool",
+  "domain": "everyday",
+  "words": [
+   "bricklayer",
+   "trowel",
+   "decorator"
+  ],
+  "answer": "roller",
+  "distractors": [
+   "wall",
+   "ladder",
+   "paint",
+   "varnish"
+  ],
+  "explanation": "A bricklayer spreads mortar with a trowel; a decorator spreads paint with a roller."
+ },
+ {
+  "id": "va104-46",
+  "subtest": "VA",
+  "difficulty": 1,
+  "relationship": "instrument-measures",
+  "domain": "everyday",
+  "words": [
+   "ruler",
+   "length",
+   "protractor"
+  ],
+  "answer": "angle",
+  "distractors": [
+   "circle",
+   "compasses",
+   "radius",
+   "arc"
+  ],
+  "explanation": "A ruler is used to measure length; a protractor is used to measure an angle."
+ },
+ {
+  "id": "va104-47",
+  "subtest": "VA",
+  "difficulty": 3,
+  "relationship": "object-purpose",
+  "domain": "everyday",
+  "words": [
+   "index",
+   "locate",
+   "glossary"
+  ],
+  "answer": "define",
+  "distractors": [
+   "book",
+   "vocabulary",
+   "chapter",
+   "page"
+  ],
+  "explanation": "An index in a book helps you locate topics; a glossary serves to define terms."
+ },
+ {
+  "id": "va104-48",
+  "subtest": "VA",
+  "difficulty": 3,
+  "relationship": "worker-tool",
+  "domain": "everyday",
+  "words": [
+   "diver",
+   "flippers",
+   "mountaineer"
+  ],
+  "answer": "crampons",
+  "distractors": [
+   "rope",
+   "ice axe",
+   "helmet",
+   "summit"
+  ],
+  "explanation": "A diver wears flippers on the feet to move better; a mountaineer wears crampons on the feet to grip ice."
+ },
+ {
+  "id": "va104-49",
+  "subtest": "VA",
+  "difficulty": 2,
+  "relationship": "worker-material",
+  "domain": "everyday",
+  "words": [
+   "milliner",
+   "felt",
+   "saddler"
+  ],
+  "answer": "leather",
+  "distractors": [
+   "horse",
+   "saddle",
+   "stirrup",
+   "stable"
+  ],
+  "explanation": "A milliner makes goods from felt; a saddler makes goods from leather."
+ },
+ {
+  "id": "va104-50",
+  "subtest": "VA",
+  "difficulty": 3,
+  "relationship": "object-purpose",
+  "domain": "everyday",
+  "words": [
+   "keel",
+   "stability",
+   "rudder"
+  ],
+  "answer": "steering",
+  "distractors": [
+   "sailing",
+   "tiller",
+   "stern",
+   "speed"
+  ],
+  "explanation": "A keel gives a boat stability; a rudder gives it steering."
+ },
+ {
+  "id": "va104-51",
+  "subtest": "VA",
+  "difficulty": 2,
+  "relationship": "instrument-measures",
+  "domain": "everyday",
+  "words": [
+   "rain gauge",
+   "rainfall",
+   "trundle wheel"
+  ],
+  "answer": "distance",
+  "distractors": [
+   "road",
+   "speed",
+   "surveyor",
+   "area"
+  ],
+  "explanation": "A rain gauge measures rainfall; a trundle wheel measures distance along the ground."
+ },
+ {
+  "id": "va104-52",
+  "subtest": "VA",
+  "difficulty": 1,
+  "relationship": "object-purpose",
+  "domain": "everyday",
+  "words": [
+   "vault",
+   "valuables",
+   "reservoir"
+  ],
+  "answer": "water",
+  "distractors": [
+   "dam",
+   "pipe",
+   "rain",
+   "tap"
+  ],
+  "explanation": "A vault is used to store valuables; a reservoir is used to store water."
+ },
+ {
+  "id": "va104-53",
+  "subtest": "VA",
+  "difficulty": 2,
+  "relationship": "worker-workplace",
+  "domain": "everyday",
+  "words": [
+   "pilot",
+   "cockpit",
+   "captain"
+  ],
+  "answer": "bridge",
+  "distractors": [
+   "ship",
+   "harbour",
+   "anchor",
+   "crew"
+  ],
+  "explanation": "A pilot controls an aircraft from the cockpit; a captain commands a ship from the bridge."
+ },
+ {
+  "id": "va104-54",
+  "subtest": "VA",
+  "difficulty": 2,
+  "relationship": "object-purpose",
+  "domain": "everyday",
+  "words": [
+   "gutter",
+   "rainwater",
+   "chimney"
+  ],
+  "answer": "smoke",
+  "distractors": [
+   "fire",
+   "roof",
+   "brick",
+   "soot"
+  ],
+  "explanation": "A gutter carries away rainwater; a chimney carries away smoke."
+ },
+ {
+  "id": "va104-55",
+  "subtest": "VA",
+  "difficulty": 2,
+  "relationship": "object-purpose",
+  "domain": "everyday",
+  "words": [
+   "parachute",
+   "fall",
+   "airbag"
+  ],
+  "answer": "collision",
+  "distractors": [
+   "car",
+   "steering wheel",
+   "seatbelt",
+   "engine"
+  ],
+  "explanation": "A parachute protects a person in a fall; an airbag protects a person in a collision."
+ },
+ {
+  "id": "va104-56",
+  "subtest": "VA",
+  "difficulty": 3,
+  "relationship": "object-purpose",
+  "domain": "everyday",
+  "words": [
+   "pulley",
+   "hoist",
+   "wedge"
+  ],
+  "answer": "split",
+  "distractors": [
+   "wood",
+   "axe",
+   "triangle",
+   "doorway"
+  ],
+  "explanation": "A pulley is a simple machine used to hoist; a wedge is a simple machine used to split."
+ },
+ {
+  "id": "va104-57",
+  "subtest": "VA",
+  "difficulty": 2,
+  "relationship": "instrument-measures",
+  "domain": "everyday",
+  "words": [
+   "lux meter",
+   "brightness",
+   "sound level meter"
+  ],
+  "answer": "loudness",
+  "distractors": [
+   "pitch",
+   "music",
+   "echo",
+   "speaker"
+  ],
+  "explanation": "A lux meter measures how bright light is; a sound level meter measures how loud a sound is."
+ },
+ {
+  "id": "va104-58",
+  "subtest": "VA",
+  "difficulty": 3,
+  "relationship": "specialist-subject",
+  "domain": "everyday",
+  "words": [
+   "numismatist",
+   "coins",
+   "philatelist"
+  ],
+  "answer": "stamps",
+  "distractors": [
+   "album",
+   "envelope",
+   "postman",
+   "letter"
+  ],
+  "explanation": "A numismatist studies and collects coins; a philatelist studies and collects stamps."
+ },
+ {
+  "id": "va104-59",
+  "subtest": "VA",
+  "difficulty": 1,
+  "relationship": "worker-material",
+  "domain": "everyday",
+  "words": [
+   "knitter",
+   "wool",
+   "lacemaker"
+  ],
+  "answer": "thread",
+  "distractors": [
+   "lace",
+   "collar",
+   "needle",
+   "pattern"
+  ],
+  "explanation": "A knitter's work is made out of wool; a lacemaker's work is made out of thread."
+ },
+ {
+  "id": "va104-60",
+  "subtest": "VA",
+  "difficulty": 1,
+  "relationship": "worker-workplace",
+  "domain": "everyday",
+  "words": [
+   "chemist",
+   "laboratory",
+   "artist"
+  ],
+  "answer": "studio",
+  "distractors": [
+   "gallery",
+   "easel",
+   "canvas",
+   "museum"
+  ],
+  "explanation": "A chemist does their work in a laboratory; an artist does theirs in a studio."
+ },
+ {
+  "id": "va104-61",
+  "subtest": "VA",
+  "difficulty": 1,
+  "relationship": "instrument-measures",
+  "domain": "everyday",
+  "words": [
+   "sundial",
+   "time",
+   "compass"
+  ],
+  "answer": "direction",
+  "distractors": [
+   "needle",
+   "magnet",
+   "map",
+   "distance"
+  ],
+  "explanation": "A sundial is used to tell the time; a compass is used to tell direction."
+ },
+ {
+  "id": "va104-62",
+  "subtest": "VA",
+  "difficulty": 2,
+  "relationship": "object-purpose",
+  "domain": "everyday",
+  "words": [
+   "buoy",
+   "mark",
+   "lighthouse"
+  ],
+  "answer": "warn",
+  "distractors": [
+   "coast",
+   "ship",
+   "beam",
+   "rock"
+  ],
+  "explanation": "The purpose of a buoy is to mark a place; the purpose of a lighthouse is to warn."
+ },
+ {
+  "id": "va104-63",
+  "subtest": "VA",
+  "difficulty": 3,
+  "relationship": "specialist-subject",
+  "domain": "everyday",
+  "words": [
+   "palaeontologist",
+   "fossils",
+   "archaeologist"
+  ],
+  "answer": "artefacts",
+  "distractors": [
+   "trowel",
+   "museum",
+   "excavation",
+   "trench"
+  ],
+  "explanation": "A palaeontologist studies fossils dug from the ground; an archaeologist studies artefacts dug from the ground."
+ },
+ {
+  "id": "va104-64",
+  "subtest": "VA",
+  "difficulty": 2,
+  "relationship": "worker-material",
+  "domain": "everyday",
+  "words": [
+   "glazier",
+   "glass",
+   "thatcher"
+  ],
+  "answer": "straw",
+  "distractors": [
+   "roof",
+   "cottage",
+   "ladder",
+   "slate"
+  ],
+  "explanation": "A glazier's working material is glass; a thatcher's working material is straw."
+ },
+ {
+  "id": "va104-65",
+  "subtest": "VA",
+  "difficulty": 1,
+  "relationship": "object-purpose",
+  "domain": "everyday",
+  "words": [
+   "sieve",
+   "separate",
+   "funnel"
+  ],
+  "answer": "channel",
+  "distractors": [
+   "bottle",
+   "liquid",
+   "kitchen",
+   "spout"
+  ],
+  "explanation": "The job of a sieve is to separate things; the job of a funnel is to channel them."
+ },
+ {
+  "id": "va104-66",
+  "subtest": "VA",
+  "difficulty": 3,
+  "relationship": "object-purpose",
+  "domain": "everyday",
+  "words": [
+   "lubricant",
+   "friction",
+   "insulation"
+  ],
+  "answer": "heat loss",
+  "distractors": [
+   "attic",
+   "wool",
+   "radiator",
+   "winter"
+  ],
+  "explanation": "A lubricant is used to reduce friction; insulation is used to reduce heat loss."
+ },
+ {
+  "id": "va104-67",
+  "subtest": "VA",
+  "difficulty": 2,
+  "relationship": "instrument-measures",
+  "domain": "everyday",
+  "words": [
+   "scales",
+   "weight",
+   "stopwatch"
+  ],
+  "answer": "duration",
+  "distractors": [
+   "speed",
+   "race",
+   "second",
+   "athlete"
+  ],
+  "explanation": "Scales measure the quantity weight; a stopwatch measures the quantity duration, meaning how long something lasts."
+ },
+ {
+  "id": "va104-68",
+  "subtest": "VA",
+  "difficulty": 1,
+  "relationship": "worker-workplace",
+  "domain": "everyday",
+  "words": [
+   "jockey",
+   "racecourse",
+   "skater"
+  ],
+  "answer": "rink",
+  "distractors": [
+   "skates",
+   "ice",
+   "medal",
+   "lesson"
+  ],
+  "explanation": "A jockey competes at a racecourse; a skater competes at a rink."
+ },
+ {
+  "id": "va104-69",
+  "subtest": "VA",
+  "difficulty": 2,
+  "relationship": "worker-product",
+  "domain": "everyday",
+  "words": [
+   "cooper",
+   "barrel",
+   "potter"
+  ],
+  "answer": "crockery",
+  "distractors": [
+   "clay",
+   "kiln",
+   "wheel",
+   "glaze"
+  ],
+  "explanation": "A cooper makes barrels; a potter makes crockery."
+ },
+ {
+  "id": "va104-70",
+  "subtest": "VA",
+  "difficulty": 3,
+  "relationship": "object-purpose",
+  "domain": "everyday",
+  "words": [
+   "crutch",
+   "support",
+   "splint"
+  ],
+  "answer": "immobilise",
+  "distractors": [
+   "bone",
+   "fracture",
+   "bandage",
+   "hospital"
+  ],
+  "explanation": "The purpose of a crutch is to support an injured person; the purpose of a splint is to immobilise an injured limb."
+ },
+ {
+  "id": "va104-71",
+  "subtest": "VA",
+  "difficulty": 1,
+  "relationship": "worker-product",
+  "domain": "everyday",
+  "words": [
+   "tailor",
+   "suit",
+   "milliner"
+  ],
+  "answer": "hat",
+  "distractors": [
+   "scarf",
+   "felt",
+   "ribbon",
+   "mannequin"
+  ],
+  "explanation": "A tailor makes suits; a milliner makes hats."
+ },
+ {
+  "id": "va104-72",
+  "subtest": "VA",
+  "difficulty": 2,
+  "relationship": "specialist-subject",
+  "domain": "everyday",
+  "words": [
+   "zoologist",
+   "animals",
+   "linguist"
+  ],
+  "answer": "languages",
+  "distractors": [
+   "tongue",
+   "translator",
+   "dictionary",
+   "book"
+  ],
+  "explanation": "A zoologist studies animals; a linguist studies languages."
+ },
+ {
+  "id": "va104-73",
+  "subtest": "VA",
+  "difficulty": 2,
+  "relationship": "worker-material",
+  "domain": "everyday",
+  "words": [
+   "miller",
+   "grain",
+   "tanner"
+  ],
+  "answer": "hides",
+  "distractors": [
+   "leather",
+   "sunshine",
+   "boots",
+   "saddle"
+  ],
+  "explanation": "A miller processes raw grain; a tanner processes raw hides."
+ },
+ {
+  "id": "va104-74",
+  "subtest": "VA",
+  "difficulty": 3,
+  "relationship": "specialist-subject",
+  "domain": "everyday",
+  "words": [
+   "etymologist",
+   "word origins",
+   "genealogist"
+  ],
+  "answer": "ancestry",
+  "distractors": [
+   "genes",
+   "insects",
+   "heirloom",
+   "portrait"
+  ],
+  "explanation": "An etymologist traces word origins; a genealogist traces ancestry."
+ },
+ {
+  "id": "va104-75",
+  "subtest": "VA",
+  "difficulty": 3,
+  "relationship": "instrument-measures",
+  "domain": "everyday",
+  "words": [
+   "altimeter",
+   "height",
+   "tachometer"
+  ],
+  "answer": "revolutions",
+  "distractors": [
+   "engine",
+   "gears",
+   "distance",
+   "fuel"
+  ],
+  "explanation": "An altimeter measures height; a tachometer measures how fast something turns, counted in revolutions."
+ },
+ {
+  "id": "va104-76",
+  "subtest": "VA",
+  "difficulty": 1,
+  "relationship": "worker-product",
+  "domain": "everyday",
+  "words": [
+   "weaver",
+   "cloth",
+   "sculptor"
+  ],
+  "answer": "statue",
+  "distractors": [
+   "hammer",
+   "marble",
+   "gallery",
+   "plinth"
+  ],
+  "explanation": "A weaver's finished work is cloth; a sculptor's finished work is a statue."
+ },
+ {
+  "id": "va104-77",
+  "subtest": "VA",
+  "difficulty": 3,
+  "relationship": "specialist-subject",
+  "domain": "everyday",
+  "words": [
+   "ichthyologist",
+   "fish",
+   "herpetologist"
+  ],
+  "answer": "reptiles",
+  "distractors": [
+   "herbs",
+   "birds",
+   "insects",
+   "medicines"
+  ],
+  "explanation": "An ichthyologist studies fish; a herpetologist studies reptiles."
+ },
+ {
+  "id": "va104-78",
+  "subtest": "VA",
+  "difficulty": 3,
+  "relationship": "instrument-measures",
+  "domain": "everyday",
+  "words": [
+   "Geiger counter",
+   "radiation",
+   "seismometer"
+  ],
+  "answer": "tremors",
+  "distractors": [
+   "volcano",
+   "fault",
+   "tsunami",
+   "boulder"
+  ],
+  "explanation": "A Geiger counter detects and measures radiation; a seismometer detects and measures tremors in the ground."
+ },
+ {
+  "id": "va104-79",
+  "subtest": "VA",
+  "difficulty": 3,
+  "relationship": "instrument-measures",
+  "domain": "everyday",
+  "words": [
+   "clinometer",
+   "slope",
+   "pedometer"
+  ],
+  "answer": "steps",
+  "distractors": [
+   "walking",
+   "foot",
+   "speed",
+   "shoe"
+  ],
+  "explanation": "A clinometer measures slope; a pedometer counts steps."
+ },
+ {
+  "id": "va104-80",
+  "subtest": "VA",
+  "difficulty": 2,
+  "relationship": "worker-tool",
+  "domain": "everyday",
+  "words": [
+   "blacksmith",
+   "anvil",
+   "potter"
+  ],
+  "answer": "wheel",
+  "distractors": [
+   "clay",
+   "kiln",
+   "vase",
+   "glaze"
+  ],
+  "explanation": "A blacksmith shapes metal on an anvil; a potter shapes clay on a wheel."
+ },
+ {
+  "id": "va104-81",
+  "subtest": "VA",
+  "difficulty": 3,
+  "relationship": "instrument-measures",
+  "domain": "everyday",
+  "words": [
+   "newton meter",
+   "force",
+   "spirit level"
+  ],
+  "answer": "levelness",
+  "distractors": [
+   "bubble",
+   "height",
+   "length",
+   "liquid"
+  ],
+  "explanation": "A newton meter tests how large a force is; a spirit level tests levelness, whether a surface is horizontal."
+ },
+ {
+  "id": "va104-82",
+  "subtest": "VA",
+  "difficulty": 3,
+  "relationship": "worker-tool",
+  "domain": "everyday",
+  "words": [
+   "painter",
+   "palette",
+   "archer"
+  ],
+  "answer": "quiver",
+  "distractors": [
+   "bow",
+   "arrow",
+   "target",
+   "bowstring"
+  ],
+  "explanation": "A painter carries a supply of paints on a palette; an archer carries a supply of arrows in a quiver."
+ },
+ {
+  "id": "va104-83",
+  "subtest": "VA",
+  "difficulty": 1,
+  "relationship": "specialist-subject",
+  "domain": "everyday",
+  "words": [
+   "oceanographer",
+   "oceans",
+   "astronomer"
+  ],
+  "answer": "stars",
+  "distractors": [
+   "telescope",
+   "observatory",
+   "rocket",
+   "astronaut"
+  ],
+  "explanation": "An oceanographer studies the oceans; an astronomer studies the stars."
+ },
+ {
+  "id": "va104-84",
+  "subtest": "VA",
+  "difficulty": 2,
+  "relationship": "instrument-measures",
+  "domain": "everyday",
+  "words": [
+   "barometer",
+   "pressure",
+   "Geiger counter"
+  ],
+  "answer": "radiation",
+  "distractors": [
+   "uranium",
+   "click",
+   "atom",
+   "reactor"
+  ],
+  "explanation": "A barometer measures pressure; a Geiger counter measures radiation."
+ },
+ {
+  "id": "va104-85",
+  "subtest": "VA",
+  "difficulty": 1,
+  "relationship": "instrument-measures",
+  "domain": "everyday",
+  "words": [
+   "thermometer",
+   "temperature",
+   "barometer"
+  ],
+  "answer": "pressure",
+  "distractors": [
+   "weather",
+   "mercury",
+   "forecast",
+   "rainfall"
+  ],
+  "explanation": "A thermometer measures temperature; a barometer measures air pressure."
+ },
+ {
+  "id": "va104-86",
+  "subtest": "VA",
+  "difficulty": 3,
+  "relationship": "worker-product",
+  "domain": "everyday",
+  "words": [
+   "choreographer",
+   "routine",
+   "architect"
+  ],
+  "answer": "blueprint",
+  "distractors": [
+   "brick",
+   "crane",
+   "site",
+   "scaffolding"
+  ],
+  "explanation": "A choreographer devises a routine for others to perform; an architect devises a blueprint for others to build from."
+ },
+ {
+  "id": "va104-87",
+  "subtest": "VA",
+  "difficulty": 1,
+  "relationship": "worker-workplace",
+  "domain": "everyday",
+  "words": [
+   "actor",
+   "stage",
+   "boxer"
+  ],
+  "answer": "ring",
+  "distractors": [
+   "gloves",
+   "bell",
+   "belt",
+   "referee"
+  ],
+  "explanation": "An actor performs on a stage; a boxer performs in a ring."
+ },
+ {
+  "id": "va104-88",
+  "subtest": "VA",
+  "difficulty": 2,
+  "relationship": "worker-tool",
+  "domain": "everyday",
+  "words": [
+   "lumberjack",
+   "axe",
+   "reaper"
+  ],
+  "answer": "scythe",
+  "distractors": [
+   "wheat",
+   "harvest",
+   "field",
+   "barn"
+  ],
+  "explanation": "A lumberjack cuts down trees with an axe; a reaper cuts down crops with a scythe."
+ },
+ {
+  "id": "va104-89",
+  "subtest": "VA",
+  "difficulty": 3,
+  "relationship": "worker-tool",
+  "domain": "everyday",
+  "words": [
+   "seamstress",
+   "thimble",
+   "welder"
+  ],
+  "answer": "visor",
+  "distractors": [
+   "torch",
+   "spark",
+   "metal",
+   "solder"
+  ],
+  "explanation": "A seamstress wears a thimble as protection while working; a welder wears a visor."
+ },
+ {
+  "id": "va104-90",
+  "subtest": "VA",
+  "difficulty": 1,
+  "relationship": "instrument-measures",
+  "domain": "everyday",
+  "words": [
+   "odometer",
+   "distance",
+   "speedometer"
+  ],
+  "answer": "speed",
+  "distractors": [
+   "engine",
+   "fuel",
+   "journey",
+   "acceleration"
+  ],
+  "explanation": "An odometer measures how much distance has been covered; a speedometer measures speed."
+ }
+]

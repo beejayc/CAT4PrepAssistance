@@ -23,6 +23,10 @@ export function batches() {
 
 export function judgeAll() {
   const history = newHistory();
+  const withdrawnFile = new URL('withdrawn.json', root);
+  if (existsSync(withdrawnFile)) {
+    for (const { id, reason } of readJson<{ id: string; reason: string }[]>(withdrawnFile)) history.withdrawn.set(id, reason);
+  }
   const accepted: Question[] = [];
   const rejected: RejectedDraft[] = [];
   for (const batch of batches()) {

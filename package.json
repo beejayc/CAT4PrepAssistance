@@ -9,8 +9,12 @@
   "scripts": {
     "typecheck": "tsc --noEmit",
     "test": "vitest run",
-    "verify": "npm run typecheck && npm test",
-    "samples": "tsx scripts/generate/samples.ts && tsx scripts/generate/figure-samples.ts && tsx scripts/verbal-samples.ts"
+    "verify": "npm run typecheck && npm test && npm run bank:validate",
+    "samples": "tsx scripts/generate/samples.ts && tsx scripts/generate/figure-samples.ts && tsx scripts/verbal-samples.ts",
+    "bank:generate": "tsx scripts/build-bank.ts generate",
+    "bank:build": "tsx scripts/build-bank.ts build",
+    "bank:validate": "tsx scripts/build-bank.ts validate",
+    "bank:review": "tsx scripts/review.ts"
   },
   "devDependencies": {
     "@types/node": "^22.20.8",

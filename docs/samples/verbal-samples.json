@@ -4,7 +4,8 @@
     "subtest": "VC",
     "difficulty": 1,
     "ruleTags": [
-      "metamorphic-rock"
+      "metamorphic-rock",
+      "domain:science"
     ],
     "seed": 289605,
     "stem": {
@@ -47,7 +48,8 @@
     "subtest": "VC",
     "difficulty": 1,
     "ruleTags": [
-      "arachnid"
+      "arachnid",
+      "domain:science"
     ],
     "seed": 289605,
     "stem": {
@@ -90,7 +92,8 @@
     "subtest": "VC",
     "difficulty": 1,
     "ruleTags": [
-      "cephalopod"
+      "cephalopod",
+      "domain:science"
     ],
     "seed": 289605,
     "stem": {
@@ -133,7 +136,8 @@
     "subtest": "VC",
     "difficulty": 2,
     "ruleTags": [
-      "hormone-gland"
+      "hormone-gland",
+      "domain:science"
     ],
     "seed": 289605,
     "stem": {
@@ -262,7 +266,8 @@
     "subtest": "VC",
     "difficulty": 2,
     "ruleTags": [
-      "reproduces-by-spores"
+      "reproduces-by-spores",
+      "domain:science"
     ],
     "seed": 289605,
     "stem": {
@@ -348,7 +353,8 @@
     "subtest": "VC",
     "difficulty": 3,
     "ruleTags": [
-      "metalloid"
+      "metalloid",
+      "domain:science"
     ],
     "seed": 289605,
     "stem": {
@@ -391,7 +397,8 @@
     "subtest": "VC",
     "difficulty": 3,
     "ruleTags": [
-      "wrist-bone"
+      "wrist-bone",
+      "domain:science"
     ],
     "seed": 289605,
     "stem": {

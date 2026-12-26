@@ -1,0 +1,1802 @@
+[
+ {
+  "id": "va101-01",
+  "subtest": "VA",
+  "difficulty": 1,
+  "relationship": "adjective-synonym",
+  "domain": "language",
+  "words": [
+   "frugal",
+   "thrifty",
+   "candid"
+  ],
+  "answer": "frank",
+  "distractors": [
+   "secretive",
+   "polite",
+   "shy",
+   "flattering"
+  ],
+  "explanation": "Frugal and thrifty mean nearly the same (careful with money). In the same way, candid and frank mean nearly the same (open and honest in speech)."
+ },
+ {
+  "id": "va101-02",
+  "subtest": "VA",
+  "difficulty": 2,
+  "relationship": "adjective-opposite",
+  "domain": "language",
+  "words": [
+   "lavish",
+   "meagre",
+   "transparent"
+  ],
+  "answer": "opaque",
+  "distractors": [
+   "clear",
+   "fragile",
+   "glassy",
+   "shiny"
+  ],
+  "explanation": "Lavish and meagre are opposites (plentiful against scanty). In the same way, transparent and opaque are opposites (letting light through against blocking it)."
+ },
+ {
+  "id": "va101-03",
+  "subtest": "VA",
+  "difficulty": 1,
+  "relationship": "noun-synonym",
+  "domain": "language",
+  "words": [
+   "courage",
+   "valour",
+   "sorrow"
+  ],
+  "answer": "grief",
+  "distractors": [
+   "relief",
+   "sympathy",
+   "apology",
+   "tears"
+  ],
+  "explanation": "Courage and valour mean nearly the same (bravery). In the same way, sorrow and grief mean nearly the same (deep sadness)."
+ },
+ {
+  "id": "va101-04",
+  "subtest": "VA",
+  "difficulty": 3,
+  "relationship": "adjective-opposite",
+  "domain": "language",
+  "words": [
+   "loquacious",
+   "taciturn",
+   "gregarious"
+  ],
+  "answer": "solitary",
+  "distractors": [
+   "sociable",
+   "talkative",
+   "friendly",
+   "crowded"
+  ],
+  "explanation": "Loquacious and taciturn are opposites (talkative against saying little). In the same way, gregarious and solitary are opposites (seeking company against keeping to oneself)."
+ },
+ {
+  "id": "va101-05",
+  "subtest": "VA",
+  "difficulty": 1,
+  "relationship": "adjective-synonym",
+  "domain": "language",
+  "words": [
+   "weary",
+   "fatigued",
+   "timid"
+  ],
+  "answer": "fearful",
+  "distractors": [
+   "bold",
+   "gentle",
+   "quiet",
+   "clumsy"
+  ],
+  "explanation": "Weary and fatigued mean nearly the same (very tired). In the same way, timid and fearful mean nearly the same (easily frightened)."
+ },
+ {
+  "id": "va101-06",
+  "subtest": "VA",
+  "difficulty": 2,
+  "relationship": "noun-opposite",
+  "domain": "language",
+  "words": [
+   "scarcity",
+   "abundance",
+   "harmony"
+  ],
+  "answer": "discord",
+  "distractors": [
+   "melody",
+   "peace",
+   "rhythm",
+   "choir"
+  ],
+  "explanation": "Scarcity and abundance are opposites (shortage against plenty). In the same way, harmony and discord are opposites (agreement against conflict)."
+ },
+ {
+  "id": "va101-07",
+  "subtest": "VA",
+  "difficulty": 2,
+  "relationship": "adjective-synonym",
+  "domain": "language",
+  "words": [
+   "diligent",
+   "industrious",
+   "obstinate"
+  ],
+  "answer": "stubborn",
+  "distractors": [
+   "obedient",
+   "hesitant",
+   "angry",
+   "pliable"
+  ],
+  "explanation": "Diligent and industrious mean nearly the same (hard-working). In the same way, obstinate and stubborn mean nearly the same (refusing to change one's mind)."
+ },
+ {
+  "id": "va101-08",
+  "subtest": "VA",
+  "difficulty": 1,
+  "relationship": "adjective-opposite",
+  "domain": "language",
+  "words": [
+   "rigid",
+   "flexible",
+   "hostile"
+  ],
+  "answer": "friendly",
+  "distractors": [
+   "violent",
+   "enemy",
+   "wary",
+   "fierce"
+  ],
+  "explanation": "Rigid and flexible are opposites (unbending against bendable). In the same way, hostile and friendly are opposites (unwelcoming against welcoming)."
+ },
+ {
+  "id": "va101-09",
+  "subtest": "VA",
+  "difficulty": 3,
+  "relationship": "noun-synonym",
+  "domain": "language",
+  "words": [
+   "candour",
+   "frankness",
+   "tenacity"
+  ],
+  "answer": "persistence",
+  "distractors": [
+   "tension",
+   "surrender",
+   "strength",
+   "temper"
+  ],
+  "explanation": "Candour and frankness mean nearly the same (openness in speaking). In the same way, tenacity and persistence mean nearly the same (refusal to give up)."
+ },
+ {
+  "id": "va101-10",
+  "subtest": "VA",
+  "difficulty": 2,
+  "relationship": "adjective-opposite",
+  "domain": "language",
+  "words": [
+   "arrogant",
+   "humble",
+   "reckless"
+  ],
+  "answer": "cautious",
+  "distractors": [
+   "daring",
+   "careless",
+   "hasty",
+   "brave"
+  ],
+  "explanation": "Arrogant and humble are opposites (thinking much of oneself against thinking modestly). In the same way, reckless and cautious are opposites (ignoring danger against taking care to avoid it)."
+ },
+ {
+  "id": "va101-11",
+  "subtest": "VA",
+  "difficulty": 2,
+  "relationship": "adjective-synonym",
+  "domain": "language",
+  "words": [
+   "meticulous",
+   "painstaking",
+   "lucid"
+  ],
+  "answer": "clear",
+  "distractors": [
+   "vague",
+   "bright",
+   "dreamy",
+   "asleep"
+  ],
+  "explanation": "Meticulous and painstaking mean nearly the same (extremely careful). In the same way, lucid and clear mean nearly the same (easy to understand)."
+ },
+ {
+  "id": "va101-12",
+  "subtest": "VA",
+  "difficulty": 1,
+  "relationship": "noun-synonym",
+  "domain": "language",
+  "words": [
+   "quarrel",
+   "dispute",
+   "blunder"
+  ],
+  "answer": "mistake",
+  "distractors": [
+   "success",
+   "apology",
+   "accident",
+   "clumsiness"
+  ],
+  "explanation": "Quarrel and dispute mean nearly the same (an argument). In the same way, blunder and mistake mean nearly the same (an error)."
+ },
+ {
+  "id": "va101-13",
+  "subtest": "VA",
+  "difficulty": 3,
+  "relationship": "adjective-opposite",
+  "domain": "language",
+  "words": [
+   "ephemeral",
+   "enduring",
+   "superficial"
+  ],
+  "answer": "profound",
+  "distractors": [
+   "shallow",
+   "outward",
+   "artificial",
+   "hasty"
+  ],
+  "explanation": "Ephemeral and enduring are opposites (short-lived against long-lasting). In the same way, superficial and profound are opposites (lacking depth against having great depth)."
+ },
+ {
+  "id": "va101-14",
+  "subtest": "VA",
+  "difficulty": 2,
+  "relationship": "noun-opposite",
+  "domain": "language",
+  "words": [
+   "triumph",
+   "defeat",
+   "praise"
+  ],
+  "answer": "censure",
+  "distractors": [
+   "applause",
+   "reward",
+   "pride",
+   "flattery"
+  ],
+  "explanation": "Triumph and defeat are opposites (winning against losing). In the same way, praise and censure are opposites (expressing approval against expressing disapproval)."
+ },
+ {
+  "id": "va101-15",
+  "subtest": "VA",
+  "difficulty": 1,
+  "relationship": "adjective-synonym",
+  "domain": "language",
+  "words": [
+   "ancient",
+   "archaic",
+   "vacant"
+  ],
+  "answer": "unoccupied",
+  "distractors": [
+   "crowded",
+   "spacious",
+   "available",
+   "tidy"
+  ],
+  "explanation": "Ancient and archaic mean nearly the same (very old). In the same way, vacant and unoccupied mean nearly the same (having nobody in it)."
+ },
+ {
+  "id": "va101-16",
+  "subtest": "VA",
+  "difficulty": 2,
+  "relationship": "adjective-opposite",
+  "domain": "language",
+  "words": [
+   "scarce",
+   "plentiful",
+   "compulsory"
+  ],
+  "answer": "optional",
+  "distractors": [
+   "necessary",
+   "official",
+   "strict",
+   "urgent"
+  ],
+  "explanation": "Scarce and plentiful are opposites (in short supply against in large supply). In the same way, compulsory and optional are opposites (required against left to choice)."
+ },
+ {
+  "id": "va101-17",
+  "subtest": "VA",
+  "difficulty": 2,
+  "relationship": "noun-synonym",
+  "domain": "language",
+  "words": [
+   "zeal",
+   "fervour",
+   "serenity"
+  ],
+  "answer": "tranquillity",
+  "distractors": [
+   "turmoil",
+   "sleep",
+   "boredom",
+   "kindness"
+  ],
+  "explanation": "Zeal and fervour mean nearly the same (intense enthusiasm). In the same way, serenity and tranquillity mean nearly the same (calm peacefulness)."
+ },
+ {
+  "id": "va101-18",
+  "subtest": "VA",
+  "difficulty": 3,
+  "relationship": "adjective-synonym",
+  "domain": "language",
+  "words": [
+   "laconic",
+   "terse",
+   "verbose"
+  ],
+  "answer": "long-winded",
+  "distractors": [
+   "concise",
+   "spoken",
+   "loud",
+   "fluent"
+  ],
+  "explanation": "Laconic and terse mean nearly the same (using very few words). In the same way, verbose and long-winded mean nearly the same (using far more words than needed)."
+ },
+ {
+  "id": "va101-19",
+  "subtest": "VA",
+  "difficulty": 1,
+  "relationship": "adjective-opposite",
+  "domain": "language",
+  "words": [
+   "shallow",
+   "deep",
+   "dim"
+  ],
+  "answer": "bright",
+  "distractors": [
+   "dull",
+   "faint",
+   "lamp",
+   "shadowy"
+  ],
+  "explanation": "Shallow and deep are opposites (little depth against great depth). In the same way, dim and bright are opposites (giving little light against giving much light)."
+ },
+ {
+  "id": "va101-20",
+  "subtest": "VA",
+  "difficulty": 2,
+  "relationship": "adjective-synonym",
+  "domain": "language",
+  "words": [
+   "benevolent",
+   "kindly",
+   "malevolent"
+  ],
+  "answer": "spiteful",
+  "distractors": [
+   "generous",
+   "unlucky",
+   "clumsy",
+   "gloomy"
+  ],
+  "explanation": "Benevolent and kindly mean nearly the same (wishing to do good). In the same way, malevolent and spiteful mean nearly the same (wishing to do harm)."
+ },
+ {
+  "id": "va101-21",
+  "subtest": "VA",
+  "difficulty": 2,
+  "relationship": "noun-opposite",
+  "domain": "language",
+  "words": [
+   "ally",
+   "adversary",
+   "predecessor"
+  ],
+  "answer": "successor",
+  "distractors": [
+   "ancestor",
+   "forerunner",
+   "colleague",
+   "history"
+  ],
+  "explanation": "Ally and adversary are opposites (a supporter against an opponent). In the same way, predecessor and successor are opposites (one who held a post before against one who holds it after)."
+ },
+ {
+  "id": "va101-22",
+  "subtest": "VA",
+  "difficulty": 1,
+  "relationship": "noun-opposite",
+  "domain": "language",
+  "words": [
+   "entrance",
+   "exit",
+   "profit"
+  ],
+  "answer": "loss",
+  "distractors": [
+   "gain",
+   "income",
+   "money",
+   "saving"
+  ],
+  "explanation": "Entrance and exit are opposites (the way in against the way out). In the same way, profit and loss are opposites (money gained against money lost)."
+ },
+ {
+  "id": "va101-23",
+  "subtest": "VA",
+  "difficulty": 1,
+  "relationship": "adjective-synonym",
+  "domain": "language",
+  "words": [
+   "brief",
+   "concise",
+   "peculiar"
+  ],
+  "answer": "odd",
+  "distractors": [
+   "usual",
+   "common",
+   "special",
+   "rude"
+  ],
+  "explanation": "Brief and concise mean nearly the same (short and to the point). In the same way, peculiar and odd mean nearly the same (strange)."
+ },
+ {
+  "id": "va101-24",
+  "subtest": "VA",
+  "difficulty": 3,
+  "relationship": "adjective-opposite",
+  "domain": "language",
+  "words": [
+   "prodigal",
+   "sparing",
+   "servile"
+  ],
+  "answer": "domineering",
+  "distractors": [
+   "obedient",
+   "humble",
+   "helpful",
+   "polite"
+  ],
+  "explanation": "Prodigal and sparing are opposites (spending wastefully against using little). In the same way, servile and domineering are opposites (eager to obey against eager to command)."
+ },
+ {
+  "id": "va101-25",
+  "subtest": "VA",
+  "difficulty": 2,
+  "relationship": "noun-synonym",
+  "domain": "language",
+  "words": [
+   "dearth",
+   "shortage",
+   "plethora"
+  ],
+  "answer": "excess",
+  "distractors": [
+   "lack",
+   "variety",
+   "mixture",
+   "demand"
+  ],
+  "explanation": "Dearth and shortage mean nearly the same (a lack). In the same way, plethora and excess mean nearly the same (an oversupply)."
+ },
+ {
+  "id": "va101-26",
+  "subtest": "VA",
+  "difficulty": 2,
+  "relationship": "adjective-opposite",
+  "domain": "language",
+  "words": [
+   "optimistic",
+   "pessimistic",
+   "permanent"
+  ],
+  "answer": "temporary",
+  "distractors": [
+   "lasting",
+   "fixed",
+   "constant",
+   "recent"
+  ],
+  "explanation": "Optimistic and pessimistic are opposites (expecting good against expecting bad). In the same way, permanent and temporary are opposites (lasting for ever against lasting a limited time)."
+ },
+ {
+  "id": "va101-27",
+  "subtest": "VA",
+  "difficulty": 1,
+  "relationship": "noun-synonym",
+  "domain": "language",
+  "words": [
+   "peril",
+   "danger",
+   "remedy"
+  ],
+  "answer": "cure",
+  "distractors": [
+   "illness",
+   "symptom",
+   "warning",
+   "patient"
+  ],
+  "explanation": "Peril and danger mean nearly the same (serious risk). In the same way, remedy and cure mean nearly the same (something that puts a problem right)."
+ },
+ {
+  "id": "va101-28",
+  "subtest": "VA",
+  "difficulty": 2,
+  "relationship": "adjective-synonym",
+  "domain": "language",
+  "words": [
+   "affable",
+   "genial",
+   "irritable"
+  ],
+  "answer": "testy",
+  "distractors": [
+   "calm",
+   "itchy",
+   "cheerful",
+   "weary"
+  ],
+  "explanation": "Affable and genial mean nearly the same (pleasant and easy to talk to). In the same way, irritable and testy mean nearly the same (quick to become annoyed)."
+ },
+ {
+  "id": "va101-29",
+  "subtest": "VA",
+  "difficulty": 3,
+  "relationship": "noun-opposite",
+  "domain": "language",
+  "words": [
+   "parsimony",
+   "generosity",
+   "apathy"
+  ],
+  "answer": "enthusiasm",
+  "distractors": [
+   "indifference",
+   "sympathy",
+   "boredom",
+   "dislike"
+  ],
+  "explanation": "Parsimony and generosity are opposites (meanness against open-handedness). In the same way, apathy and enthusiasm are opposites (lack of interest against eager interest)."
+ },
+ {
+  "id": "va101-30",
+  "subtest": "VA",
+  "difficulty": 1,
+  "relationship": "adjective-opposite",
+  "domain": "language",
+  "words": [
+   "victorious",
+   "defeated",
+   "innocent"
+  ],
+  "answer": "guilty",
+  "distractors": [
+   "harmless",
+   "blameless",
+   "accused",
+   "naive"
+  ],
+  "explanation": "Victorious and defeated are opposites (having won against having lost). In the same way, innocent and guilty are opposites (not to blame against to blame)."
+ },
+ {
+  "id": "va101-31",
+  "subtest": "VA",
+  "difficulty": 2,
+  "relationship": "adjective-synonym",
+  "domain": "language",
+  "words": [
+   "feasible",
+   "workable",
+   "futile"
+  ],
+  "answer": "pointless",
+  "distractors": [
+   "fruitful",
+   "difficult",
+   "risky",
+   "hopeful"
+  ],
+  "explanation": "Feasible and workable mean nearly the same (able to be done). In the same way, futile and pointless mean nearly the same (having no useful result)."
+ },
+ {
+  "id": "va101-32",
+  "subtest": "VA",
+  "difficulty": 2,
+  "relationship": "noun-synonym",
+  "domain": "language",
+  "words": [
+   "foe",
+   "enemy",
+   "novice"
+  ],
+  "answer": "beginner",
+  "distractors": [
+   "expert",
+   "teacher",
+   "story",
+   "veteran"
+  ],
+  "explanation": "Foe and enemy mean nearly the same (an opponent). In the same way, novice and beginner mean nearly the same (a person new to something)."
+ },
+ {
+  "id": "va101-33",
+  "subtest": "VA",
+  "difficulty": 3,
+  "relationship": "adjective-synonym",
+  "domain": "language",
+  "words": [
+   "obsolete",
+   "outmoded",
+   "nascent"
+  ],
+  "answer": "emerging",
+  "distractors": [
+   "fading",
+   "dated",
+   "native",
+   "mature"
+  ],
+  "explanation": "Obsolete and outmoded mean nearly the same (no longer in fashion or use). In the same way, nascent and emerging mean nearly the same (just coming into being)."
+ },
+ {
+  "id": "va101-34",
+  "subtest": "VA",
+  "difficulty": 1,
+  "relationship": "noun-opposite",
+  "domain": "language",
+  "words": [
+   "arrival",
+   "departure",
+   "increase"
+  ],
+  "answer": "reduction",
+  "distractors": [
+   "growth",
+   "total",
+   "addition",
+   "surplus"
+  ],
+  "explanation": "Arrival and departure are opposites (coming against going). In the same way, increase and reduction are opposites (becoming more against becoming less)."
+ },
+ {
+  "id": "va101-35",
+  "subtest": "VA",
+  "difficulty": 2,
+  "relationship": "adjective-opposite",
+  "domain": "language",
+  "words": [
+   "cordial",
+   "frosty",
+   "lenient"
+  ],
+  "answer": "severe",
+  "distractors": [
+   "merciful",
+   "gentle",
+   "patient",
+   "lazy"
+  ],
+  "explanation": "Cordial and frosty are opposites (warm against cold in manner). In the same way, lenient and severe are opposites (mild against harsh in punishing)."
+ },
+ {
+  "id": "va101-36",
+  "subtest": "VA",
+  "difficulty": 2,
+  "relationship": "adjective-synonym",
+  "domain": "language",
+  "words": [
+   "adept",
+   "skilful",
+   "inept"
+  ],
+  "answer": "incompetent",
+  "distractors": [
+   "talented",
+   "unwilling",
+   "inactive",
+   "unlucky"
+  ],
+  "explanation": "Adept and skilful mean nearly the same (very good at something). In the same way, inept and incompetent mean nearly the same (very bad at something)."
+ },
+ {
+  "id": "va101-37",
+  "subtest": "VA",
+  "difficulty": 3,
+  "relationship": "noun-synonym",
+  "domain": "language",
+  "words": [
+   "enmity",
+   "animosity",
+   "amity"
+  ],
+  "answer": "friendship",
+  "distractors": [
+   "hatred",
+   "pardon",
+   "pity",
+   "amusement"
+  ],
+  "explanation": "Enmity and animosity mean nearly the same (strong ill will). In the same way, amity and friendship mean nearly the same (friendly relations)."
+ },
+ {
+  "id": "va101-38",
+  "subtest": "VA",
+  "difficulty": 1,
+  "relationship": "adjective-synonym",
+  "domain": "language",
+  "words": [
+   "enormous",
+   "immense",
+   "minute"
+  ],
+  "answer": "tiny",
+  "distractors": [
+   "hourly",
+   "gigantic",
+   "brief",
+   "punctual"
+  ],
+  "explanation": "Enormous and immense mean nearly the same (extremely large). In the same way, minute and tiny mean nearly the same (extremely small)."
+ },
+ {
+  "id": "va101-39",
+  "subtest": "VA",
+  "difficulty": 2,
+  "relationship": "adjective-opposite",
+  "domain": "language",
+  "words": [
+   "concealed",
+   "exposed",
+   "deliberate"
+  ],
+  "answer": "accidental",
+  "distractors": [
+   "intentional",
+   "careful",
+   "slow",
+   "planned"
+  ],
+  "explanation": "Concealed and exposed are opposites (hidden against uncovered). In the same way, deliberate and accidental are opposites (done on purpose against done by chance)."
+ },
+ {
+  "id": "va101-40",
+  "subtest": "VA",
+  "difficulty": 2,
+  "relationship": "noun-opposite",
+  "domain": "language",
+  "words": [
+   "expansion",
+   "contraction",
+   "ascent"
+  ],
+  "answer": "descent",
+  "distractors": [
+   "climb",
+   "summit",
+   "slope",
+   "height"
+  ],
+  "explanation": "Expansion and contraction are opposites (growing larger against growing smaller). In the same way, ascent and descent are opposites (going up against going down)."
+ },
+ {
+  "id": "va101-41",
+  "subtest": "VA",
+  "difficulty": 3,
+  "relationship": "adjective-synonym",
+  "domain": "language",
+  "words": [
+   "sanguine",
+   "hopeful",
+   "morose"
+  ],
+  "answer": "sullen",
+  "distractors": [
+   "cheerful",
+   "sleepy",
+   "deadly",
+   "patient"
+  ],
+  "explanation": "Sanguine and hopeful mean nearly the same (expecting things to go well). In the same way, morose and sullen mean nearly the same (gloomy and bad-tempered)."
+ },
+ {
+  "id": "va101-42",
+  "subtest": "VA",
+  "difficulty": 1,
+  "relationship": "adjective-opposite",
+  "domain": "language",
+  "words": [
+   "sturdy",
+   "flimsy",
+   "smooth"
+  ],
+  "answer": "rough",
+  "distractors": [
+   "sleek",
+   "level",
+   "polished",
+   "gentle"
+  ],
+  "explanation": "Sturdy and flimsy are opposites (strongly made against weakly made). In the same way, smooth and rough are opposites (having an even surface against an uneven one)."
+ },
+ {
+  "id": "va101-43",
+  "subtest": "VA",
+  "difficulty": 2,
+  "relationship": "noun-synonym",
+  "domain": "language",
+  "words": [
+   "wrath",
+   "fury",
+   "mirth"
+  ],
+  "answer": "merriment",
+  "distractors": [
+   "misery",
+   "anger",
+   "legend",
+   "silence"
+  ],
+  "explanation": "Wrath and fury mean nearly the same (great anger). In the same way, mirth and merriment mean nearly the same (laughter and amusement)."
+ },
+ {
+  "id": "va101-44",
+  "subtest": "VA",
+  "difficulty": 2,
+  "relationship": "adjective-synonym",
+  "domain": "language",
+  "words": [
+   "placid",
+   "unruffled",
+   "volatile"
+  ],
+  "answer": "unpredictable",
+  "distractors": [
+   "steady",
+   "willing",
+   "forceful",
+   "hollow"
+  ],
+  "explanation": "Placid and unruffled mean nearly the same (calm and not easily upset). In the same way, volatile and unpredictable mean nearly the same (likely to change suddenly)."
+ },
+ {
+  "id": "va101-45",
+  "subtest": "VA",
+  "difficulty": 1,
+  "relationship": "adjective-opposite",
+  "domain": "language",
+  "words": [
+   "ordinary",
+   "extraordinary",
+   "careful"
+  ],
+  "answer": "careless",
+  "distractors": [
+   "cautious",
+   "thoughtful",
+   "exact",
+   "worried"
+  ],
+  "explanation": "Ordinary and extraordinary are opposites (usual against far from usual). In the same way, careful and careless are opposites (taking care against not taking care)."
+ },
+ {
+  "id": "va101-46",
+  "subtest": "VA",
+  "difficulty": 3,
+  "relationship": "adjective-opposite",
+  "domain": "language",
+  "words": [
+   "gullible",
+   "sceptical",
+   "impulsive"
+  ],
+  "answer": "deliberate",
+  "distractors": [
+   "hasty",
+   "sudden",
+   "spontaneous",
+   "excitable"
+  ],
+  "explanation": "Gullible and sceptical are opposites (believing too easily against doubting). In the same way, impulsive and deliberate are opposites (acting without thought against acting after careful thought)."
+ },
+ {
+  "id": "va101-47",
+  "subtest": "VA",
+  "difficulty": 1,
+  "relationship": "noun-synonym",
+  "domain": "language",
+  "words": [
+   "journey",
+   "voyage",
+   "foundation"
+  ],
+  "answer": "basis",
+  "distractors": [
+   "roof",
+   "building",
+   "charity",
+   "summit"
+  ],
+  "explanation": "Journey and voyage mean nearly the same (a trip). In the same way, foundation and basis mean nearly the same (the support on which something rests)."
+ },
+ {
+  "id": "va101-48",
+  "subtest": "VA",
+  "difficulty": 2,
+  "relationship": "noun-opposite",
+  "domain": "language",
+  "words": [
+   "certainty",
+   "doubt",
+   "fame"
+  ],
+  "answer": "obscurity",
+  "distractors": [
+   "renown",
+   "celebrity",
+   "glory",
+   "scandal"
+  ],
+  "explanation": "Certainty and doubt are opposites (being sure against being unsure). In the same way, fame and obscurity are opposites (being widely known against being unknown)."
+ },
+ {
+  "id": "va101-49",
+  "subtest": "VA",
+  "difficulty": 2,
+  "relationship": "adjective-synonym",
+  "domain": "language",
+  "words": [
+   "pliant",
+   "supple",
+   "brittle"
+  ],
+  "answer": "fragile",
+  "distractors": [
+   "sturdy",
+   "elastic",
+   "sharp",
+   "crisp"
+  ],
+  "explanation": "Pliant and supple mean nearly the same (bending easily). In the same way, brittle and fragile mean nearly the same (breaking easily)."
+ },
+ {
+  "id": "va101-50",
+  "subtest": "VA",
+  "difficulty": 3,
+  "relationship": "noun-synonym",
+  "domain": "language",
+  "words": [
+   "sagacity",
+   "wisdom",
+   "alacrity"
+  ],
+  "answer": "eagerness",
+  "distractors": [
+   "reluctance",
+   "alarm",
+   "clarity",
+   "sadness"
+  ],
+  "explanation": "Sagacity and wisdom mean nearly the same (good judgement). In the same way, alacrity and eagerness mean nearly the same (brisk readiness)."
+ },
+ {
+  "id": "va101-51",
+  "subtest": "VA",
+  "difficulty": 1,
+  "relationship": "adjective-opposite",
+  "domain": "language",
+  "words": [
+   "generous",
+   "stingy",
+   "cheap"
+  ],
+  "answer": "expensive",
+  "distractors": [
+   "bargain",
+   "inferior",
+   "free",
+   "thrifty"
+  ],
+  "explanation": "Generous and stingy are opposites (willing to give against unwilling to give). In the same way, cheap and expensive are opposites (costing little against costing much)."
+ },
+ {
+  "id": "va101-52",
+  "subtest": "VA",
+  "difficulty": 2,
+  "relationship": "adjective-synonym",
+  "domain": "language",
+  "words": [
+   "tedious",
+   "monotonous",
+   "perilous"
+  ],
+  "answer": "hazardous",
+  "distractors": [
+   "secure",
+   "thrilling",
+   "adventurous",
+   "fearful"
+  ],
+  "explanation": "Tedious and monotonous mean nearly the same (boring and unchanging). In the same way, perilous and hazardous mean nearly the same (full of danger)."
+ },
+ {
+  "id": "va101-53",
+  "subtest": "VA",
+  "difficulty": 2,
+  "relationship": "adjective-opposite",
+  "domain": "language",
+  "words": [
+   "conspicuous",
+   "inconspicuous",
+   "coherent"
+  ],
+  "answer": "muddled",
+  "distractors": [
+   "logical",
+   "fluent",
+   "sticky",
+   "silent"
+  ],
+  "explanation": "Conspicuous and inconspicuous are opposites (easily noticed against hardly noticed). In the same way, coherent and muddled are opposites (well ordered and clear against confused)."
+ },
+ {
+  "id": "va101-54",
+  "subtest": "VA",
+  "difficulty": 3,
+  "relationship": "noun-opposite",
+  "domain": "language",
+  "words": [
+   "veneration",
+   "contempt",
+   "clemency"
+  ],
+  "answer": "cruelty",
+  "distractors": [
+   "mercy",
+   "pardon",
+   "justice",
+   "leniency"
+  ],
+  "explanation": "Veneration and contempt are opposites (deep respect against scorn). In the same way, clemency and cruelty are opposites (mercy against brutality)."
+ },
+ {
+  "id": "va101-55",
+  "subtest": "VA",
+  "difficulty": 1,
+  "relationship": "adjective-synonym",
+  "domain": "language",
+  "words": [
+   "fortunate",
+   "lucky",
+   "content"
+  ],
+  "answer": "satisfied",
+  "distractors": [
+   "restless",
+   "excited",
+   "greedy",
+   "full"
+  ],
+  "explanation": "Fortunate and lucky mean nearly the same (having good luck). In the same way, content and satisfied mean nearly the same (happy with what one has)."
+ },
+ {
+  "id": "va101-56",
+  "subtest": "VA",
+  "difficulty": 2,
+  "relationship": "noun-synonym",
+  "domain": "language",
+  "words": [
+   "pinnacle",
+   "summit",
+   "nadir"
+  ],
+  "answer": "bottom",
+  "distractors": [
+   "peak",
+   "middle",
+   "slope",
+   "height"
+  ],
+  "explanation": "Pinnacle and summit mean nearly the same (the highest point). In the same way, nadir and bottom mean nearly the same (the lowest point)."
+ },
+ {
+  "id": "va101-57",
+  "subtest": "VA",
+  "difficulty": 2,
+  "relationship": "adjective-opposite",
+  "domain": "language",
+  "words": [
+   "voluntary",
+   "obligatory",
+   "natural"
+  ],
+  "answer": "artificial",
+  "distractors": [
+   "wild",
+   "organic",
+   "normal",
+   "native"
+  ],
+  "explanation": "Voluntary and obligatory are opposites (done by choice against done by duty). In the same way, natural and artificial are opposites (found in nature against made by people)."
+ },
+ {
+  "id": "va101-58",
+  "subtest": "VA",
+  "difficulty": 3,
+  "relationship": "adjective-synonym",
+  "domain": "language",
+  "words": [
+   "fastidious",
+   "fussy",
+   "perfunctory"
+  ],
+  "answer": "cursory",
+  "distractors": [
+   "thorough",
+   "perfect",
+   "formal",
+   "punctual"
+  ],
+  "explanation": "Fastidious and fussy mean nearly the same (hard to please over details). In the same way, perfunctory and cursory mean nearly the same (done hastily with little care)."
+ },
+ {
+  "id": "va101-59",
+  "subtest": "VA",
+  "difficulty": 1,
+  "relationship": "noun-opposite",
+  "domain": "language",
+  "words": [
+   "strength",
+   "weakness",
+   "wealth"
+  ],
+  "answer": "poverty",
+  "distractors": [
+   "riches",
+   "greed",
+   "treasure",
+   "fortune"
+  ],
+  "explanation": "Strength and weakness are opposites (being strong against being weak). In the same way, wealth and poverty are opposites (having much money against having very little)."
+ },
+ {
+  "id": "va101-60",
+  "subtest": "VA",
+  "difficulty": 2,
+  "relationship": "adjective-synonym",
+  "domain": "language",
+  "words": [
+   "astute",
+   "shrewd",
+   "naive"
+  ],
+  "answer": "unworldly",
+  "distractors": [
+   "cunning",
+   "native",
+   "rude",
+   "wary"
+  ],
+  "explanation": "Astute and shrewd mean nearly the same (quick to judge a situation accurately). In the same way, naive and unworldly mean nearly the same (lacking experience of how people behave)."
+ },
+ {
+  "id": "va101-61",
+  "subtest": "VA",
+  "difficulty": 3,
+  "relationship": "adjective-opposite",
+  "domain": "language",
+  "words": [
+   "turbid",
+   "limpid",
+   "arduous"
+  ],
+  "answer": "effortless",
+  "distractors": [
+   "strenuous",
+   "tiring",
+   "lengthy",
+   "uphill"
+  ],
+  "explanation": "Turbid and limpid are opposites (cloudy against clear). In the same way, arduous and effortless are opposites (needing great effort against needing none)."
+ },
+ {
+  "id": "va101-62",
+  "subtest": "VA",
+  "difficulty": 2,
+  "relationship": "noun-synonym",
+  "domain": "language",
+  "words": [
+   "solace",
+   "consolation",
+   "chagrin"
+  ],
+  "answer": "annoyance",
+  "distractors": [
+   "delight",
+   "comfort",
+   "grin",
+   "pride"
+  ],
+  "explanation": "Solace and consolation mean nearly the same (comfort in distress). In the same way, chagrin and annoyance mean nearly the same (irritation at being let down)."
+ },
+ {
+  "id": "va101-63",
+  "subtest": "VA",
+  "difficulty": 1,
+  "relationship": "adjective-synonym",
+  "domain": "language",
+  "words": [
+   "polite",
+   "courteous",
+   "sincere"
+  ],
+  "answer": "genuine",
+  "distractors": [
+   "false",
+   "serious",
+   "sorry",
+   "charming"
+  ],
+  "explanation": "Polite and courteous mean nearly the same (well-mannered). In the same way, sincere and genuine mean nearly the same (truly meant)."
+ },
+ {
+  "id": "va101-64",
+  "subtest": "VA",
+  "difficulty": 2,
+  "relationship": "adjective-opposite",
+  "domain": "language",
+  "words": [
+   "hasty",
+   "leisurely",
+   "vertical"
+  ],
+  "answer": "horizontal",
+  "distractors": [
+   "upright",
+   "steep",
+   "straight",
+   "tall"
+  ],
+  "explanation": "Hasty and leisurely are opposites (hurried against unhurried). In the same way, vertical and horizontal are opposites (upright against level)."
+ },
+ {
+  "id": "va101-65",
+  "subtest": "VA",
+  "difficulty": 2,
+  "relationship": "noun-opposite",
+  "domain": "language",
+  "words": [
+   "liberty",
+   "captivity",
+   "order"
+  ],
+  "answer": "chaos",
+  "distractors": [
+   "command",
+   "neatness",
+   "law",
+   "sequence"
+  ],
+  "explanation": "Liberty and captivity are opposites (being free against being held). In the same way, order and chaos are opposites (arrangement against utter confusion)."
+ },
+ {
+  "id": "va101-66",
+  "subtest": "VA",
+  "difficulty": 3,
+  "relationship": "adjective-opposite",
+  "domain": "language",
+  "words": [
+   "munificent",
+   "miserly",
+   "truculent"
+  ],
+  "answer": "amiable",
+  "distractors": [
+   "aggressive",
+   "defiant",
+   "sulky",
+   "sturdy"
+  ],
+  "explanation": "Munificent and miserly are opposites (very generous against very mean). In the same way, truculent and amiable are opposites (eager to quarrel against pleasant and friendly)."
+ },
+ {
+  "id": "va101-67",
+  "subtest": "VA",
+  "difficulty": 3,
+  "relationship": "noun-synonym",
+  "domain": "language",
+  "words": [
+   "temerity",
+   "audacity",
+   "lassitude"
+  ],
+  "answer": "weariness",
+  "distractors": [
+   "liveliness",
+   "youth",
+   "boldness",
+   "sadness"
+  ],
+  "explanation": "Temerity and audacity mean nearly the same (reckless boldness). In the same way, lassitude and weariness mean nearly the same (tiredness of body or mind)."
+ },
+ {
+  "id": "va101-68",
+  "subtest": "VA",
+  "difficulty": 1,
+  "relationship": "adjective-synonym",
+  "domain": "language",
+  "words": [
+   "silent",
+   "mute",
+   "damp"
+  ],
+  "answer": "moist",
+  "distractors": [
+   "dry",
+   "flood",
+   "cold",
+   "noisy"
+  ],
+  "explanation": "Silent and mute mean nearly the same (making no sound). In the same way, damp and moist mean nearly the same (slightly wet)."
+ },
+ {
+  "id": "va101-69",
+  "subtest": "VA",
+  "difficulty": 1,
+  "relationship": "noun-synonym",
+  "domain": "language",
+  "words": [
+   "talent",
+   "aptitude",
+   "motive"
+  ],
+  "answer": "reason",
+  "distractors": [
+   "result",
+   "crime",
+   "movement",
+   "method"
+  ],
+  "explanation": "Talent and aptitude mean nearly the same (natural ability). In the same way, motive and reason mean nearly the same (why someone does something)."
+ },
+ {
+  "id": "va101-70",
+  "subtest": "VA",
+  "difficulty": 2,
+  "relationship": "adjective-synonym",
+  "domain": "language",
+  "words": [
+   "robust",
+   "vigorous",
+   "feeble"
+  ],
+  "answer": "frail",
+  "distractors": [
+   "hardy",
+   "foolish",
+   "slow",
+   "idle"
+  ],
+  "explanation": "Robust and vigorous mean nearly the same (strong and healthy). In the same way, feeble and frail mean nearly the same (lacking strength)."
+ },
+ {
+  "id": "va101-71",
+  "subtest": "VA",
+  "difficulty": 2,
+  "relationship": "adjective-opposite",
+  "domain": "language",
+  "words": [
+   "authentic",
+   "counterfeit",
+   "abstract"
+  ],
+  "answer": "concrete",
+  "distractors": [
+   "theoretical",
+   "summary",
+   "vague",
+   "artistic"
+  ],
+  "explanation": "Authentic and counterfeit are opposites (genuine against fake). In the same way, abstract and concrete are opposites (existing as an idea against existing as a physical thing)."
+ },
+ {
+  "id": "va101-72",
+  "subtest": "VA",
+  "difficulty": 3,
+  "relationship": "noun-synonym",
+  "domain": "language",
+  "words": [
+   "probity",
+   "integrity",
+   "duplicity"
+  ],
+  "answer": "deceit",
+  "distractors": [
+   "honesty",
+   "repetition",
+   "doubt",
+   "copy"
+  ],
+  "explanation": "Probity and integrity mean nearly the same (thorough honesty). In the same way, duplicity and deceit mean nearly the same (double-dealing)."
+ },
+ {
+  "id": "va101-73",
+  "subtest": "VA",
+  "difficulty": 1,
+  "relationship": "adjective-opposite",
+  "domain": "language",
+  "words": [
+   "cheerful",
+   "gloomy",
+   "modern"
+  ],
+  "answer": "antique",
+  "distractors": [
+   "recent",
+   "fashionable",
+   "new",
+   "current"
+  ],
+  "explanation": "Cheerful and gloomy are opposites (in good spirits against in low spirits). In the same way, modern and antique are opposites (of the present against from long ago)."
+ },
+ {
+  "id": "va101-74",
+  "subtest": "VA",
+  "difficulty": 2,
+  "relationship": "adjective-synonym",
+  "domain": "language",
+  "words": [
+   "imminent",
+   "impending",
+   "eminent"
+  ],
+  "answer": "distinguished",
+  "distractors": [
+   "unknown",
+   "approaching",
+   "urgent",
+   "notorious"
+  ],
+  "explanation": "Imminent and impending mean nearly the same (about to happen). In the same way, eminent and distinguished mean nearly the same (highly respected)."
+ },
+ {
+  "id": "va101-75",
+  "subtest": "VA",
+  "difficulty": 2,
+  "relationship": "noun-opposite",
+  "domain": "language",
+  "words": [
+   "virtue",
+   "vice",
+   "asset"
+  ],
+  "answer": "liability",
+  "distractors": [
+   "property",
+   "benefit",
+   "wealth",
+   "bonus"
+  ],
+  "explanation": "Virtue and vice are opposites (a good quality against a bad one). In the same way, asset and liability are opposites (something that helps against something that is a burden)."
+ },
+ {
+  "id": "va101-76",
+  "subtest": "VA",
+  "difficulty": 3,
+  "relationship": "adjective-opposite",
+  "domain": "language",
+  "words": [
+   "tractable",
+   "unruly",
+   "frivolous"
+  ],
+  "answer": "solemn",
+  "distractors": [
+   "silly",
+   "playful",
+   "trivial",
+   "giddy"
+  ],
+  "explanation": "Tractable and unruly are opposites (easily controlled against hard to control). In the same way, frivolous and solemn are opposites (light-hearted against deeply serious)."
+ },
+ {
+  "id": "va101-77",
+  "subtest": "VA",
+  "difficulty": 1,
+  "relationship": "adjective-synonym",
+  "domain": "language",
+  "words": [
+   "eager",
+   "keen",
+   "drowsy"
+  ],
+  "answer": "sleepy",
+  "distractors": [
+   "alert",
+   "lazy",
+   "bored",
+   "restless"
+  ],
+  "explanation": "Eager and keen mean nearly the same (very willing). In the same way, drowsy and sleepy mean nearly the same (ready to fall asleep)."
+ },
+ {
+  "id": "va101-78",
+  "subtest": "VA",
+  "difficulty": 2,
+  "relationship": "adjective-synonym",
+  "domain": "language",
+  "words": [
+   "ambiguous",
+   "equivocal",
+   "explicit"
+  ],
+  "answer": "unmistakable",
+  "distractors": [
+   "vague",
+   "implied",
+   "rude",
+   "doubtful"
+  ],
+  "explanation": "Ambiguous and equivocal mean nearly the same (open to more than one meaning). In the same way, explicit and unmistakable mean nearly the same (stated clearly with no room for doubt)."
+ },
+ {
+  "id": "va101-79",
+  "subtest": "VA",
+  "difficulty": 2,
+  "relationship": "adjective-opposite",
+  "domain": "language",
+  "words": [
+   "eloquent",
+   "inarticulate",
+   "agile"
+  ],
+  "answer": "clumsy",
+  "distractors": [
+   "nimble",
+   "quick",
+   "slender",
+   "lazy"
+  ],
+  "explanation": "Eloquent and inarticulate are opposites (expressing oneself well against badly). In the same way, agile and clumsy are opposites (moving easily against moving awkwardly)."
+ },
+ {
+  "id": "va101-80",
+  "subtest": "VA",
+  "difficulty": 3,
+  "relationship": "noun-opposite",
+  "domain": "language",
+  "words": [
+   "penury",
+   "affluence",
+   "torpor"
+  ],
+  "answer": "vigour",
+  "distractors": [
+   "sluggishness",
+   "sleep",
+   "numbness",
+   "comfort"
+  ],
+  "explanation": "Penury and affluence are opposites (great poverty against wealth). In the same way, torpor and vigour are opposites (sluggish inactivity against lively energy)."
+ },
+ {
+  "id": "va101-81",
+  "subtest": "VA",
+  "difficulty": 1,
+  "relationship": "noun-synonym",
+  "domain": "language",
+  "words": [
+   "chance",
+   "opportunity",
+   "custom"
+  ],
+  "answer": "tradition",
+  "distractors": [
+   "costume",
+   "law",
+   "novelty",
+   "visitor"
+  ],
+  "explanation": "Chance and opportunity mean nearly the same (a favourable occasion). In the same way, custom and tradition mean nearly the same (a long-established practice)."
+ },
+ {
+  "id": "va101-82",
+  "subtest": "VA",
+  "difficulty": 2,
+  "relationship": "adjective-synonym",
+  "domain": "language",
+  "words": [
+   "furtive",
+   "stealthy",
+   "blatant"
+  ],
+  "answer": "flagrant",
+  "distractors": [
+   "subtle",
+   "noisy",
+   "secret",
+   "false"
+  ],
+  "explanation": "Furtive and stealthy mean nearly the same (trying not to be noticed). In the same way, blatant and flagrant mean nearly the same (openly and shamelessly obvious)."
+ },
+ {
+  "id": "va101-83",
+  "subtest": "VA",
+  "difficulty": 2,
+  "relationship": "adjective-opposite",
+  "domain": "language",
+  "words": [
+   "mandatory",
+   "discretionary",
+   "partisan"
+  ],
+  "answer": "impartial",
+  "distractors": [
+   "biased",
+   "loyal",
+   "political",
+   "hostile"
+  ],
+  "explanation": "Mandatory and discretionary are opposites (required against left to judgement). In the same way, partisan and impartial are opposites (taking one side against taking none)."
+ },
+ {
+  "id": "va101-84",
+  "subtest": "VA",
+  "difficulty": 3,
+  "relationship": "adjective-synonym",
+  "domain": "language",
+  "words": [
+   "intrepid",
+   "dauntless",
+   "craven"
+  ],
+  "answer": "cowardly",
+  "distractors": [
+   "fearless",
+   "greedy",
+   "hungry",
+   "curious"
+  ],
+  "explanation": "Intrepid and dauntless mean nearly the same (fearless). In the same way, craven and cowardly mean nearly the same (lacking all courage)."
+ },
+ {
+  "id": "va101-85",
+  "subtest": "VA",
+  "difficulty": 1,
+  "relationship": "verb-opposite",
+  "domain": "language",
+  "words": [
+   "arrive",
+   "leave",
+   "accept"
+  ],
+  "answer": "refuse",
+  "distractors": [
+   "receive",
+   "agree",
+   "take",
+   "welcome"
+  ],
+  "explanation": "Arrive and leave are opposites (coming against going). In the same way, accept and refuse are opposites (saying yes against saying no)."
+ },
+ {
+  "id": "va101-86",
+  "subtest": "VA",
+  "difficulty": 2,
+  "relationship": "noun-synonym",
+  "domain": "language",
+  "words": [
+   "hiatus",
+   "interval",
+   "impetus"
+  ],
+  "answer": "momentum",
+  "distractors": [
+   "obstacle",
+   "pause",
+   "origin",
+   "delay"
+  ],
+  "explanation": "Hiatus and interval mean nearly the same (a break in something). In the same way, impetus and momentum mean nearly the same (a force that drives something on)."
+ },
+ {
+  "id": "va101-87",
+  "subtest": "VA",
+  "difficulty": 3,
+  "relationship": "noun-synonym",
+  "domain": "language",
+  "words": [
+   "acumen",
+   "shrewdness",
+   "hubris"
+  ],
+  "answer": "arrogance",
+  "distractors": [
+   "modesty",
+   "shame",
+   "rubble",
+   "ambition"
+  ],
+  "explanation": "Acumen and shrewdness mean nearly the same (sharp judgement). In the same way, hubris and arrogance mean nearly the same (excessive pride)."
+ },
+ {
+  "id": "va101-88",
+  "subtest": "VA",
+  "difficulty": 1,
+  "relationship": "noun-opposite",
+  "domain": "language",
+  "words": [
+   "success",
+   "failure",
+   "admiration"
+  ],
+  "answer": "scorn",
+  "distractors": [
+   "respect",
+   "envy",
+   "wonder",
+   "applause"
+  ],
+  "explanation": "Success and failure are opposites (achieving an aim against not achieving it). In the same way, admiration and scorn are opposites (looking up to someone against looking down on them)."
+ },
+ {
+  "id": "va101-89",
+  "subtest": "VA",
+  "difficulty": 2,
+  "relationship": "adjective-opposite",
+  "domain": "language",
+  "words": [
+   "diffident",
+   "assured",
+   "wary"
+  ],
+  "answer": "trusting",
+  "distractors": [
+   "cautious",
+   "watchful",
+   "nervous",
+   "alert"
+  ],
+  "explanation": "Diffident and assured are opposites (lacking self-confidence against being confident). In the same way, wary and trusting are opposites (suspecting others against relying on them)."
+ },
+ {
+  "id": "va101-90",
+  "subtest": "VA",
+  "difficulty": 3,
+  "relationship": "adjective-synonym",
+  "domain": "language",
+  "words": [
+   "pernicious",
+   "harmful",
+   "salutary"
+  ],
+  "answer": "beneficial",
+  "distractors": [
+   "damaging",
+   "greeting",
+   "salty",
+   "neutral"
+  ],
+  "explanation": "Pernicious and harmful mean nearly the same (doing damage). In the same way, salutary and beneficial mean nearly the same (doing good)."
+ }
+]

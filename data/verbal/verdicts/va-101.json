@@ -1,0 +1,452 @@
+[
+ {
+  "ref": "q001",
+  "answer": "bright",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q002",
+  "answer": "deceit",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q003",
+  "answer": "cure",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q004",
+  "answer": "cursory",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q005",
+  "answer": "guilty",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q006",
+  "answer": "beneficial",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q007",
+  "answer": "beginner",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q008",
+  "answer": "tranquillity",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q009",
+  "answer": "artificial",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q010",
+  "answer": "profound",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q011",
+  "answer": "cruelty",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q012",
+  "answer": "hazardous",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q013",
+  "answer": "concrete",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q014",
+  "answer": "antique",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q015",
+  "answer": "domineering",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q016",
+  "answer": "odd",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q017",
+  "answer": "reduction",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q018",
+  "answer": "fearful",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q019",
+  "answer": "fragile",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q020",
+  "answer": "poverty",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q021",
+  "answer": "cowardly",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q022",
+  "answer": "weariness",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q023",
+  "answer": "muddled",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q024",
+  "answer": "unpredictable",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q025",
+  "answer": "scorn",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q026",
+  "answer": "trusting",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q027",
+  "answer": "accidental",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q028",
+  "answer": "cautious",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q029",
+  "answer": "basis",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q030",
+  "answer": "effortless",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q031",
+  "answer": "impartial",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q032",
+  "answer": "bottom",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q033",
+  "answer": "persistence",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q034",
+  "answer": "liability",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q035",
+  "answer": "chaos",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q036",
+  "answer": "horizontal",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q037",
+  "answer": "successor",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q038",
+  "answer": "deliberate",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q039",
+  "answer": "censure",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q040",
+  "answer": "frank",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q041",
+  "answer": "loss",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q042",
+  "answer": "expensive",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q043",
+  "answer": "obscurity",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q044",
+  "answer": "unoccupied",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q045",
+  "answer": "discord",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q046",
+  "answer": "emerging",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q047",
+  "answer": "vigour",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q048",
+  "answer": "satisfied",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q049",
+  "answer": "tradition",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q050",
+  "answer": "refuse",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q051",
+  "answer": "arrogance",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q052",
+  "answer": "clear",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q053",
+  "answer": "reason",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q054",
+  "answer": "clumsy",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q055",
+  "answer": "distinguished",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q056",
+  "answer": "descent",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q057",
+  "answer": "sleepy",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q058",
+  "answer": "opaque",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q059",
+  "answer": "solemn",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q060",
+  "answer": "pointless",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q061",
+  "answer": "unmistakable",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q062",
+  "answer": "excess",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q063",
+  "answer": "testy",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q064",
+  "answer": "grief",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q065",
+  "answer": "solitary",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q066",
+  "answer": "incompetent",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q067",
+  "answer": "temporary",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q068",
+  "answer": "rough",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q069",
+  "answer": "friendship",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q070",
+  "answer": "genuine",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q071",
+  "answer": "flagrant",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q072",
+  "answer": "careless",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q073",
+  "answer": "friendly",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q074",
+  "answer": "mistake",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q075",
+  "answer": "merriment",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q076",
+  "answer": "enthusiasm",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q077",
+  "answer": "frail",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q078",
+  "answer": "optional",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q079",
+  "answer": "severe",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q080",
+  "answer": "tiny",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q081",
+  "answer": "amiable",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q082",
+  "answer": "unworldly",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q083",
+  "answer": "long-winded",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q084",
+  "answer": "moist",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q085",
+  "answer": "annoyance",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q086",
+  "answer": "spiteful",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q087",
+  "answer": "sullen",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q088",
+  "answer": "eagerness",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q089",
+  "answer": "momentum",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q090",
+  "answer": "stubborn",
+  "alsoDefensible": []
+ }
+]
