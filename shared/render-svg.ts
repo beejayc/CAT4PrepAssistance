@@ -3,7 +3,8 @@ import type { Scene, SceneElement } from './types';
 
 const INK = '#111';
 const FILLS = { none: 'none', white: '#fff', black: INK, grey: '#b4b4b4', hatched: 'url(#hatch)' } as const;
-const HATCH =
+/** The striped fill. The app also adds it once at the top of the page; see web/src/main.tsx. */
+export const HATCH =
   '<defs><pattern id="hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">' +
   `<rect width="6" height="6" fill="#fff"/><line x1="0" y1="0" x2="0" y2="6" stroke="${INK}" stroke-width="2"/></pattern></defs>`;
 

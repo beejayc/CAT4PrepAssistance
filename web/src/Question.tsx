@@ -39,7 +39,8 @@ export function Options({ options, chosen, answerIndex, onChoose }: OptionsProps
     <div className="options">
       {options.map((option, i) => {
         const state = marked && i === answerIndex ? 'right' : marked && i === chosen ? 'wrong' : i === chosen ? 'chosen' : '';
-        const note = state === 'right' ? '✓ correct' : state === 'wrong' ? '✗ your answer' : '';
+        const note =
+          state === 'right' ? (i === chosen ? '✓ correct, your answer' : '✓ correct') : state === 'wrong' ? '✗ your answer' : '';
         return (
           <button
             key={i}

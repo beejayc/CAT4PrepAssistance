@@ -1,8 +1,11 @@
 import { StrictMode, useEffect, useState } from 'react';
 import { createRoot } from 'react-dom/client';
+import { HATCH } from '../../shared/render-svg';
 import { Home } from './Home';
 import { LessonList, LessonPage } from './Lessons';
+import { MockList } from './MockList';
 import { PracticeSetup } from './PracticeSetup';
+import { Review } from './Review';
 import { Session } from './Session';
 import './styles.css';
 
@@ -23,6 +26,8 @@ function App() {
     <main>
       {page && <p><a href="#/">Home</a></p>}
       {page === 'practice' ? <PracticeSetup />
+        : page === 'review' ? <Review key={argument} id={Number(argument)} />
+        : page === 'mocks' ? <MockList />
         : page === 'session' ? <Session key={argument} id={Number(argument)} />
         : page === 'lessons' ? <LessonList />
         : page === 'lesson' ? <LessonPage key={argument} code={argument} />
@@ -30,6 +35,10 @@ function App() {
     </main>
   );
 }
+
+// Stripes are looked up by name, and the first one on the page wins. Chrome draws nothing if that
+// first one is inside a closed panel, so one that is always present goes above everything.
+document.body.insertAdjacentHTML('afterbegin', `<svg width="0" height="0" style="position:absolute" aria-hidden="true">${HATCH}</svg>`);
 
 createRoot(document.getElementById('root')!).render(
   <StrictMode>

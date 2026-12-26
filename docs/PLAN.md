@@ -131,6 +131,9 @@ This is the approved blueprint for whoever builds, including a smaller model. Pr
 - Flow: untimed examples, Begin, countdown, submit or expiry, next subtest. Breaks between Parts; Parts may be on different days.
 - Back, skip and change are allowed within the open subtest, then it locks. Refresh does not gain time.
 - Retakes are labelled and left out of trends. Suggested weeks 1, 3, 5, 7, 8; not enforced.
+- Examples before a subtest never offer their answers.
+- No score or answer until all eight subtests are finished. The results page shows scores and a **Review test** button.
+- Review test: one question at a time, subtest and question buttons marked right, wrong or unanswered, the student's choice beside the correct answer, and the explanation.
 - Tests: full 168-question run, expiry with a fake clock, refresh, resume next day, results hidden until the end.
 - Human check: sit one Part in real time.
 

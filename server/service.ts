@@ -244,7 +244,13 @@ export function createService(bank: Question[], db: Progress, dataFolder: string
       return db.transaction(() => {
         const earlier = db.all<Attempt>("SELECT * FROM attempts WHERE type = 'mock' AND mock = ?", mock);
         const unfinished = earlier.find((a) => a.completed_at === null);
-        if (unfinished) return attemptView(unfinished);
+        if (unfinished) {
+          // Timed or untimed can still be chosen until a subtest has been begun.
+          if (sectionsOf(unfinished.id).every((s) => s.started_at === null)) {
+            db.run('UPDATE attempts SET timed = ? WHERE id = ?', Number(timed), unfinished.id);
+          }
+          return attemptView(getAttempt(unfinished.id));
+        }
         const id = insertAttempt('mock', mock, timed, earlier.length > 0, 'end');
         EXAM.forEach(({ code }, position) => {
           const questions = bank.filter((q) => q.subtest === code && q.pool === `mock${mock}`);

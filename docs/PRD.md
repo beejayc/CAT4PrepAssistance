@@ -58,10 +58,12 @@ Each question must have five distinct options and exactly one defensible answer.
 1. **Today's practice:** about 20 minutes and 30 questions, weighted towards weaker subtests, with some previously missed questions.
 2. **Section practice:** choose subtest, difficulty and length. Feedback comes after each question or at the end.
 3. **Lessons:** one per subtest, covering how it works, common rules, a strategy and three worked examples.
-4. **Timed mock:** follows the real order, with untimed examples and then a countdown for each subtest.
+4. **Timed mock:** follows the real order, with untimed examples (their answers are not offered) and then a countdown for each subtest.
    - Expired subtests submit automatically. Closing or refreshing the browser does not stop the clock.
    - Students can go back, skip and change answers within the open subtest. It then locks.
-   - Parts can be taken together or on different days. Results appear after the whole mock.
+   - Parts can be taken together or on different days.
+   - No score or answer appears until all eight subtests are finished. The results page then shows scores only.
+   - **Review test** then shows each question with the student's choice beside the correct answer and the explanation.
 5. **Untimed mock:** the same structure without a clock. It uses the same five mocks, so taking one either way uses it up.
 6. **Worksheets:** print any practice section, with answers and explanations on separate pages. Printed questions count as seen, and a code reprints the sheet.
 7. **Progress:** one page, no password, showing trends, accuracy, pace and weak areas.

@@ -2,41 +2,84 @@ import { useCallback, useEffect, useRef, useState, type MouseEvent } from 'react
 import { getSubtest } from '../../shared/exam';
 import { api, type AttemptView, type Feedback, type SectionView } from './api';
 import { keyAction } from './keys';
+import { MockIntro, MockRun } from './Mock';
 import { Explanation, Options, StemView } from './Question';
 import { ResultsView } from './Results';
 
-/** A practice or daily session: one section at a time, one question at a time. */
+/** A practice session, daily session or mock: one section at a time, one question at a time. */
 export function Session({ id }: { id: number }) {
   const [attempt, setAttempt] = useState<AttemptView>();
   const [section, setSection] = useState<SectionView>();
+  const [notice, setNotice] = useState('');
   const [error, setError] = useState('');
+  // Counts fresh starts of a mock subtest, so that it shows what the server really holds.
+  const [reloads, setReloads] = useState(0);
+  const openPosition = useRef<number>(undefined);
+
+  const show = useCallback((next: SectionView) => {
+    openPosition.current = next.status === 'open' ? next.position : undefined;
+    setSection(next);
+  }, []);
 
   const load = useCallback(async () => {
     try {
       const next = await api.attempt(id);
       if (!next.completed) {
         const current = next.sections.find((s) => s.status !== 'submitted')!;
-        setSection(current.status === 'open' ? current : await api.start(id, current.position));
+        // A mock subtest waits for Begin; everything else starts at once.
+        show(current.status === 'open' || next.type === 'mock' ? current : await api.start(id, current.position));
       }
       setAttempt(next);
+      return next;
     } catch (e) {
       setError((e as Error).message);
     }
-  }, [id]);
+  }, [id, show]);
   useEffect(() => void load(), [load]);
+
+  const timeUp = useCallback(async () => {
+    const position = openPosition.current;
+    const next = await load();
+    if (position === undefined || !next || next.sections[position]!.status !== 'submitted') return;
+    openPosition.current = undefined;
+    setNotice(`Time ran out for ${getSubtest(next.sections[position]!.subtest).name}.`);
+  }, [load]);
 
   if (error) return <p role="alert">{error}</p>;
   if (!attempt) return <p>Loading…</p>;
-  if (attempt.completed) return <ResultsView id={id} />;
+  const message = notice && <p role="status" className="notice">{notice}</p>;
+  if (attempt.completed) return <>{message}<ResultsView id={id} /></>;
   if (!section) return <p>Loading…</p>;
+  if (attempt.type !== 'mock') {
+    return <SectionRun key={section.position} attempt={attempt} section={section} onSubmitted={async () => void (await load())} onError={setError} />;
+  }
+  if (section.status === 'waiting') {
+    const begin = () => {
+      setNotice('');
+      api.start(id, section.position).then(show, (e: Error) => setError(e.message));
+    };
+    return <>{message}<MockIntro key={section.position} attempt={attempt} section={section} onBegin={begin} /></>;
+  }
   return (
-    <SectionRun
-      key={section.position}
-      attempt={attempt}
-      section={section}
-      onSubmitted={load}
-      onError={setError}
-    />
+    <>
+      {message}
+      <MockRun
+        key={`${section.position}-${reloads}`}
+        attempt={attempt}
+        section={section}
+        onSubmitted={async () => {
+          setNotice('');
+          await load();
+        }}
+        onTimeUp={timeUp}
+        onNotSaved={async (problem) => {
+          await timeUp();
+          if (openPosition.current !== section.position) return;
+          setNotice(`That was not saved: ${problem}`);
+          setReloads((n) => n + 1);
+        }}
+      />
+    </>
   );
 }
 

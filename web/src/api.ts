@@ -1,4 +1,5 @@
 import type { SubtestCode } from '../../shared/exam';
+import type { Sitting } from './mocks';
 import type { ExplanationStep, Option, Stem } from '../../shared/types';
 
 export interface QuestionView {
@@ -20,10 +21,15 @@ export interface SectionView {
   questions: QuestionView[] | null;
   answers: Record<string, number>;
   feedback: Record<string, Feedback>;
+  /** Null unless an open section has a time limit. */
+  remainingMs: number | null;
 }
 export interface AttemptView {
   id: number;
   type: 'practice' | 'today' | 'mock';
+  mock: number | null;
+  timed: boolean;
+  retake: boolean;
   feedback: 'each' | 'end';
   completed: boolean;
   sections: SectionView[];
@@ -31,6 +37,9 @@ export interface AttemptView {
 export interface Results {
   id: number;
   type: AttemptView['type'];
+  mock: number | null;
+  timed: boolean;
+  retake: boolean;
   sections: {
     subtest: SubtestCode;
     total: number;
@@ -53,6 +62,8 @@ async function call<T>(method: string, path: string, body?: unknown): Promise<T>
 }
 
 export const api = {
+  progress: () => call<{ attempts: Sitting[]; usedMocks: number[] }>('GET', '/progress'),
+  mock: (mock: number, timed: boolean) => call<AttemptView>('POST', '/mocks', { mock, timed }),
   today: () => call<AttemptView>('POST', '/today', {}),
   practice: (options: { subtest: SubtestCode; difficulty: 1 | 2 | 3 | 'mixed'; count: number; feedback: 'each' | 'end' }) =>
     call<AttemptView>('POST', '/practice', options),

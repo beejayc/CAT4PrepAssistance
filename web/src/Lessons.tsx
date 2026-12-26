@@ -15,7 +15,8 @@ export function LessonList() {
   );
 }
 
-function Example({ question, number }: { question: Question; number: number }) {
+/** `reveal` is off before a mock subtest, where the answer is not offered at all. */
+export function Example({ question, number, reveal = true }: { question: Question; number: number; reveal?: boolean }) {
   const [chosen, setChosen] = useState<number | null>(null);
   const [shown, setShown] = useState(false);
   return (
@@ -23,13 +24,13 @@ function Example({ question, number }: { question: Question; number: number }) {
       <h3>Example {number}</h3>
       <StemView stem={question.stem} subtest={question.subtest} />
       <Options options={question.options} chosen={chosen} answerIndex={shown ? question.answerIndex : undefined} onChoose={setChosen} />
-      {shown ? (
+      {reveal && !shown && chosen === null && <p className="hint">Choose an answer first.</p>}
+      {reveal && !shown && chosen !== null && <button type="button" onClick={() => setShown(true)}>Show answer</button>}
+      {shown && (
         <>
           <p><b>The answer is {LETTERS[question.answerIndex]}.</b></p>
           <Explanation steps={question.explanation} />
         </>
-      ) : (
-        <button type="button" onClick={() => setShown(true)}>Show answer</button>
       )}
     </section>
   );

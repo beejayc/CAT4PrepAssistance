@@ -275,3 +275,19 @@ describe('local only', () => {
     expect(status).toBe(403);
   });
 });
+
+describe('choosing timed or untimed', () => {
+  const mock = (timed: boolean) => s.call('POST', '/api/mocks', { mock: 3, timed });
+
+  it('can be changed until the first subtest is begun', async () => {
+    const first = (await mock(true)).body;
+    const second = (await mock(false)).body;
+    expect(second).toMatchObject({ id: first.id, timed: false });
+  });
+
+  it('is fixed once a subtest has begun', async () => {
+    const { body } = await mock(true);
+    await s.call('POST', section(body.id, 0, '/start'));
+    expect((await mock(false)).body).toMatchObject({ id: body.id, timed: true });
+  });
+});

@@ -86,7 +86,8 @@ test('every lesson opens with three examples, and nothing is loaded from outside
   for (const code of ['FC', 'FM', 'VC', 'VA', 'NA', 'NS', 'FA', 'FR']) {
     await page.goto(`/#/lesson/${code}`);
     await expect(page.getByRole('heading', { name: /^Example \d$/ })).toHaveCount(3);
-    await page.getByRole('button', { name: 'Show answer' }).first().click();
+    await page.locator('section.example [data-option="0"]').first().click();
+    await page.getByRole('button', { name: 'Show answer' }).click();
     await expect(page.getByText(/The answer is [A-E]\./)).toBeVisible();
   }
   expect(outside).toEqual([]);

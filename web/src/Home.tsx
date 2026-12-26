@@ -12,7 +12,7 @@ export function Home() {
       <nav className="menu">
         <a href="#/practice">Section practice</a>
         <a href="#/lessons">Lessons</a>
-        <span>Mock exams<small>coming soon</small></span>
+        <a href="#/mocks">Mock exams</a>
         <span>Worksheets<small>coming soon</small></span>
         <span>Progress<small>coming soon</small></span>
       </nav>
