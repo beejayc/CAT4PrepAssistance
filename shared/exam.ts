@@ -41,3 +41,10 @@ export function requiredCount(code: SubtestCode): number {
 }
 
 export const BANK_TOTAL = SUBTEST_CODES.reduce((total, code) => total + requiredCount(code), 0);
+
+/** How many of each difficulty make up `total` questions: 30, 45 and 25 per cent. */
+export function targetMix(total: number): Record<1 | 2 | 3, number> {
+  const easy = Math.round(total * 0.3);
+  const hard = Math.floor(total * 0.25);
+  return { 1: easy, 2: total - easy - hard, 3: hard };
+}

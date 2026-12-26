@@ -1,3 +1,4 @@
+import { fileURLToPath } from 'node:url';
 import { existsSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
 import { BANK_TOTAL, SUBTEST_CODES, requiredCount } from '../../shared/exam';
@@ -7,7 +8,7 @@ import { checkBank } from '../../scripts/check-bank';
 const file = new URL('../../data/bank.db', import.meta.url);
 
 describe('the committed question bank', () => {
-  const bank = existsSync(file) ? readBank(file.pathname) : [];
+  const bank = existsSync(file) ? readBank(fileURLToPath(file)) : [];
 
   it('holds the exact number of questions for every subtest', () => {
     expect(bank).toHaveLength(BANK_TOTAL);

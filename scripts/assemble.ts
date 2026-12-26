@@ -1,16 +1,11 @@
-import { MOCK_COUNT, getSubtest, requiredCount, type SubtestCode } from '../shared/exam';
+import { MOCK_COUNT, getSubtest, requiredCount, targetMix, type SubtestCode } from '../shared/exam';
 import { createRandom } from '../shared/random';
 import type { Pool, Question } from '../shared/types';
 
+export { targetMix };
+
 const LEVELS = [1, 2, 3] as const;
 const MAX_SCIENCE_SHARE = 0.25;
-
-/** How many of each difficulty make up `total` questions: 30, 45 and 25 per cent. */
-export function targetMix(total: number): Record<1 | 2 | 3, number> {
-  const easy = Math.round(total * 0.3);
-  const hard = Math.floor(total * 0.25);
-  return { 1: easy, 2: total - easy - hard, 3: hard };
-}
 
 const isScience = (q: Question) => q.ruleTags.includes('domain:science');
 

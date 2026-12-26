@@ -3,6 +3,7 @@
  * npm run bank:build     writes data/bank.db from those files
  * npm run bank:validate  rechecks every question in data/bank.db
  */
+import { fileURLToPath } from 'node:url';
 import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { SUBTEST_CODES, requiredCount } from '../shared/exam';
 import type { Question } from '../shared/types';
@@ -14,7 +15,7 @@ import { judgeAll } from './verbal-batches';
 
 const source = new URL('../data/questions/', import.meta.url);
 const rejects = new URL('../data/rejected/', import.meta.url);
-const bankFile = new URL('../data/bank.db', import.meta.url).pathname;
+const bankFile = fileURLToPath(new URL('../data/bank.db', import.meta.url));
 const lines = (items: unknown[]) => items.map((item) => `${JSON.stringify(item)}\n`).join('');
 
 function generate() {

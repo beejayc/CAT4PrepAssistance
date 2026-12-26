@@ -9,17 +9,28 @@
   "scripts": {
     "typecheck": "tsc --noEmit",
     "test": "vitest run",
-    "verify": "npm run typecheck && npm test && npm run bank:validate",
+    "verify": "npm run typecheck && npm test && npm run bank:validate && npm run build",
     "samples": "tsx scripts/generate/samples.ts && tsx scripts/generate/figure-samples.ts && tsx scripts/verbal-samples.ts",
     "bank:generate": "tsx scripts/build-bank.ts generate",
     "bank:build": "tsx scripts/build-bank.ts build",
     "bank:validate": "tsx scripts/build-bank.ts validate",
-    "bank:review": "tsx scripts/review.ts"
+    "bank:review": "tsx scripts/review.ts",
+    "build": "vite build",
+    "start": "tsx --no-warnings=ExperimentalWarning server/index.ts"
   },
   "devDependencies": {
+    "@types/express": "^5.0.6",
     "@types/node": "^22.20.8",
-    "tsx": "^4.23.16",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.4.0",
     "typescript": "^7.1.2",
+    "vite": "^8.4.6",
     "vitest": "^5.1.2"
+  },
+  "dependencies": {
+    "express": "^5.3.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
   }
 }

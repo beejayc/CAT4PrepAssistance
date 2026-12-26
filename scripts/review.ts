@@ -1,4 +1,5 @@
 /** Writes the Phase 4 human-check page: random bank questions and what was rejected. */
+import { fileURLToPath } from 'node:url';
 import { readFileSync, writeFileSync } from 'node:fs';
 import { EXAM } from '../shared/exam';
 import { createRandom } from '../shared/random';
@@ -6,7 +7,7 @@ import { renderScene } from '../shared/render-svg';
 import type { Question } from '../shared/types';
 import { readBank } from '../server/db';
 
-const bank = readBank(new URL('../data/bank.db', import.meta.url).pathname);
+const bank = readBank(fileURLToPath(new URL('../data/bank.db', import.meta.url)));
 const seed = Number(process.argv[2] ?? 1);
 const LETTERS = ['A', 'B', 'C', 'D', 'E'];
 const LEVELS = { 1: 'easy', 2: 'medium', 3: 'hard' } as const;
