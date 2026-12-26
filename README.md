@@ -2,11 +2,26 @@
 
 An offline practice app for one student preparing for CAT4 Level F.
 
-**Status:** Phase 8. All the planned screens work. The release checks come next.
+**Status:** all the planned screens work (build plan Phases 0 to 8, plus fixes). The release checks (Phase 9) are still to do, including a full offline run on Windows.
 
 - [Requirements](docs/PRD.md)
 - [Build plan](docs/PLAN.md)
 - [Exam format and sources](docs/exam-format.md)
+- [Test reports](docs/test-reports)
+
+## What it does
+| Screen | What the student can do |
+|---|---|
+| **Today's practice** | 30 questions, weighted towards weaker or neglected subtests, with some missed earlier |
+| **Section practice** | Choose subtest, difficulty and length; answers after each question or at the end |
+| **Lessons** | How each subtest works, common rules, a strategy and three worked examples |
+| **Mock exams** | Five full exams, timed or untimed, in three Parts that can be sat on different days; **Review test** afterwards |
+| **Worksheets** | Print questions with answers on separate pages; reprint a sheet by its code |
+| **Progress** | Accuracy by week, pace, weak areas and mock history; save or load a progress file |
+
+The home page also offers to continue an unfinished section practice, and says when a timed mock's clock is running.
+
+In a question, press **A** to **E** to choose and **Enter** to go on. Scores are raw marks, not CAT4 standardised scores.
 
 ## Running it (Windows)
 1. Install [Node.js](https://nodejs.org) 22.13 or later, and [Git](https://git-scm.com).
@@ -24,7 +39,13 @@ To update later: `git pull`, `npm install`, `npm run build`. Ubuntu uses the sam
 
 Progress is saved in `data/progress.db` on this computer only. Internet is needed for installing and updating, not for using the app.
 
-If PowerShell says that running scripts is disabled, use `npm.cmd` in place of `npm`, or use Command Prompt.
+### Moving progress to another computer
+On the old one, open **Progress** and choose **Save progress file**. On the new one, open **Progress**, load that file and confirm. It replaces what is there, after saving a backup in `data/backups/`.
+
+### If something goes wrong
+- PowerShell says that running scripts is disabled: use `npm.cmd` in place of `npm`, or use Command Prompt.
+- "Is the app already running?": it may be open in another window. To use a different port in PowerShell, run `$env:PORT=4500; npm start`.
+- Printed pages have a web address or date at the edges: turn off headers and footers in the print window.
 
 ## Question bank
 ```
@@ -46,6 +67,15 @@ npm install
 npm run verify
 ```
 
-`verify` runs the type check, all tests, a recheck of every question in `data/bank.db`, the web build and the browser tests. The browser tests use the installed Google Chrome (set `PW_CHANNEL=msedge` to use Edge). Running the app does not need them. Each phase ends with a report in `docs/test-reports/` and a human check before anything is committed.
+`verify` runs the type check, all tests, a recheck of every question in `data/bank.db`, the web build and the browser tests. The browser tests use the installed Google Chrome (set `PW_CHANNEL=msedge` to use Edge). Running the app does not need them. Each phase ends with a report in `docs/test-reports/` and a human check before anything is committed. Rules for changing the code are in [CLAUDE.md](CLAUDE.md).
+
+| Folder | Holds |
+|---|---|
+| `web/` | The screens (React) |
+| `server/` | The local server, timers and saved progress |
+| `shared/` | Exam structure, types, figure drawing and lessons |
+| `scripts/` | Question generators, separate checkers and bank building |
+| `data/` | The question bank and its sources; your progress (not in git) |
+| `tests/` | Unit, server and browser tests |
 
 This is an independent project, not affiliated with or endorsed by GL Assessment.
