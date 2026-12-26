@@ -137,6 +137,8 @@ export function createService(bank: Question[], db: Progress, dataFolder: string
       answers,
       feedback: shown,
       startedAt: section.started_at,
+      /** True if the clock closed it, not the student. */
+      timedOut: section.submitted_at !== null && section.deadline_at !== null && section.submitted_at >= section.deadline_at,
       deadlineAt: section.deadline_at,
       remainingMs: open && section.deadline_at !== null ? Math.max(0, section.deadline_at - now()) : null,
     };
@@ -374,8 +376,23 @@ export function createService(bank: Question[], db: Progress, dataFolder: string
           correct: finished ? correct : null,
         };
       });
+      /** Section practice left part way, and a timed mock whose clock is going, for the home page. */
+      const left = attempts.findLast((a) => a.type === 'practice' && a.completed_at === null);
+      const leftSection = left && sectionsOf(left.id)[0];
+      const running = attempts
+        .filter((a) => a.type === 'mock')
+        .flatMap((a) => sectionsOf(a.id).filter((s) => s.submitted_at === null && s.deadline_at !== null).map((s) => ({ a, s })))[0];
       return {
         bankSize: bank.length,
+        continue: leftSection
+          ? {
+              attemptId: left.id,
+              subtest: leftSection.subtest,
+              answered: responsesOf(leftSection.id).length,
+              total: questionsOf(leftSection).length,
+            }
+          : null,
+        running: running ? { attemptId: running.a.id, mock: running.a.mock, subtest: running.s.subtest } : null,
         subtests: [...totals].map(([subtest, t]) => ({
           subtest,
           questions: t.questions,

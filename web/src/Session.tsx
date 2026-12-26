@@ -1,6 +1,6 @@
 import { useCallback, useEffect, useRef, useState, type MouseEvent } from 'react';
 import { getSubtest } from '../../shared/exam';
-import { api, type AttemptView, type Feedback, type SectionView } from './api';
+import { api, ApiError, type AttemptView, type Feedback, type SectionView } from './api';
 import { keyAction } from './keys';
 import { MockIntro, MockRun } from './Mock';
 import { Explanation, Options, StemView } from './Question';
@@ -15,6 +15,9 @@ export function Session({ id }: { id: number }) {
   // Counts fresh starts of a mock subtest, so that it shows what the server really holds.
   const [reloads, setReloads] = useState(0);
   const openPosition = useRef<number>(undefined);
+  const loaded = useRef(false);
+  // Why the last save failed; cleared by the next one that works.
+  const [problem, setProblem] = useState('');
 
   const show = useCallback((next: SectionView) => {
     openPosition.current = next.status === 'open' ? next.position : undefined;
@@ -29,68 +32,82 @@ export function Session({ id }: { id: number }) {
         // A mock subtest waits for Begin; everything else starts at once.
         show(current.status === 'open' || next.type === 'mock' ? current : await api.start(id, current.position));
       }
+      loaded.current = true;
       setAttempt(next);
       return next;
     } catch (e) {
-      setError((e as Error).message);
+      // Once there are questions on the screen they stay there.
+      if (!loaded.current) setError((e as Error).message);
     }
   }, [id, show]);
   useEffect(() => void load(), [load]);
 
-  const timeUp = useCallback(async () => {
+  /** Loads again, and says why if the section that was open has been closed meanwhile. */
+  const catchUp = useCallback(async () => {
     const position = openPosition.current;
     const next = await load();
-    if (position === undefined || !next || next.sections[position]!.status !== 'submitted') return;
+    const closed = position !== undefined ? next?.sections[position] : undefined;
+    if (closed?.status !== 'submitted') return next;
     openPosition.current = undefined;
-    setNotice(`Time ran out for ${getSubtest(next.sections[position]!.subtest).name}.`);
+    const name = getSubtest(closed.subtest).name;
+    setNotice(closed.timedOut ? `Time ran out for ${name}.` : `${name} was already finished in another window.`);
+    setProblem('');
+    return next;
   }, [load]);
+
+  const notSaved = async (why: Error) => {
+    const position = openPosition.current;
+    const next = await catchUp();
+    // Closed meanwhile: catchUp has said so.
+    if (next && (position === undefined || next.sections[position]!.status === 'submitted')) return;
+    setProblem(`That was not saved: ${why.message}`);
+    // Otherwise the screen stays as it is, choice and all, ready to try again.
+    if (next && why instanceof ApiError && why.status === 409) setReloads((n) => n + 1);
+  };
+  const moveOn = async () => {
+    setNotice('');
+    setProblem('');
+    await load();
+  };
 
   if (error) return <p role="alert">{error}</p>;
   if (!attempt) return <p>Loading…</p>;
-  const message = notice && <p role="status" className="notice">{notice}</p>;
+  const before = section?.status === 'waiting' ? attempt.sections[section.position - 1] : undefined;
+  // Also explains a subtest that ran out while the app was closed.
+  const explanation = notice || (before?.timedOut ? `Time ran out for ${getSubtest(before.subtest).name}.` : '');
+  const message = (problem || explanation) && <p role="status" className="notice">{problem || explanation}</p>;
   if (attempt.completed) return <>{message}<ResultsView id={id} /></>;
   if (!section) return <p>Loading…</p>;
+  const run = {
+    attempt,
+    section,
+    onSubmitted: moveOn,
+    onNotSaved: (why: Error) => void notSaved(why),
+    onSaved: () => setProblem(''),
+  };
+  const key = `${section.position}-${reloads}`;
   if (attempt.type !== 'mock') {
-    return <SectionRun key={section.position} attempt={attempt} section={section} onSubmitted={async () => void (await load())} onError={setError} />;
+    return <>{message}<SectionRun key={key} {...run} /></>;
   }
   if (section.status === 'waiting') {
     const begin = () => {
       setNotice('');
-      api.start(id, section.position).then(show, (e: Error) => setError(e.message));
+      api.start(id, section.position).then(show, (e: Error) => void notSaved(e));
     };
     return <>{message}<MockIntro key={section.position} attempt={attempt} section={section} onBegin={begin} /></>;
   }
-  return (
-    <>
-      {message}
-      <MockRun
-        key={`${section.position}-${reloads}`}
-        attempt={attempt}
-        section={section}
-        onSubmitted={async () => {
-          setNotice('');
-          await load();
-        }}
-        onTimeUp={timeUp}
-        onNotSaved={async (problem) => {
-          await timeUp();
-          if (openPosition.current !== section.position) return;
-          setNotice(`That was not saved: ${problem}`);
-          setReloads((n) => n + 1);
-        }}
-      />
-    </>
-  );
+  return <>{message}<MockRun key={key} {...run} onTimeUp={() => void catchUp()} /></>;
 }
 
 interface RunProps {
   attempt: AttemptView;
   section: SectionView;
   onSubmitted: () => Promise<void>;
-  onError: (message: string) => void;
+  onNotSaved: (why: Error) => void;
+  onSaved: () => void;
 }
 
-function SectionRun({ attempt, section, onSubmitted, onError }: RunProps) {
+function SectionRun({ attempt, section, onSubmitted, onNotSaved, onSaved }: RunProps) {
   const questions = section.questions!;
   const instant = attempt.feedback === 'each';
   const [index, setIndex] = useState(() => {
@@ -109,6 +126,7 @@ function SectionRun({ attempt, section, onSubmitted, onError }: RunProps) {
   const last = index === questions.length - 1;
   useEffect(() => {
     shownAt.current = performance.now();
+    scrollTo(0, 0);
   }, [index]);
 
   const save = async (choice: number | null) => {
@@ -124,8 +142,9 @@ function SectionRun({ attempt, section, onSubmitted, onError }: RunProps) {
     busy.current = true;
     try {
       await action();
+      onSaved();
     } catch (e) {
-      onError((e as Error).message);
+      onNotSaved(e as Error);
     } finally {
       busy.current = false;
     }
@@ -169,6 +188,8 @@ function SectionRun({ attempt, section, onSubmitted, onError }: RunProps) {
     const onKey = (event: KeyboardEvent) => {
       const action = keyAction(event);
       // Enter on a link or a navigation button does what that control says.
+      // Also stops a held Enter from pressing a focused button over and over.
+      if (action && 'ignore' in action) return event.preventDefault();
       if (!action || (event.target as HTMLElement).closest('a, [data-nav]')) return;
       event.preventDefault();
       if ('choose' in action) choose(action.choose);

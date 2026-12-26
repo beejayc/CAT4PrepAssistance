@@ -305,3 +305,35 @@ describe('figures behind the progress page', () => {
     ]);
   });
 });
+
+describe('what the home page needs to know', () => {
+  const home = async () => (await s.call('GET', '/api/progress')).body;
+
+  it('offers the latest section practice left part way, until it is finished', async () => {
+    expect((await home()).continue).toBeNull();
+    const { body } = await practice();
+    await answer(body.id, 0, body.sections[0].questions[0].id, 0);
+    expect((await home()).continue).toEqual({ attemptId: body.id, subtest: 'NS', answered: 1, total: 10 });
+    await s.call('POST', section(body.id, 0, '/submit'));
+    expect((await home()).continue).toBeNull();
+  });
+
+  it('says which timed mock subtest has its clock running', async () => {
+    const { body } = await s.call('POST', '/api/mocks', { mock: 1, timed: true });
+    expect((await home()).running).toBeNull();
+    await s.call('POST', section(body.id, 0, '/start'));
+    expect((await home()).running).toEqual({ attemptId: body.id, mock: 1, subtest: 'FC' });
+    s.clock.now += 11 * 60_000;
+    expect((await home()).running).toBeNull();
+  });
+
+  it('tells apart a subtest that ran out of time from one that was finished', async () => {
+    const { body } = await s.call('POST', '/api/mocks', { mock: 1, timed: true });
+    await s.call('POST', section(body.id, 0, '/start'));
+    await s.call('POST', section(body.id, 0, '/submit'));
+    await s.call('POST', section(body.id, 1, '/start'));
+    s.clock.now += 11 * 60_000;
+    const { sections } = (await s.call('GET', `/api/attempts/${body.id}`)).body;
+    expect(sections.slice(0, 3).map((x: { timedOut: boolean }) => x.timedOut)).toEqual([false, true, false]);
+  });
+});

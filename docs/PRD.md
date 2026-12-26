@@ -68,6 +68,7 @@ Each question must have five distinct options and exactly one defensible answer.
 6. **Worksheets:** print any practice section, with answers and explanations on separate pages. Printed questions count as seen, and a code reprints the sheet.
 7. **Progress:** one page, no password, showing trends, accuracy, pace and weak areas.
 8. **Export and import:** moves progress between computers.
+9. **Home page:** offers to continue a section practice left part way, and says when a timed mock's clock is running.
 
 Explanations for visual questions show the unfolding steps (FA), highlight the hidden shape (FR) or state the rule in words (FC, FM).
 

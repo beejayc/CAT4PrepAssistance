@@ -1,14 +1,33 @@
-import { useState } from 'react';
-import { api } from './api';
+import { useEffect, useState } from 'react';
+import { getSubtest } from '../../shared/exam';
+import { api, type ProgressData } from './api';
+import { useOnce } from './once';
 
 export function Home() {
   const [error, setError] = useState('');
-  const today = () => api.today().then((a) => (location.hash = `#/session/${a.id}`), (e: Error) => setError(e.message));
+  const [state, setState] = useState<ProgressData>();
+  const once = useOnce();
+  useEffect(() => void api.progress().then(setState, (e: Error) => setError(e.message)), []);
+  const today = () => once(() => api.today().then((a) => (location.hash = `#/session/${a.id}`)), setError);
+  const { running, continue: left } = state ?? {};
   return (
     <>
       <h1>CAT4 Level F Prep</h1>
+      {running && (
+        <p className="notice">
+          Mock {running.mock}: the clock is running on {getSubtest(running.subtest).name}.{' '}
+          <a href={`#/session/${running.attemptId}`}>Go back to it</a>
+        </p>
+      )}
       <button type="button" className="primary big" onClick={today}>Today's practice</button>
       <p className="hint">30 questions, about 20 minutes.</p>
+      {left && (
+        <p>
+          <button type="button" onClick={() => (location.hash = `#/session/${left.attemptId}`)}>
+            Continue {getSubtest(left.subtest).name} practice ({left.answered} of {left.total} answered)
+          </button>
+        </p>
+      )}
       <nav className="menu">
         <a href="#/practice">Section practice</a>
         <a href="#/lessons">Lessons</a>

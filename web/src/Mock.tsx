@@ -18,6 +18,10 @@ export function MockIntro({ attempt, section, onBegin }: IntroProps) {
   const subtest = getSubtest(section.subtest);
   const previous = attempt.sections[section.position - 1];
   const finishedPart = previous && getSubtest(previous.subtest).part !== subtest.part ? getSubtest(previous.subtest).part : 0;
+  // In braces: newer Chrome returns a promise from scrollTo, which React would take for a clean-up.
+  useEffect(() => {
+    scrollTo(0, 0);
+  }, []);
   const examples = LESSONS.find((l) => l.subtest === section.subtest)!.examples.slice(0, 2);
   return (
     <>
@@ -66,11 +70,12 @@ interface RunProps {
   section: SectionView;
   onSubmitted: () => Promise<void>;
   onTimeUp: () => void;
-  onNotSaved: (problem: string) => void;
+  onNotSaved: (why: Error) => void;
+  onSaved: () => void;
 }
 
 /** One mock subtest. Every choice is saved at once, so that nothing is lost when time runs out. */
-export function MockRun({ attempt, section, onSubmitted, onTimeUp, onNotSaved }: RunProps) {
+export function MockRun({ attempt, section, onSubmitted, onTimeUp, onNotSaved, onSaved }: RunProps) {
   const questions = section.questions!;
   const [index, setIndex] = useState(() => Math.max(0, questions.findIndex((q) => section.answers[q.id] === undefined)));
   const [picks, setPicks] = useState<Record<string, number>>(section.answers);
@@ -85,7 +90,10 @@ export function MockRun({ attempt, section, onSubmitted, onTimeUp, onNotSaved }:
   const unanswered = questions.filter((q) => picks[q.id] === undefined).length;
   useEffect(() => {
     shownAt.current = performance.now();
+    scrollTo(0, 0);
   }, [index]);
+  /** What the server holds, to go back to if a save does not get through. */
+  const saved = useRef<Record<string, number>>({ ...section.answers });
 
   const save = (questionId: string, choice: number) => {
     const ms = Math.round(performance.now() - shownAt.current);
@@ -93,8 +101,13 @@ export function MockRun({ attempt, section, onSubmitted, onTimeUp, onNotSaved }:
     queue.current = queue.current.then(async () => {
       try {
         await api.answer(attempt.id, section.position, questionId, choice, ms);
+        saved.current[questionId] = choice;
+        onSaved();
       } catch (e) {
-        onNotSaved((e as Error).message);
+        // Shown as unanswered again, so that it is not mistaken for saved.
+        setPicks(({ [questionId]: _, ...rest }) =>
+          saved.current[questionId] === undefined ? rest : { ...rest, [questionId]: saved.current[questionId]! });
+        onNotSaved(e as Error);
       }
     });
   };
@@ -120,13 +133,15 @@ export function MockRun({ attempt, section, onSubmitted, onTimeUp, onNotSaved }:
       await api.submit(attempt.id, section.position);
       await onSubmitted();
     } catch (e) {
-      onNotSaved((e as Error).message);
+      onNotSaved(e as Error);
     }
   };
 
   useEffect(() => {
     const onKey = (event: KeyboardEvent) => {
       const action = keyAction(event);
+      // Also stops a held Enter from pressing a focused button over and over.
+      if (action && 'ignore' in action) return event.preventDefault();
       if (!action || (event.target as HTMLElement).closest('a, [data-nav]')) return;
       event.preventDefault();
       if ('choose' in action) choose(action.choose);

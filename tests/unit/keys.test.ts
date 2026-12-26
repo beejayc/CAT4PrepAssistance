@@ -14,3 +14,9 @@ describe('keyboard', () => {
     expect([key('f'), key('1'), key('c', { ctrlKey: true }), key('a', { metaKey: true })]).toEqual([null, null, null, null]);
   });
 });
+
+describe('a held key', () => {
+  it('does not move on again and again', () => {
+    expect(key('Enter', { repeat: true })).toEqual({ ignore: true });
+  });
+});

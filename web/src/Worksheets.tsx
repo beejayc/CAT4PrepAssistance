@@ -1,6 +1,7 @@
 import { useState, type FormEvent } from 'react';
 import { EXAM, type SubtestCode } from '../../shared/exam';
 import { api } from './api';
+import { useOnce } from './once';
 
 export function Worksheets() {
   const [subtest, setSubtest] = useState<SubtestCode>('FC');
@@ -8,12 +9,17 @@ export function Worksheets() {
   const [count, setCount] = useState(20);
   const [code, setCode] = useState('');
   const [error, setError] = useState('');
+  const once = useOnce();
 
   const make = (event: FormEvent) => {
     event.preventDefault();
-    api
-      .createWorksheet({ subtest, difficulty: difficulty === 'mixed' ? 'mixed' : (Number(difficulty) as 1 | 2 | 3), count })
-      .then((sheet) => (location.hash = `#/worksheet/${sheet.code}`), (e: Error) => setError(e.message));
+    once(
+      () =>
+        api
+          .createWorksheet({ subtest, difficulty: difficulty === 'mixed' ? 'mixed' : (Number(difficulty) as 1 | 2 | 3), count })
+          .then((sheet) => (location.hash = `#/worksheet/${sheet.code}`)),
+      setError,
+    );
   };
   const reprint = (event: FormEvent) => {
     event.preventDefault();

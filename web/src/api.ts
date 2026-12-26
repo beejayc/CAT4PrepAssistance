@@ -24,6 +24,8 @@ export interface SectionView {
   feedback: Record<string, Feedback>;
   /** Null unless an open section has a time limit. */
   remainingMs: number | null;
+  /** The clock closed this section. */
+  timedOut: boolean;
 }
 export interface AttemptView {
   id: number;
@@ -49,6 +51,13 @@ export interface Results {
   }[];
 }
 
+/** `status` 409 means the server holds something different from what the screen shows. */
+export class ApiError extends Error {
+  constructor(message: string, readonly status: number) {
+    super(message);
+  }
+}
+
 async function call<T>(method: string, path: string, body?: unknown): Promise<T> {
   const response = await fetch(`/api${path}`, {
     method,
@@ -58,7 +67,9 @@ async function call<T>(method: string, path: string, body?: unknown): Promise<T>
     throw new Error('The app has stopped. Start it again with npm start, then reload this page.');
   });
   const result = await response.json().catch(() => ({}));
-  if (!response.ok) throw new Error((result as { error?: string }).error ?? 'Something went wrong.');
+  if (!response.ok) {
+    throw new ApiError((result as { error?: string }).error ?? 'Something went wrong.', response.status);
+  }
   return result as T;
 }
 
@@ -66,12 +77,17 @@ export interface ProgressData {
   attempts: (Sitting & { id: number; createdAt: number })[];
   usedMocks: number[];
   sections: SectionRecord[];
+  continue: { attemptId: number; subtest: SubtestCode; answered: number; total: number } | null;
+  running: { attemptId: number; mock: number; subtest: SubtestCode } | null;
 }
 export interface Worksheet {
   code: string;
   subtest: SubtestCode;
   questions: (Omit<QuestionView, 'repeat'> & { answerIndex: number; explanation: ExplanationStep[] })[];
 }
+
+/** The longest time counted for one look at a question; beyond this the student has gone away. */
+const LONGEST_MS = 10 * 60_000;
 
 export const api = {
   progress: () => call<ProgressData>('GET', '/progress'),
@@ -88,6 +104,6 @@ export const api = {
   results: (id: number) => call<Results>('GET', `/attempts/${id}/results`),
   start: (id: number, position: number) => call<SectionView>('POST', `/attempts/${id}/sections/${position}/start`, {}),
   answer: (id: number, position: number, question: string, choice: number | null, ms: number) =>
-    call<Partial<Feedback>>('PUT', `/attempts/${id}/sections/${position}/answers/${question}`, { choice, ms }),
+    call<Partial<Feedback>>('PUT', `/attempts/${id}/sections/${position}/answers/${question}`, { choice, ms: Math.min(ms, LONGEST_MS) }),
   submit: (id: number, position: number) => call<AttemptView>('POST', `/attempts/${id}/sections/${position}/submit`, {}),
 };

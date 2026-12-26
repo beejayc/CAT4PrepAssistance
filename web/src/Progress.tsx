@@ -118,7 +118,7 @@ export function Progress() {
                 {s.weak.map((w) => (
                   <li key={w.subtest}>
                     {getSubtest(w.subtest).name}: {percent(w.accuracy)} recently. <a href={`#/lesson/${w.subtest}`}>Lesson</a> ·{' '}
-                    <a href="#/practice">Practise</a>
+                    <a href={`#/practice/${w.subtest}`}>Practise</a>
                   </li>
                 ))}
               </ul>

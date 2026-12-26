@@ -122,7 +122,8 @@ This is the approved blueprint for whoever builds, including a smaller model. Pr
 - Today's practice: 30 questions, made of 13 from each of two subtests plus 4 previously missed. Subtests unpractised for 5 days go first, then the lowest recent accuracy. Fill any shortage of missed questions with new ones.
 - Lessons: 8 pages, each with how it works, common rules, a strategy and three worked examples not in the bank.
 - Explanations: unfolding steps for FA, highlighted shape for FR, the rule in words for FC and FM.
-- Keyboard: A-E to choose, Enter for next.
+- Keyboard: A-E to choose, Enter for next. A held Enter moves on once only.
+- Home offers to continue the latest section practice left part way, and shows a running timed mock.
 - Tests: selection rules with fixed data; end-to-end daily session including a missed question returning.
 - Human check: the student completes one daily session.
 

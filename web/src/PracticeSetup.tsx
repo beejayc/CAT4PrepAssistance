@@ -1,9 +1,12 @@
 import { useState, type FormEvent } from 'react';
 import { EXAM, type SubtestCode } from '../../shared/exam';
 import { api } from './api';
+import { useOnce } from './once';
 
-export function PracticeSetup() {
-  const [subtest, setSubtest] = useState<SubtestCode>('FC');
+/** `chosen` is the subtest named in the address, as from a weak area on the progress page. */
+export function PracticeSetup({ chosen }: { chosen: string }) {
+  const [subtest, setSubtest] = useState<SubtestCode>(EXAM.find((s) => s.code === chosen)?.code ?? 'FC');
+  const once = useOnce();
   const [difficulty, setDifficulty] = useState<'mixed' | '1' | '2' | '3'>('mixed');
   const [count, setCount] = useState(10);
   const [feedback, setFeedback] = useState<'each' | 'end'>('each');
@@ -11,9 +14,13 @@ export function PracticeSetup() {
 
   const start = (event: FormEvent) => {
     event.preventDefault();
-    api
-      .practice({ subtest, difficulty: difficulty === 'mixed' ? 'mixed' : (Number(difficulty) as 1 | 2 | 3), count, feedback })
-      .then((a) => (location.hash = `#/session/${a.id}`), (e: Error) => setError(e.message));
+    once(
+      () =>
+        api
+          .practice({ subtest, difficulty: difficulty === 'mixed' ? 'mixed' : (Number(difficulty) as 1 | 2 | 3), count, feedback })
+          .then((a) => (location.hash = `#/session/${a.id}`)),
+      setError,
+    );
   };
 
   return (

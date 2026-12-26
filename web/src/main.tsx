@@ -28,7 +28,7 @@ function App() {
   return (
     <main>
       {page && <p className="screen-only"><a href="#/">Home</a></p>}
-      {page === 'practice' ? <PracticeSetup />
+      {page === 'practice' ? <PracticeSetup key={argument} chosen={argument} />
         : page === 'review' ? <Review key={argument} id={Number(argument)} />
         : page === 'worksheets' ? <Worksheets />
         : page === 'worksheet' ? <Sheet key={argument} code={argument} />
