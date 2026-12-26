@@ -41,7 +41,9 @@ Thirty questions a day, six days a week for eight weeks uses about 1,440 practic
 ### Content
 - All questions are original. The web is used only to learn formats and rule types.
 - British spelling, avoiding words or references known only in the UK or only in the US.
-- Difficulty is about 30% easy, 45% medium and 25% hard. These are our estimates, not GL's.
+- Difficulty follows a school sample paper the family holds (see [exam-format.md](exam-format.md)). "Easy" means the easiest question on that paper, not a single-step one.
+- Within that level, about 30% easy, 45% medium and 25% hard. These are our estimates, not GL's.
+- Wrong options sit close to the answer and include tempting half-right results.
 - Mock questions never appear in practice or worksheets.
 - The bank is fixed. Nothing is generated while the app runs.
 

@@ -1,0 +1,1015 @@
+[
+  {
+    "id": "NA-0001",
+    "subtest": "NA",
+    "difficulty": 1,
+    "ruleTags": [
+      "multiply-then-add"
+    ],
+    "seed": 5000,
+    "stem": {
+      "kind": "numbers",
+      "text": "[10 → 24]  [15 → 34]  [7 → ?]"
+    },
+    "options": [
+      {
+        "kind": "text",
+        "text": "18"
+      },
+      {
+        "kind": "text",
+        "text": "23"
+      },
+      {
+        "kind": "text",
+        "text": "26"
+      },
+      {
+        "kind": "text",
+        "text": "22"
+      },
+      {
+        "kind": "text",
+        "text": "21"
+      }
+    ],
+    "answerIndex": 0,
+    "explanation": [
+      {
+        "text": "The rule is: multiply by 2, then add 4."
+      },
+      {
+        "text": "Check the first pair: 10 × 2 = 20, then 20 + 4 = 24."
+      },
+      {
+        "text": "Check the second pair: 15 × 2 = 30, then 30 + 4 = 34."
+      },
+      {
+        "text": "So for 7: 7 × 2 = 14, then 14 + 4 = 18. The answer is 18."
+      }
+    ],
+    "pool": "practice",
+    "signature": "0c71cf6c5b37932a"
+  },
+  {
+    "id": "NA-0002",
+    "subtest": "NA",
+    "difficulty": 1,
+    "ruleTags": [
+      "multiply-then-subtract"
+    ],
+    "seed": 5001,
+    "stem": {
+      "kind": "numbers",
+      "text": "[9 → 34]  [14 → 54]  [22 → ?]"
+    },
+    "options": [
+      {
+        "kind": "text",
+        "text": "82"
+      },
+      {
+        "kind": "text",
+        "text": "86"
+      },
+      {
+        "kind": "text",
+        "text": "88"
+      },
+      {
+        "kind": "text",
+        "text": "80"
+      },
+      {
+        "kind": "text",
+        "text": "73"
+      }
+    ],
+    "answerIndex": 1,
+    "explanation": [
+      {
+        "text": "The rule is: multiply by 4, then subtract 2."
+      },
+      {
+        "text": "Check the first pair: 9 × 4 = 36, then 36 − 2 = 34."
+      },
+      {
+        "text": "Check the second pair: 14 × 4 = 56, then 56 − 2 = 54."
+      },
+      {
+        "text": "So for 22: 22 × 4 = 88, then 88 − 2 = 86. The answer is 86."
+      }
+    ],
+    "pool": "practice",
+    "signature": "83695ad454976e4e"
+  },
+  {
+    "id": "NA-0003",
+    "subtest": "NA",
+    "difficulty": 1,
+    "ruleTags": [
+      "multiply-then-subtract"
+    ],
+    "seed": 5002,
+    "stem": {
+      "kind": "numbers",
+      "text": "[11 → 14]  [8 → 8]  [16 → ?]"
+    },
+    "options": [
+      {
+        "kind": "text",
+        "text": "24"
+      },
+      {
+        "kind": "text",
+        "text": "19"
+      },
+      {
+        "kind": "text",
+        "text": "27"
+      },
+      {
+        "kind": "text",
+        "text": "32"
+      },
+      {
+        "kind": "text",
+        "text": "16"
+      }
+    ],
+    "answerIndex": 0,
+    "explanation": [
+      {
+        "text": "The rule is: multiply by 2, then subtract 8."
+      },
+      {
+        "text": "Check the first pair: 11 × 2 = 22, then 22 − 8 = 14."
+      },
+      {
+        "text": "Check the second pair: 8 × 2 = 16, then 16 − 8 = 8."
+      },
+      {
+        "text": "So for 16: 16 × 2 = 32, then 32 − 8 = 24. The answer is 24."
+      }
+    ],
+    "pool": "practice",
+    "signature": "a6d8e8b428a96eca"
+  },
+  {
+    "id": "NA-0004",
+    "subtest": "NA",
+    "difficulty": 2,
+    "ruleTags": [
+      "divide-then-subtract"
+    ],
+    "seed": 5030,
+    "stem": {
+      "kind": "numbers",
+      "text": "[56 → 11]  [64 → 13]  [36 → ?]"
+    },
+    "options": [
+      {
+        "kind": "text",
+        "text": "9"
+      },
+      {
+        "kind": "text",
+        "text": "6"
+      },
+      {
+        "kind": "text",
+        "text": "10"
+      },
+      {
+        "kind": "text",
+        "text": "3"
+      },
+      {
+        "kind": "text",
+        "text": "12"
+      }
+    ],
+    "answerIndex": 1,
+    "explanation": [
+      {
+        "text": "The rule is: divide by 4, then subtract 3."
+      },
+      {
+        "text": "Check the first pair: 56 ÷ 4 = 14, then 14 − 3 = 11."
+      },
+      {
+        "text": "Check the second pair: 64 ÷ 4 = 16, then 16 − 3 = 13."
+      },
+      {
+        "text": "So for 36: 36 ÷ 4 = 9, then 9 − 3 = 6. The answer is 6."
+      }
+    ],
+    "pool": "practice",
+    "signature": "92456d252ee40750"
+  },
+  {
+    "id": "NA-0005",
+    "subtest": "NA",
+    "difficulty": 2,
+    "ruleTags": [
+      "add-then-multiply"
+    ],
+    "seed": 5032,
+    "stem": {
+      "kind": "numbers",
+      "text": "[4 → 30]  [5 → 35]  [18 → ?]"
+    },
+    "options": [
+      {
+        "kind": "text",
+        "text": "114"
+      },
+      {
+        "kind": "text",
+        "text": "100"
+      },
+      {
+        "kind": "text",
+        "text": "95"
+      },
+      {
+        "kind": "text",
+        "text": "105"
+      },
+      {
+        "kind": "text",
+        "text": "98"
+      }
+    ],
+    "answerIndex": 1,
+    "explanation": [
+      {
+        "text": "The rule is: add 2, then multiply by 5."
+      },
+      {
+        "text": "Check the first pair: 4 + 2 = 6, then 6 × 5 = 30."
+      },
+      {
+        "text": "Check the second pair: 5 + 2 = 7, then 7 × 5 = 35."
+      },
+      {
+        "text": "So for 18: 18 + 2 = 20, then 20 × 5 = 100. The answer is 100."
+      }
+    ],
+    "pool": "practice",
+    "signature": "8366ee9c53471547"
+  },
+  {
+    "id": "NA-0006",
+    "subtest": "NA",
+    "difficulty": 2,
+    "ruleTags": [
+      "fraction-of"
+    ],
+    "seed": 5034,
+    "stem": {
+      "kind": "numbers",
+      "text": "[40 → 30]  [44 → 33]  [56 → ?]"
+    },
+    "options": [
+      {
+        "kind": "text",
+        "text": "45"
+      },
+      {
+        "kind": "text",
+        "text": "46"
+      },
+      {
+        "kind": "text",
+        "text": "38"
+      },
+      {
+        "kind": "text",
+        "text": "37"
+      },
+      {
+        "kind": "text",
+        "text": "42"
+      }
+    ],
+    "answerIndex": 4,
+    "explanation": [
+      {
+        "text": "The rule is: multiply by 3, then divide by 4."
+      },
+      {
+        "text": "Check the first pair: 40 × 3 = 120, then 120 ÷ 4 = 30."
+      },
+      {
+        "text": "Check the second pair: 44 × 3 = 132, then 132 ÷ 4 = 33."
+      },
+      {
+        "text": "So for 56: 56 × 3 = 168, then 168 ÷ 4 = 42. The answer is 42."
+      }
+    ],
+    "pool": "practice",
+    "signature": "beff535fec511297"
+  },
+  {
+    "id": "NA-0007",
+    "subtest": "NA",
+    "difficulty": 2,
+    "ruleTags": [
+      "subtract-then-multiply"
+    ],
+    "seed": 5043,
+    "stem": {
+      "kind": "numbers",
+      "text": "[12 → 24]  [24 → 96]  [20 → ?]"
+    },
+    "options": [
+      {
+        "kind": "text",
+        "text": "66"
+      },
+      {
+        "kind": "text",
+        "text": "75"
+      },
+      {
+        "kind": "text",
+        "text": "72"
+      },
+      {
+        "kind": "text",
+        "text": "77"
+      },
+      {
+        "kind": "text",
+        "text": "78"
+      }
+    ],
+    "answerIndex": 2,
+    "explanation": [
+      {
+        "text": "The rule is: subtract 8, then multiply by 6."
+      },
+      {
+        "text": "Check the first pair: 12 − 8 = 4, then 4 × 6 = 24."
+      },
+      {
+        "text": "Check the second pair: 24 − 8 = 16, then 16 × 6 = 96."
+      },
+      {
+        "text": "So for 20: 20 − 8 = 12, then 12 × 6 = 72. The answer is 72."
+      }
+    ],
+    "pool": "practice",
+    "signature": "1b118a6220b42ac8"
+  },
+  {
+    "id": "NA-0008",
+    "subtest": "NA",
+    "difficulty": 2,
+    "ruleTags": [
+      "divide-then-add"
+    ],
+    "seed": 5053,
+    "stem": {
+      "kind": "numbers",
+      "text": "[40 → 14]  [68 → 21]  [52 → ?]"
+    },
+    "options": [
+      {
+        "kind": "text",
+        "text": "26"
+      },
+      {
+        "kind": "text",
+        "text": "14"
+      },
+      {
+        "kind": "text",
+        "text": "18"
+      },
+      {
+        "kind": "text",
+        "text": "17"
+      },
+      {
+        "kind": "text",
+        "text": "13"
+      }
+    ],
+    "answerIndex": 3,
+    "explanation": [
+      {
+        "text": "The rule is: divide by 4, then add 4."
+      },
+      {
+        "text": "Check the first pair: 40 ÷ 4 = 10, then 10 + 4 = 14."
+      },
+      {
+        "text": "Check the second pair: 68 ÷ 4 = 17, then 17 + 4 = 21."
+      },
+      {
+        "text": "So for 52: 52 ÷ 4 = 13, then 13 + 4 = 17. The answer is 17."
+      }
+    ],
+    "pool": "practice",
+    "signature": "80c36ffe3d1e459b"
+  },
+  {
+    "id": "NA-0009",
+    "subtest": "NA",
+    "difficulty": 3,
+    "ruleTags": [
+      "square-then-add"
+    ],
+    "seed": 5060,
+    "stem": {
+      "kind": "numbers",
+      "text": "[8 → 73]  [6 → 45]  [4 → ?]"
+    },
+    "options": [
+      {
+        "kind": "text",
+        "text": "29"
+      },
+      {
+        "kind": "text",
+        "text": "21"
+      },
+      {
+        "kind": "text",
+        "text": "16"
+      },
+      {
+        "kind": "text",
+        "text": "28"
+      },
+      {
+        "kind": "text",
+        "text": "25"
+      }
+    ],
+    "answerIndex": 4,
+    "explanation": [
+      {
+        "text": "The rule is: square the number, then add 9."
+      },
+      {
+        "text": "Check the first pair: 8 × 8 = 64, then 64 + 9 = 73."
+      },
+      {
+        "text": "Check the second pair: 6 × 6 = 36, then 36 + 9 = 45."
+      },
+      {
+        "text": "So for 4: 4 × 4 = 16, then 16 + 9 = 25. The answer is 25."
+      }
+    ],
+    "pool": "practice",
+    "signature": "0678d43c330aea83"
+  },
+  {
+    "id": "NA-0010",
+    "subtest": "NA",
+    "difficulty": 3,
+    "ruleTags": [
+      "square-plus-number"
+    ],
+    "seed": 5061,
+    "stem": {
+      "kind": "numbers",
+      "text": "[4 → 20]  [15 → 240]  [11 → ?]"
+    },
+    "options": [
+      {
+        "kind": "text",
+        "text": "143"
+      },
+      {
+        "kind": "text",
+        "text": "121"
+      },
+      {
+        "kind": "text",
+        "text": "130"
+      },
+      {
+        "kind": "text",
+        "text": "110"
+      },
+      {
+        "kind": "text",
+        "text": "132"
+      }
+    ],
+    "answerIndex": 4,
+    "explanation": [
+      {
+        "text": "The rule is: square the number, then add the number you started with."
+      },
+      {
+        "text": "Check the first pair: 4 × 4 = 16, then 16 + 4 = 20."
+      },
+      {
+        "text": "Check the second pair: 15 × 15 = 225, then 225 + 15 = 240."
+      },
+      {
+        "text": "So for 11: 11 × 11 = 121, then 121 + 11 = 132. The answer is 132."
+      }
+    ],
+    "pool": "practice",
+    "signature": "3a97480d4094d8d2"
+  },
+  {
+    "id": "NS-0001",
+    "subtest": "NS",
+    "difficulty": 1,
+    "ruleTags": [
+      "interleaved"
+    ],
+    "seed": 7000,
+    "stem": {
+      "kind": "numbers",
+      "text": "8, 50, 14, 59, 20, 68, 26, ?"
+    },
+    "options": [
+      {
+        "kind": "text",
+        "text": "78"
+      },
+      {
+        "kind": "text",
+        "text": "86"
+      },
+      {
+        "kind": "text",
+        "text": "74"
+      },
+      {
+        "kind": "text",
+        "text": "77"
+      },
+      {
+        "kind": "text",
+        "text": "73"
+      }
+    ],
+    "answerIndex": 3,
+    "explanation": [
+      {
+        "text": "Two series take turns. One is 8, 14, 20, 26."
+      },
+      {
+        "text": "The other is 50, 59, 68, changing by +9 each time."
+      },
+      {
+        "text": "The missing number belongs to the second series: 68 + 9 = 77."
+      },
+      {
+        "text": "The missing number is 77."
+      }
+    ],
+    "pool": "practice",
+    "signature": "4ddc7983cd27d42d"
+  },
+  {
+    "id": "NS-0002",
+    "subtest": "NS",
+    "difficulty": 1,
+    "ruleTags": [
+      "shrinking-numbers"
+    ],
+    "seed": 7003,
+    "stem": {
+      "kind": "numbers",
+      "text": "161, 159, 155, 149, 141, ?"
+    },
+    "options": [
+      {
+        "kind": "text",
+        "text": "132"
+      },
+      {
+        "kind": "text",
+        "text": "131"
+      },
+      {
+        "kind": "text",
+        "text": "135"
+      },
+      {
+        "kind": "text",
+        "text": "129"
+      },
+      {
+        "kind": "text",
+        "text": "133"
+      }
+    ],
+    "answerIndex": 1,
+    "explanation": [
+      {
+        "text": "The gaps between the numbers are 2, 4, 6, 8: each gap is 2 bigger than the last."
+      },
+      {
+        "text": "The next gap is 10, and 141 − 10 = 131."
+      },
+      {
+        "text": "The missing number is 131."
+      }
+    ],
+    "pool": "practice",
+    "signature": "afb7905d03cf0c0e"
+  },
+  {
+    "id": "NS-0003",
+    "subtest": "NS",
+    "difficulty": 1,
+    "ruleTags": [
+      "alternating-add-subtract"
+    ],
+    "seed": 7004,
+    "stem": {
+      "kind": "numbers",
+      "text": "27, 34, 31, 38, 35, 42, ?"
+    },
+    "options": [
+      {
+        "kind": "text",
+        "text": "39"
+      },
+      {
+        "kind": "text",
+        "text": "36"
+      },
+      {
+        "kind": "text",
+        "text": "45"
+      },
+      {
+        "kind": "text",
+        "text": "35"
+      },
+      {
+        "kind": "text",
+        "text": "49"
+      }
+    ],
+    "answerIndex": 0,
+    "explanation": [
+      {
+        "text": "The steps take turns: add 7, then subtract 3."
+      },
+      {
+        "text": "The next step is subtract 3: 42 − 3 = 39."
+      },
+      {
+        "text": "The missing number is 39."
+      }
+    ],
+    "pool": "practice",
+    "signature": "e3693d15d1aab70d"
+  },
+  {
+    "id": "NS-0004",
+    "subtest": "NS",
+    "difficulty": 2,
+    "ruleTags": [
+      "squares-shifted"
+    ],
+    "seed": 7031,
+    "stem": {
+      "kind": "numbers",
+      "text": "54, 69, 86, 105, 126, 149, ?"
+    },
+    "options": [
+      {
+        "kind": "text",
+        "text": "174"
+      },
+      {
+        "kind": "text",
+        "text": "179"
+      },
+      {
+        "kind": "text",
+        "text": "172"
+      },
+      {
+        "kind": "text",
+        "text": "164"
+      },
+      {
+        "kind": "text",
+        "text": "169"
+      }
+    ],
+    "answerIndex": 0,
+    "explanation": [
+      {
+        "text": "These are square numbers + 5, starting from 7 × 7."
+      },
+      {
+        "text": "13 × 13 + 5 = 174."
+      },
+      {
+        "text": "The missing number is 174."
+      }
+    ],
+    "pool": "practice",
+    "signature": "689037510667b0cb"
+  },
+  {
+    "id": "NS-0005",
+    "subtest": "NS",
+    "difficulty": 2,
+    "ruleTags": [
+      "doubling-differences"
+    ],
+    "seed": 7032,
+    "stem": {
+      "kind": "numbers",
+      "text": "24, 30, 42, 66, 114, ?"
+    },
+    "options": [
+      {
+        "kind": "text",
+        "text": "214"
+      },
+      {
+        "kind": "text",
+        "text": "162"
+      },
+      {
+        "kind": "text",
+        "text": "210"
+      },
+      {
+        "kind": "text",
+        "text": "216"
+      },
+      {
+        "kind": "text",
+        "text": "204"
+      }
+    ],
+    "answerIndex": 2,
+    "explanation": [
+      {
+        "text": "The gaps are 6, 12, 24, 48: each gap is double the one before."
+      },
+      {
+        "text": "The next gap is 96, and 114 + 96 = 210."
+      },
+      {
+        "text": "The missing number is 210."
+      }
+    ],
+    "pool": "practice",
+    "signature": "d1381a9a2dc1e09d"
+  },
+  {
+    "id": "NS-0006",
+    "subtest": "NS",
+    "difficulty": 2,
+    "ruleTags": [
+      "multiply-then-adjust"
+    ],
+    "seed": 7033,
+    "stem": {
+      "kind": "numbers",
+      "text": "8, 17, 35, 71, 143, ?"
+    },
+    "options": [
+      {
+        "kind": "text",
+        "text": "285"
+      },
+      {
+        "kind": "text",
+        "text": "215"
+      },
+      {
+        "kind": "text",
+        "text": "290"
+      },
+      {
+        "kind": "text",
+        "text": "287"
+      },
+      {
+        "kind": "text",
+        "text": "288"
+      }
+    ],
+    "answerIndex": 3,
+    "explanation": [
+      {
+        "text": "Each number is the one before multiplied by 2, + 1."
+      },
+      {
+        "text": "143 × 2 + 1 = 287."
+      },
+      {
+        "text": "The missing number is 287."
+      }
+    ],
+    "pool": "practice",
+    "signature": "93bd87fa3058245f"
+  },
+  {
+    "id": "NS-0007",
+    "subtest": "NS",
+    "difficulty": 2,
+    "ruleTags": [
+      "sum-of-previous-two"
+    ],
+    "seed": 7034,
+    "stem": {
+      "kind": "numbers",
+      "text": "6, 9, 15, 24, 39, 63, ?"
+    },
+    "options": [
+      {
+        "kind": "text",
+        "text": "102"
+      },
+      {
+        "kind": "text",
+        "text": "105"
+      },
+      {
+        "kind": "text",
+        "text": "126"
+      },
+      {
+        "kind": "text",
+        "text": "87"
+      },
+      {
+        "kind": "text",
+        "text": "97"
+      }
+    ],
+    "answerIndex": 0,
+    "explanation": [
+      {
+        "text": "Each number is the sum of the two before it."
+      },
+      {
+        "text": "39 + 63 = 102."
+      },
+      {
+        "text": "The missing number is 102."
+      }
+    ],
+    "pool": "practice",
+    "signature": "c8fe746c7b591474"
+  },
+  {
+    "id": "NS-0008",
+    "subtest": "NS",
+    "difficulty": 2,
+    "ruleTags": [
+      "doubling-differences"
+    ],
+    "seed": 7035,
+    "stem": {
+      "kind": "numbers",
+      "text": "25, 31, 43, 67, 115, ?"
+    },
+    "options": [
+      {
+        "kind": "text",
+        "text": "163"
+      },
+      {
+        "kind": "text",
+        "text": "211"
+      },
+      {
+        "kind": "text",
+        "text": "217"
+      },
+      {
+        "kind": "text",
+        "text": "206"
+      },
+      {
+        "kind": "text",
+        "text": "205"
+      }
+    ],
+    "answerIndex": 1,
+    "explanation": [
+      {
+        "text": "The gaps are 6, 12, 24, 48: each gap is double the one before."
+      },
+      {
+        "text": "The next gap is 96, and 115 + 96 = 211."
+      },
+      {
+        "text": "The missing number is 211."
+      }
+    ],
+    "pool": "practice",
+    "signature": "32082c701ba3bcb8"
+  },
+  {
+    "id": "NS-0009",
+    "subtest": "NS",
+    "difficulty": 3,
+    "ruleTags": [
+      "cubes-shifted"
+    ],
+    "seed": 7062,
+    "stem": {
+      "kind": "numbers",
+      "text": "2, 9, 28, 65, 126, ?"
+    },
+    "options": [
+      {
+        "kind": "text",
+        "text": "215"
+      },
+      {
+        "kind": "text",
+        "text": "222"
+      },
+      {
+        "kind": "text",
+        "text": "217"
+      },
+      {
+        "kind": "text",
+        "text": "223"
+      },
+      {
+        "kind": "text",
+        "text": "211"
+      }
+    ],
+    "answerIndex": 2,
+    "explanation": [
+      {
+        "text": "These are cube numbers + 1, starting from 1 × 1 × 1."
+      },
+      {
+        "text": "6 × 6 × 6 + 1 = 217; the number before it was 126."
+      },
+      {
+        "text": "The missing number is 217."
+      }
+    ],
+    "pool": "practice",
+    "signature": "a96adec70719e7f8"
+  },
+  {
+    "id": "NS-0010",
+    "subtest": "NS",
+    "difficulty": 3,
+    "ruleTags": [
+      "alternating-multiply"
+    ],
+    "seed": 7063,
+    "stem": {
+      "kind": "numbers",
+      "text": "9, 27, 22, 66, 61, 183, ?"
+    },
+    "options": [
+      {
+        "kind": "text",
+        "text": "178"
+      },
+      {
+        "kind": "text",
+        "text": "173"
+      },
+      {
+        "kind": "text",
+        "text": "177"
+      },
+      {
+        "kind": "text",
+        "text": "183"
+      },
+      {
+        "kind": "text",
+        "text": "188"
+      }
+    ],
+    "answerIndex": 0,
+    "explanation": [
+      {
+        "text": "The steps take turns: multiply by 3, then subtract 5."
+      },
+      {
+        "text": "The next step is subtract 5: 183 − 5 = 178."
+      },
+      {
+        "text": "The missing number is 178."
+      }
+    ],
+    "pool": "practice",
+    "signature": "b101ba0e987ebf36"
+  }
+]

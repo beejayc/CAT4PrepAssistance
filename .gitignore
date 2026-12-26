@@ -7,3 +7,6 @@ playwright-report/
 .env*
 *.log
 .DS_Store
+
+# Third-party school material with personal details: never commit
+docs/sampleguide/

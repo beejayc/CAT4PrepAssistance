@@ -62,9 +62,15 @@ This is the approved blueprint for whoever builds, including a smaller model. Pr
 - Tests: exam totals are 168 and 72; the schema rejects 4 options, duplicate options and a bad `answerIndex`.
 - Human check: read the PRD; `git status` shows only project files.
 
+## Reference level (applies to Phases 1-4)
+- Match the school sample paper in `docs/sampleguide/` (git-ignored; never commit it or copy its questions). Read it before writing a generator.
+- Number: no single-operation rules. NA uses two-step rules and powers; NS uses changing gaps, two-step, alternating, interleaved, squares and cubes. Wrong options are close and include traps.
+- FC: often two rules at once. FM: mostly 3x3, with two or three changes. FA: 1-3 folds including diagonals. FR: target keeps its size and orientation.
+- VC and VA: precise, older-reader vocabulary; wrong options share the theme but miss one qualifier.
+
 ## Phase 1: Number questions (NA, NS)
-- NA: two worked pairs, then `[e -> ?]`. Rules: add, subtract, multiply, divide, square, and two-step combinations.
-- NS: constant step, multiply, alternating operations, interleaved series, growing differences, sum of previous two.
+- NA: two worked pairs, then `[e -> ?]`. Rules: two-step combinations, fractions, and squares or cubes with an adjustment.
+- NS: changing and doubling gaps, multiply then adjust, alternating operations, interleaved series, shifted squares and cubes, sum of previous two.
 - Distractors come from real mistakes: wrong operation, only one step applied, off by one step.
 - The solver is a separate file and must not import the generator. It tries every rule in its bounded list that fits the given numbers.
 - Reject if the solver disagrees with the key, or another fitting rule leads to a different listed option.

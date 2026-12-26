@@ -22,6 +22,11 @@ Checked 26 December 2026. Used for format only; no questions are copied from any
 
 Sources: [TestPrep-Online Level F](https://testprep-online.com/cat4-level-f) (first six subtests), [WikiJob Level F](https://wikijob.co.uk/aptitude-tests/school-assessment-tests/the-cat4-cognitive-abilities-test-level-f) (FA and FR). A different WikiJob guide mentions a raw score out of 130, which conflicts with 168.
 
+## School sample paper (held locally, not in git)
+The family's study guide and 64-question sample paper set the difficulty target. They have the same eight subtests, counts and timings as above. They say Figure Recognition targets keep their size and orientation, wrong answers are not penalised, and rough paper is allowed for the two number subtests only.
+
+**Open question:** both documents are for **Level E**, while this project says Level F. GL's table gives Level E to students now in US 7th grade and Level F to those in 8th. A student applying to *enter* Grade 8 would normally sit Level E. Confirm the level with the school.
+
 ## Not confirmed
 GL's support pages refused automated access (HTTP 403), so these are assumptions:
 - Whether students can return to earlier questions within a subtest. The app allows it; `ALLOW_BACK_WITHIN_SUBTEST` in `shared/exam.ts` marks this.
