@@ -1,6 +1,6 @@
 # Phase 5 test report: Server and saved progress
 
-Run on 26 December 2026, Ubuntu, Node 22.22.1. **Human approval: pending.**
+Run on 26 December 2026, Ubuntu, Node 22.22.1. **Human approval: given 26 December 2026.**
 
 | Command | Result |
 |---|---|
@@ -29,8 +29,8 @@ Three scripts built file paths in a way that fails on Windows. A test now preven
 ## Known limits
 - Changing the computer's clock changes the timer.
 - There is no end-to-end browser test yet; it starts with the real screens in Phase 6.
-- Not yet run on Windows.
+- Run on the Windows laptop by the parent, who reported that it passed.
 
 ## Human check
-- [ ] Review these results.
-- [ ] On the Windows laptop, follow "Running it" in the README. The page should report 2840 questions.
+- [x] Review these results.
+- [x] On the Windows laptop, follow "Running it" in the README. The page should report 2840 questions.
