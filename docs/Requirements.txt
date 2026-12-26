@@ -1,0 +1,12 @@
+
+Project  Notes:
+Build a web app for helping 8th grader prepare for CAT4 Level F exam preparation. 
+/docs contains the exam format. Do a websearch to collect all information about the examination, 
+App features:
+
+1) Fully buildable and runnable in different machines 
+2) No LLM access for running the app live.  Collect all  web information for creating a knowledge bank of questions buring build (it has web and LLM access during bulld)
+3) Claude code harness can be used for building the knowledge source question bank 
+4) App must support Live Exam time mode and also untimed practice mode mimcing real examination
+5) Option for study or practice mode to practice each section. Option to print out each section practice questions along with answer keys. Pre generate these in knowledge bank. 
+6) Target time line for using this app is 2 moths as a pereparoty guide. So prepare enough knowledge bank to randomly sample during live run or ability to generate questions by running programs

@@ -1,0 +1,43 @@
+export const SUBTEST_CODES = ['FC', 'FM', 'VC', 'VA', 'NA', 'NS', 'FA', 'FR'] as const;
+export type SubtestCode = (typeof SUBTEST_CODES)[number];
+export type Battery = 'Non-Verbal' | 'Verbal' | 'Quantitative' | 'Spatial';
+
+export interface Subtest {
+  code: SubtestCode;
+  name: string;
+  battery: Battery;
+  part: 1 | 2 | 3;
+  questions: number;
+  minutes: number;
+}
+
+/** Level F structure in exam order. Sources: docs/exam-format.md. */
+export const EXAM: readonly Subtest[] = [
+  { code: 'FC', name: 'Figure Classification', battery: 'Non-Verbal', part: 1, questions: 24, minutes: 10 },
+  { code: 'FM', name: 'Figure Matrices', battery: 'Non-Verbal', part: 1, questions: 24, minutes: 10 },
+  { code: 'VC', name: 'Verbal Classification', battery: 'Verbal', part: 2, questions: 24, minutes: 8 },
+  { code: 'VA', name: 'Verbal Analogies', battery: 'Verbal', part: 2, questions: 24, minutes: 8 },
+  { code: 'NA', name: 'Number Analogies', battery: 'Quantitative', part: 2, questions: 18, minutes: 10 },
+  { code: 'NS', name: 'Number Series', battery: 'Quantitative', part: 3, questions: 18, minutes: 8 },
+  { code: 'FA', name: 'Figure Analysis', battery: 'Spatial', part: 3, questions: 18, minutes: 9 },
+  { code: 'FR', name: 'Figure Recognition', battery: 'Spatial', part: 3, questions: 18, minutes: 9 },
+];
+
+/** Unconfirmed for the real test, so it is kept as one switch. */
+export const ALLOW_BACK_WITHIN_SUBTEST = true;
+
+export const MOCK_COUNT = 5;
+export const PRACTICE_PER_SUBTEST = 250;
+
+export function getSubtest(code: SubtestCode): Subtest {
+  const subtest = EXAM.find((s) => s.code === code);
+  if (!subtest) throw new Error(`Unknown subtest: ${code}`);
+  return subtest;
+}
+
+/** Questions the bank must hold for one subtest: practice plus all locked mocks. */
+export function requiredCount(code: SubtestCode): number {
+  return PRACTICE_PER_SUBTEST + MOCK_COUNT * getSubtest(code).questions;
+}
+
+export const BANK_TOTAL = SUBTEST_CODES.reduce((total, code) => total + requiredCount(code), 0);
