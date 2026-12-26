@@ -291,3 +291,17 @@ describe('choosing timed or untimed', () => {
     expect((await mock(false)).body).toMatchObject({ id: body.id, timed: true });
   });
 });
+
+describe('figures behind the progress page', () => {
+  it('lists each counted section with its date, score and time', async () => {
+    const { body } = await practice();
+    const [a, b] = body.sections[0].questions.map((q: { id: string }) => byId.get(q.id)!);
+    await answer(body.id, 0, a!.id, a!.answerIndex, 3000);
+    await answer(body.id, 0, b!.id, (b!.answerIndex + 1) % 5, 5000);
+    expect((await s.call('GET', '/api/progress')).body.sections).toEqual([]);
+    await s.call('POST', section(body.id, 0, '/submit'));
+    expect((await s.call('GET', '/api/progress')).body.sections).toEqual([
+      { subtest: 'NS', at: s.clock.now, questions: 10, correct: 1, answered: 2, ms: 8000 },
+    ]);
+  });
+});

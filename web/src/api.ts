@@ -1,5 +1,6 @@
 import type { SubtestCode } from '../../shared/exam';
 import type { Sitting } from './mocks';
+import type { SectionRecord } from './stats';
 import type { ExplanationStep, Option, Stem } from '../../shared/types';
 
 export interface QuestionView {
@@ -61,8 +62,24 @@ async function call<T>(method: string, path: string, body?: unknown): Promise<T>
   return result as T;
 }
 
+export interface ProgressData {
+  attempts: (Sitting & { id: number; createdAt: number })[];
+  usedMocks: number[];
+  sections: SectionRecord[];
+}
+export interface Worksheet {
+  code: string;
+  subtest: SubtestCode;
+  questions: (Omit<QuestionView, 'repeat'> & { answerIndex: number; explanation: ExplanationStep[] })[];
+}
+
 export const api = {
-  progress: () => call<{ attempts: Sitting[]; usedMocks: number[] }>('GET', '/progress'),
+  progress: () => call<ProgressData>('GET', '/progress'),
+  createWorksheet: (options: { subtest: SubtestCode; difficulty: 1 | 2 | 3 | 'mixed'; count: number }) =>
+    call<Worksheet>('POST', '/worksheets', options),
+  worksheet: (code: string) => call<Worksheet>('GET', `/worksheets/${code}`),
+  exportProgress: () => call<object>('GET', '/export'),
+  importProgress: (file: unknown) => call<object>('POST', '/import', file),
   mock: (mock: number, timed: boolean) => call<AttemptView>('POST', '/mocks', { mock, timed }),
   today: () => call<AttemptView>('POST', '/today', {}),
   practice: (options: { subtest: SubtestCode; difficulty: 1 | 2 | 3 | 'mixed'; count: number; feedback: 'each' | 'end' }) =>

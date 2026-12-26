@@ -51,3 +51,31 @@ a.button.primary { color: #fff; }
 .verdict { font-weight: 700; }
 .verdict.right { color: #1b6b32; }
 .verdict.wrong, .verdict.unanswered { color: #a12222; }
+input { font: inherit; }
+.headline b { font-size: 2.4rem; }
+.trends { display: grid; grid-template-columns: repeat(auto-fill, minmax(17rem, 1fr)); gap: 1rem; }
+.trend { margin: 0; }
+.trend figcaption { font-weight: 600; font-size: .9rem; }
+.trend text { font-size: 9px; fill: #555; }
+.trend .grid { stroke: #e3e3e3; stroke-width: 1; }
+.trend .series { stroke: #2a78d6; stroke-width: 2; stroke-linecap: round; }
+.trend .dot { fill: #2a78d6; stroke: #fff; stroke-width: 2; }
+table { border-collapse: collapse; width: 100%; margin: 1.5rem 0; font-size: .9rem; font-variant-numeric: tabular-nums; }
+caption { text-align: left; font-weight: 700; font-size: 1.1rem; margin-bottom: .4rem; }
+th, td { text-align: left; padding: .3rem .5rem; border-bottom: 1px solid #ddd; }
+td.meter { background: linear-gradient(#2a78d6, #2a78d6) left bottom no-repeat; }
+
+.sheet-question, .solution { border-top: 1px solid #999; padding: .4rem 0; break-inside: avoid; }
+.sheet h2 { font-size: 1rem; margin: .2rem 0; }
+.choices { display: flex; flex-wrap: wrap; gap: 1rem; margin: .6rem 0; }
+.choice { display: flex; gap: .4rem; align-items: center; }
+.answer-line span { white-space: pre; margin-left: .5rem; font-weight: 600; }
+.answers { break-before: page; }
+@media print {
+  @page { margin: 14mm; }
+  :root { font-size: 12px; }
+  body { margin: 0; }
+  main { max-width: none; margin: 0; padding: 0; }
+  .screen-only { display: none; }
+  * { print-color-adjust: exact; -webkit-print-color-adjust: exact; }
+}

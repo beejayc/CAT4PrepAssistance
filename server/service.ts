@@ -337,6 +337,8 @@ export function createService(bank: Question[], db: Progress, dataFolder: string
     progress() {
       const attempts = db.all<Attempt>('SELECT * FROM attempts ORDER BY id');
       const totals = new Map(SUBTEST_CODES.map((code) => [code, { questions: 0, correct: 0, answered: 0, ms: 0 }]));
+      /** Every section that counts, for the trend and the figures on the progress page. */
+      const counted: { subtest: SubtestCode; at: number; questions: number; correct: number; answered: number; ms: number }[] = [];
       const summaries = attempts.map((attempt) => {
         let total = 0;
         let correct = 0;
@@ -353,10 +355,11 @@ export function createService(bank: Question[], db: Progress, dataFolder: string
           const sum = totals.get(section.subtest)!;
           sum.questions += size;
           sum.correct += right;
-          for (const r of responses.filter((x) => x.choice !== null)) {
-            sum.answered++;
-            sum.ms += r.ms;
-          }
+          const answered = responses.filter((x) => x.choice !== null);
+          const ms = answered.reduce((n, r) => n + r.ms, 0);
+          sum.answered += answered.length;
+          sum.ms += ms;
+          counted.push({ subtest: section.subtest, at: section.submitted_at, questions: size, correct: right, answered: answered.length, ms });
         }
         const finished = attempt.completed_at !== null;
         return {
@@ -380,6 +383,7 @@ export function createService(bank: Question[], db: Progress, dataFolder: string
           averageMs: t.answered ? Math.round(t.ms / t.answered) : null,
         })),
         attempts: summaries,
+        sections: counted,
         usedMocks: [
           ...new Set(attempts.filter((a) => a.type === 'mock' && sectionsOf(a.id).some((s) => s.started_at !== null)).map((a) => a.mock!)),
         ].sort(),

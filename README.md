@@ -2,7 +2,7 @@
 
 An offline practice app for one student preparing for CAT4 Level F.
 
-**Status:** Phase 7. Today's practice, section practice, lessons and mock exams work. Worksheets and the progress page come next.
+**Status:** Phase 8. All the planned screens work. The release checks come next.
 
 - [Requirements](docs/PRD.md)
 - [Build plan](docs/PLAN.md)

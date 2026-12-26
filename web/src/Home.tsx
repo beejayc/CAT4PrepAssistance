@@ -13,8 +13,8 @@ export function Home() {
         <a href="#/practice">Section practice</a>
         <a href="#/lessons">Lessons</a>
         <a href="#/mocks">Mock exams</a>
-        <span>Worksheets<small>coming soon</small></span>
-        <span>Progress<small>coming soon</small></span>
+        <a href="#/worksheets">Worksheets</a>
+        <a href="#/progress">Progress</a>
       </nav>
       {error && <p role="alert">{error}</p>}
     </>

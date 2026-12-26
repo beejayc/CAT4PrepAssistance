@@ -5,8 +5,11 @@ import { Home } from './Home';
 import { LessonList, LessonPage } from './Lessons';
 import { MockList } from './MockList';
 import { PracticeSetup } from './PracticeSetup';
+import { Progress } from './Progress';
 import { Review } from './Review';
 import { Session } from './Session';
+import { Sheet } from './Sheet';
+import { Worksheets } from './Worksheets';
 import './styles.css';
 
 /** The address after # picks the screen, so reloading the page stays where it was. */
@@ -24,9 +27,12 @@ function App() {
   const [, page = '', argument = ''] = hash.split('/');
   return (
     <main>
-      {page && <p><a href="#/">Home</a></p>}
+      {page && <p className="screen-only"><a href="#/">Home</a></p>}
       {page === 'practice' ? <PracticeSetup />
         : page === 'review' ? <Review key={argument} id={Number(argument)} />
+        : page === 'worksheets' ? <Worksheets />
+        : page === 'worksheet' ? <Sheet key={argument} code={argument} />
+        : page === 'progress' ? <Progress />
         : page === 'mocks' ? <MockList />
         : page === 'session' ? <Session key={argument} id={Number(argument)} />
         : page === 'lessons' ? <LessonList />
