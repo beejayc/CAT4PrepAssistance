@@ -1,0 +1,116 @@
+[
+ {
+  "id": "lesson-vc-1",
+  "subtest": "VC",
+  "difficulty": 1,
+  "relationship": "bending-the-body",
+  "words": [
+   "kneel",
+   "crouch",
+   "squat"
+  ],
+  "answer": "stoop",
+  "distractors": [
+   "stride",
+   "leap",
+   "sprint",
+   "march"
+  ],
+  "explanation": "Kneeling, crouching, squatting and stooping all lower the body by bending. The others are ways of moving along or upwards."
+ },
+ {
+  "id": "lesson-vc-2",
+  "subtest": "VC",
+  "difficulty": 2,
+  "relationship": "fixed-quantities",
+  "words": [
+   "dozen",
+   "pair",
+   "score"
+  ],
+  "answer": "gross",
+  "distractors": [
+   "half",
+   "number",
+   "several",
+   "many"
+  ],
+  "explanation": "A pair is 2, a dozen 12, a score 20 and a gross 144: each names an exact number. Several and many do not."
+ },
+ {
+  "id": "lesson-vc-3",
+  "subtest": "VC",
+  "difficulty": 3,
+  "relationship": "slow-escape-of-liquid",
+  "words": [
+   "trickle",
+   "seep",
+   "ooze"
+  ],
+  "answer": "leak",
+  "distractors": [
+   "gush",
+   "splash",
+   "pour",
+   "soak"
+  ],
+  "explanation": "Trickle, seep, ooze and leak all describe liquid escaping or moving slowly in small amounts. Gushing and pouring are fast, and splashing and soaking are not ways of escaping slowly."
+ },
+ {
+  "id": "lesson-va-1",
+  "subtest": "VA",
+  "difficulty": 1,
+  "relationship": "clothing-and-body-part",
+  "words": [
+   "glove",
+   "hand",
+   "sock"
+  ],
+  "answer": "foot",
+  "distractors": [
+   "shoe",
+   "leg",
+   "heel",
+   "knee"
+  ],
+  "explanation": "A glove is made to cover a hand, and a sock is made to cover a foot. A heel is only part of what it covers."
+ },
+ {
+  "id": "lesson-va-2",
+  "subtest": "VA",
+  "difficulty": 2,
+  "relationship": "stronger-degree",
+  "words": [
+   "damp",
+   "drenched",
+   "warm"
+  ],
+  "answer": "scalding",
+  "distractors": [
+   "mild",
+   "cosy",
+   "dry",
+   "sunny"
+  ],
+  "explanation": "Drenched is an extreme form of damp, and scalding is an extreme form of warm."
+ },
+ {
+  "id": "lesson-va-3",
+  "subtest": "VA",
+  "difficulty": 3,
+  "relationship": "maker-and-written-work",
+  "words": [
+   "author",
+   "manuscript",
+   "composer"
+  ],
+  "answer": "score",
+  "distractors": [
+   "orchestra",
+   "instrument",
+   "concert",
+   "baton"
+  ],
+  "explanation": "An author writes a manuscript, and a composer writes a score. The other words are connected with music but are not what the composer writes."
+ }
+]

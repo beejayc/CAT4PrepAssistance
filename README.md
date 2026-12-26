@@ -2,7 +2,7 @@
 
 An offline practice app for one student preparing for CAT4 Level F.
 
-**Status:** Phase 5 (server and saved progress). The practice screens come in Phase 6.
+**Status:** Phase 6. Today's practice, section practice and lessons work. Mock exams, worksheets and the progress page come next.
 
 - [Requirements](docs/PRD.md)
 - [Build plan](docs/PLAN.md)
@@ -32,6 +32,7 @@ npm run bank:generate   # data/questions/*.jsonl from the generators and validat
 npm run bank:build      # data/bank.db from those files
 npm run bank:validate   # recheck every question
 npm run bank:review     # docs/samples/bank-review.html, random questions to spot-check
+npm run lessons:build   # shared/lesson-examples.json, the worked examples in the lessons
 ```
 Regenerating after a withdrawal reshuffles the mocks and practice pools, so avoid it in the middle of a mock. Saved progress follows each question, not its number.
 
@@ -45,6 +46,6 @@ npm install
 npm run verify
 ```
 
-`verify` runs the type check, all tests, a recheck of every question in `data/bank.db` and the web build. Each phase ends with a report in `docs/test-reports/` and a human check before anything is committed.
+`verify` runs the type check, all tests, a recheck of every question in `data/bank.db`, the web build and the browser tests. The browser tests use the installed Google Chrome (set `PW_CHANNEL=msedge` to use Edge). Running the app does not need them. Each phase ends with a report in `docs/test-reports/` and a human check before anything is committed.
 
 This is an independent project, not affiliated with or endorsed by GL Assessment.

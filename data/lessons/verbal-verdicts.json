@@ -1,0 +1,34 @@
+{
+ "items": [
+  {
+   "ref": "q001",
+   "answer": "stoop",
+   "alsoDefensible": []
+  },
+  {
+   "ref": "q002",
+   "answer": "gross",
+   "alsoDefensible": []
+  },
+  {
+   "ref": "q003",
+   "answer": "leak",
+   "alsoDefensible": []
+  },
+  {
+   "ref": "q004",
+   "answer": "scalding",
+   "alsoDefensible": []
+  },
+  {
+   "ref": "q005",
+   "answer": "score",
+   "alsoDefensible": []
+  },
+  {
+   "ref": "q006",
+   "answer": "foot",
+   "alsoDefensible": []
+  }
+ ]
+}

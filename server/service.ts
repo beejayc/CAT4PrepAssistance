@@ -4,6 +4,7 @@ import { join } from 'node:path';
 import { ALLOW_BACK_WITHIN_SUBTEST, EXAM, MOCK_COUNT, SUBTEST_CODES, getSubtest, type SubtestCode } from '../shared/exam';
 import { createRandom } from '../shared/random';
 import type { Question } from '../shared/types';
+import { planToday, type Marked } from './daily';
 import type { Progress } from './db';
 import { check } from './errors';
 import { pickQuestions, type Picked } from './sampling';
@@ -11,7 +12,7 @@ import { EXPORT_VERSION, readImport } from './transfer';
 
 interface Attempt {
   id: number;
-  type: 'practice' | 'mock';
+  type: 'practice' | 'today' | 'mock';
   mock: number | null;
   timed: number;
   retake: number;
@@ -45,6 +46,9 @@ const MAX_COUNT = { practice: 250, worksheet: 100 };
 const isSubtest = (v: unknown): v is SubtestCode => (SUBTEST_CODES as readonly unknown[]).includes(v);
 const isLevel = (v: unknown): v is 1 | 2 | 3 | 'mixed' => v === 1 || v === 2 || v === 3 || v === 'mixed';
 const isCount = (v: unknown, max: number): v is number => Number.isInteger(v) && (v as number) >= 1 && (v as number) <= max;
+
+const feedbackFor = (q: Question, choice: number | null) =>
+  ({ correct: choice === q.answerIndex, answerIndex: q.answerIndex, explanation: q.explanation });
 
 /** What the app may know about a question before it is marked. */
 const view = (q: Question, repeat: boolean) => ({ id: q.id, subtest: q.subtest, stem: q.stem, options: q.options, repeat });
@@ -110,15 +114,19 @@ export function createService(bank: Question[], db: Progress, dataFolder: string
     if (due.length) db.transaction(() => due.forEach((s) => close(s, s.deadline_at!)));
   }
 
-  function sectionView(section: Section) {
+  function sectionView(section: Section, feedback: Attempt['feedback']) {
     const status = section.submitted_at !== null ? 'submitted' : section.started_at !== null ? 'open' : 'waiting';
     const open = status === 'open';
     const picked = open ? questionsOf(section) : null;
     const answers: Record<string, number> = {};
+    // What has already been shown, so that a resumed session can show it again.
+    const shown: Record<string, ReturnType<typeof feedbackFor>> = {};
     if (open) {
       for (const r of responsesOf(section.id)) {
         const q = bySignature.get(r.signature);
-        if (q && r.choice !== null) answers[q.id] = r.choice;
+        if (!q || r.choice === null) continue;
+        answers[q.id] = r.choice;
+        if (feedback === 'each') shown[q.id] = feedbackFor(q, r.choice);
       }
     }
     return {
@@ -127,6 +135,7 @@ export function createService(bank: Question[], db: Progress, dataFolder: string
       status,
       questions: picked?.map(({ question, repeat }) => view(question, repeat)) ?? null,
       answers,
+      feedback: shown,
       startedAt: section.started_at,
       deadlineAt: section.deadline_at,
       remainingMs: open && section.deadline_at !== null ? Math.max(0, section.deadline_at - now()) : null,
@@ -141,7 +150,7 @@ export function createService(bank: Question[], db: Progress, dataFolder: string
     retake: attempt.retake === 1,
     feedback: attempt.feedback,
     completed: attempt.completed_at !== null,
-    sections: sectionsOf(attempt.id).map(sectionView),
+    sections: sectionsOf(attempt.id).map((s) => sectionView(s, attempt.feedback)),
   });
 
   const insertAttempt = (type: Attempt['type'], mock: number | null, timed: boolean, retake: boolean, feedback: Attempt['feedback']) =>
@@ -207,6 +216,27 @@ export function createService(bank: Question[], db: Progress, dataFolder: string
       });
     },
 
+    /** Carries on with today's unfinished session, or starts a new one. */
+    startToday() {
+      const day = (at: number) => new Date(at).toDateString();
+      return db.transaction(() => {
+        const unfinished = db
+          .all<Attempt>("SELECT * FROM attempts WHERE type = 'today' AND completed_at IS NULL ORDER BY id DESC")
+          .find((a) => day(a.created_at) === day(now()));
+        if (unfinished) return attemptView(unfinished);
+        const history = db.all<Marked>(
+          `SELECT r.signature, r.correct, r.answered_at AS at FROM responses r
+           JOIN attempt_sections s ON s.id = r.section_id JOIN attempts a ON a.id = s.attempt_id
+           WHERE a.retake = 0`,
+        );
+        const plan = planToday({ pool: bank, history, lastSeen: lastSeen(), now: now(), random: newRandom() });
+        const id = insertAttempt('today', null, false, false, 'each');
+        plan.forEach(({ subtest, picked }, position) => insertSection(id, position, subtest, picked));
+        open(getSection(id, 0));
+        return attemptView(getAttempt(id));
+      });
+    },
+
     startMock(input: Record<string, unknown>) {
       const { mock, timed } = input;
       check(isCount(mock, MOCK_COUNT), `Choose a mock from 1 to ${MOCK_COUNT}.`);
@@ -235,7 +265,7 @@ export function createService(bank: Question[], db: Progress, dataFolder: string
           check(earlier.every((s) => s.submitted_at !== null), 'Finish the earlier sections first.', 409);
           open(section);
         }
-        return sectionView(getSection(id, position));
+        return sectionView(getSection(id, position), getAttempt(id).feedback);
       });
     },
 
@@ -255,7 +285,7 @@ export function createService(bank: Question[], db: Progress, dataFolder: string
       // Once feedback has been shown, or if going back is not allowed, an answer is final.
       check(!answered || (attempt.feedback === 'end' && ALLOW_BACK_WITHIN_SUBTEST), 'This question is already answered.', 409);
 
-      const correct = attempt.type === 'practice' ? Number(choice === question.answerIndex) : null;
+      const correct = attempt.type !== 'mock' ? Number(choice === question.answerIndex) : null;
       db.run(
         `INSERT INTO responses VALUES (?, ?, ?, ?, ?, ?)
          ON CONFLICT (section_id, signature) DO UPDATE SET
@@ -263,7 +293,7 @@ export function createService(bank: Question[], db: Progress, dataFolder: string
         section.id, question.signature, choice as number | null, correct, ms as number, now(),
       );
       if (attempt.feedback === 'each' && choice !== null) {
-        return { saved: true, correct: correct === 1, answerIndex: question.answerIndex, explanation: question.explanation };
+        return { saved: true, ...feedbackFor(question, choice as number) };
       }
       return { saved: true };
     },
@@ -305,7 +335,7 @@ export function createService(bank: Question[], db: Progress, dataFolder: string
         let total = 0;
         let correct = 0;
         // Unfinished mocks and retakes do not count towards accuracy or pace.
-        const counts = attempt.retake === 0 && (attempt.type === 'practice' || attempt.completed_at !== null);
+        const counts = attempt.retake === 0 && (attempt.type !== 'mock' || attempt.completed_at !== null);
         for (const section of sectionsOf(attempt.id)) {
           if (section.submitted_at === null) continue;
           const responses = responsesOf(section.id);

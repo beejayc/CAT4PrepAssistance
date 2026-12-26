@@ -9,7 +9,8 @@
     "noUncheckedIndexedAccess": true,
     "noEmit": true,
     "skipLibCheck": true,
-    "types": ["node"]
+    "resolveJsonModule": true,
+    "types": ["node", "vite/client"]
   },
-  "include": ["shared", "scripts", "server", "web", "tests"]
+  "include": ["shared", "scripts", "server", "web", "tests", "playwright.config.ts"]
 }

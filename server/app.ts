@@ -43,6 +43,10 @@ export function createApp({ bank, dataFolder, now = Date.now, webFolder }: AppOp
   });
 
   app.post('/api/practice', (req, res) => void res.json(service.startPractice(body(req))));
+  app.post('/api/today', (req, res) => {
+    body(req);
+    res.json(service.startToday());
+  });
   app.post('/api/mocks', (req, res) => void res.json(service.startMock(body(req))));
   app.get('/api/attempts/:id', (req, res) => void res.json(service.attempt(number(req.params.id))));
   app.get('/api/attempts/:id/results', (req, res) => void res.json(service.results(number(req.params.id))));

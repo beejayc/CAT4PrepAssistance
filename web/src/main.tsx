@@ -1,22 +1,32 @@
 import { StrictMode, useEffect, useState } from 'react';
 import { createRoot } from 'react-dom/client';
+import { Home } from './Home';
+import { LessonList, LessonPage } from './Lessons';
+import { PracticeSetup } from './PracticeSetup';
+import { Session } from './Session';
+import './styles.css';
 
-/** Placeholder until Phase 6: shows that the server, bank and progress file work. */
+/** The address after # picks the screen, so reloading the page stays where it was. */
 function App() {
-  const [status, setStatus] = useState('Checking the server…');
+  const [hash, setHash] = useState(location.hash);
   useEffect(() => {
-    fetch('/api/progress')
-      .then((response) => (response.ok ? response.json() : Promise.reject(new Error(response.statusText))))
-      .then((progress: { bankSize: number; attempts: unknown[] }) =>
-        setStatus(`The server is working. ${progress.bankSize} questions are ready. Saved sessions: ${progress.attempts.length}.`),
-      )
-      .catch((error: Error) => setStatus(`The server did not answer: ${error.message}`));
+    const onChange = () => {
+      setHash(location.hash);
+      scrollTo(0, 0);
+    };
+    addEventListener('hashchange', onChange);
+    return () => removeEventListener('hashchange', onChange);
   }, []);
+
+  const [, page = '', argument = ''] = hash.split('/');
   return (
-    <main style={{ font: '1.1rem/1.6 system-ui, sans-serif', maxWidth: '36rem', margin: '3rem auto', padding: '0 1rem' }}>
-      <h1>CAT4 Level F Prep</h1>
-      <p>{status}</p>
-      <p>The practice screens are not built yet.</p>
+    <main>
+      {page && <p><a href="#/">Home</a></p>}
+      {page === 'practice' ? <PracticeSetup />
+        : page === 'session' ? <Session key={argument} id={Number(argument)} />
+        : page === 'lessons' ? <LessonList />
+        : page === 'lesson' ? <LessonPage key={argument} code={argument} />
+        : <Home />}
     </main>
   );
 }
