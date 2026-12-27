@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { compare } from '../../web/src/review';
+import { compare } from '../../web/src/compare';
 
 describe('comparing an answer with the key', () => {
   it('says so when the student was right', () => {

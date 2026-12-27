@@ -17,3 +17,25 @@ describe('portability', () => {
     expect(bad).toEqual([]);
   });
 });
+
+/**
+ * Windows ignores capitals in file names, so `./Review` could load review.ts in place of
+ * Review.tsx. Names in one folder must differ by more than capitals and extension.
+ */
+describe('file names', () => {
+  it('do not clash on Windows', () => {
+    const root = fileURLToPath(new URL('../../', import.meta.url));
+    const clashes = ['web/src', 'shared', 'server', 'scripts', 'tests'].flatMap((folder) => {
+      const seen = new Map<string, string>();
+      return (readdirSync(join(root, folder), { recursive: true }) as string[])
+        .filter((file) => /\.(tsx?|jsx?)$/.test(file))
+        .flatMap((file) => {
+          const key = file.replace(/\.[^.]+$/, '').toLowerCase();
+          const other = seen.get(key);
+          seen.set(key, file);
+          return other ? [`${folder}: ${other} and ${file}`] : [];
+        });
+    });
+    expect(clashes).toEqual([]);
+  });
+});

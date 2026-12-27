@@ -26,6 +26,7 @@ Read [docs/PRD.md](docs/PRD.md) before changing behaviour and [docs/PLAN.md](doc
 - A subtest's colour is its battery's: give the element `tone(code)` from `web/src/Icon.tsx`. Figures stay black on white, and printed sheets carry no colour. Fonts are npm packages, never links.
 
 ## Traps
+- Windows ignores capitals in file names, so `Review.tsx` and `review.ts` in one folder break the build there only. A test guards this.
 - Browser tests run the built app: run `npm run build` first, or they test the old one.
 - Port 4444 may be the family's running app and `data/` their real progress. For experiments set `PORT` and `DATA_FOLDER` to spares, and stop only the server you started (stopping `npx` leaves its `node` child running).
 - Striped fills are looked up by one shared id, and Chrome draws nothing if the first match is in a closed panel. `web/src/main.tsx` keeps one at the top of the page.

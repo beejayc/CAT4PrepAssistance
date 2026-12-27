@@ -3,7 +3,7 @@ import { getSubtest } from '../../shared/exam';
 import { api, type Results } from './api';
 import { Icon, tone } from './Icon';
 import { Explanation, Options, StemView } from './Question';
-import { compare } from './review';
+import { compare } from './compare';
 
 /**
  * Goes through a finished mock one question at a time, the student's choice beside the key.
