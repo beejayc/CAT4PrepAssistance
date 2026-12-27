@@ -19,7 +19,7 @@ Read [docs/PRD.md](docs/PRD.md) before changing behaviour and [docs/PLAN.md](doc
 - Verbal questions count only with verdicts from a validator subagent that saw the blind copy, never the key.
 - A mock sends no answer or score until all eight subtests are finished. The server owns the clock.
 - Progress is stored by question `signature`, not id.
-- Scores are raw: no predicted or standardised CAT4 score anywhere.
+- Scores are raw. The one exception is the labelled home estimate on mock results (`web/src/estimate.ts`); progress, trends, practice and worksheets stay raw.
 - British spelling, with no words or references known only in the UK or only in the US.
 - All SQLite calls go through `server/db.ts`. File paths come from `fileURLToPath`, so they work on Windows.
 - `shared/render-svg.ts` is the only thing that draws figures.

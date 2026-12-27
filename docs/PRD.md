@@ -62,7 +62,7 @@ Each question must have five distinct options and exactly one defensible answer.
    - Expired subtests submit automatically. Closing or refreshing the browser does not stop the clock.
    - Students can go back, skip and change answers within the open subtest. It then locks.
    - Parts can be taken together or on different days.
-   - No score or answer appears until all eight subtests are finished. The results page then shows scores only.
+   - No score or answer appears until all eight subtests are finished. The results page then shows scores only, including the home estimate (see Scores).
    - **Review test** then shows each question with the student's choice beside the correct answer and the explanation.
 5. **Untimed mock:** the same structure without a clock. It uses the same five mocks, so taking one either way uses it up.
 6. **Worksheets:** print any practice section, with answers and explanations on separate pages. Printed questions count as seen, and a code reprints the sheet.
@@ -75,7 +75,7 @@ Explanations for visual questions show the unfolding steps (FA), highlight the h
 Mocks are suggested in weeks 1, 3, 5, 7 and 8 but not enforced. Retakes are labelled and left out of trends.
 
 ### Scores
-The app shows raw score, accuracy, pace and trend. It never shows a predicted or standardised CAT4 score, because the official norms are not available to us.
+The app shows raw score, accuracy, pace and trend. Official CAT4 norms are not available to us, so the one other figure is on the results of a finished mock: an estimated standard score, range, stanine and percentile for each battery and overall, labelled "Home estimate, not a CAT4 result". The formula is our own assumption; see [the design](superpowers/specs/2026-12-27-mock-score-estimate-design.md). Untimed mocks and retakes are marked as probably high. Progress, trends, practice and worksheets stay raw.
 
 ## 6. Technical requirements
 - Runs with `npm install`, `npm run build` and `npm start` on Windows and Ubuntu. Needs Node 22.13 or later and no compiled packages.
@@ -86,7 +86,7 @@ The app shows raw score, accuracy, pace and trend. It never shows a predicted or
 - Figures are vector graphics that stay clear on screen and in black-and-white print.
 
 ## 7. Out of scope
-Docker, user accounts, cloud sync, mobile apps, run-time question generation, predicted scores, and copied or official GL questions.
+Docker, user accounts, cloud sync, mobile apps, run-time question generation, predicted scores other than the home estimate on mock results, and copied or official GL questions.
 
 ## 8. Done when
 - All 2,840 questions pass validation.

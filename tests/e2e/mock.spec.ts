@@ -1,6 +1,6 @@
 import { rmSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
-import { expect, test, type Page } from '@playwright/test';
+import { expect, test, type APIRequestContext, type Page } from '@playwright/test';
 import { readBank } from '../../server/db';
 import { EXAM } from '../../shared/exam';
 import { CLOCK_FILE, DATA_FOLDER } from './paths';
@@ -55,6 +55,10 @@ test('a whole mock: examples, eight subtests, two breaks, then the results', asy
   }
   await expect(page.getByRole('heading', { name: 'You got 168 out of 168' })).toBeVisible();
   await expect(page.getByText('Mock 1 · timed')).toBeVisible();
+
+  const estimate = page.getByRole('table', { name: 'Home estimate, not a CAT4 result' });
+  await expect(estimate.getByRole('row', { name: /Overall/ })).toHaveText(/168 \/ 168\s*100%\s*141\s*131 to 141\s*9\s*99/);
+  await expect(page.getByText(/probably higher than on the day/)).toHaveCount(0);
 
   await page.goto('/#/mocks');
   await expect(page.getByRole('region', { name: 'Mock 1' }).getByRole('link', { name: /168 out of 168/ })).toBeVisible();
@@ -112,4 +116,32 @@ test('finishing early warns about unanswered questions, and another day carries 
   await page.getByRole('region', { name: 'Mock 4' }).getByRole('button', { name: 'Continue' }).click();
   await expect(page.getByRole('heading', { name: 'Verbal Classification' })).toBeVisible();
   await expect(page.getByText(/Take a break/)).toBeVisible();
+});
+
+/** Sits a whole mock without answering anything. */
+async function skipMock(request: APIRequestContext, mock: number, timed: boolean) {
+  const { id } = await (await request.post('/api/mocks', { data: { mock, timed } })).json();
+  for (let position = 0; position < EXAM.length; position++) {
+    await request.post(`/api/attempts/${id}/sections/${position}/start`, { data: {} });
+    await request.post(`/api/attempts/${id}/sections/${position}/submit`, { data: {} });
+  }
+  return id as number;
+}
+
+test('an untimed retake carries both warnings on its estimate', async ({ page, request }) => {
+  await skipMock(request, 5, false);
+  const retake = await skipMock(request, 5, false);
+  await page.goto(`/#/session/${retake}`);
+  await expect(page.getByRole('table', { name: 'Home estimate, not a CAT4 result' })).toBeVisible();
+  await expect(page.getByText('No clock, so this is probably higher than on the day.')).toBeVisible();
+  await expect(page.getByText('Questions seen before, so this is probably higher than on the day.')).toBeVisible();
+});
+
+test('section practice has no estimate', async ({ page, request }) => {
+  const options = { subtest: 'NA', difficulty: 'mixed', count: 1, feedback: 'end' };
+  const { id } = await (await request.post('/api/practice', { data: options })).json();
+  await request.post(`/api/attempts/${id}/sections/0/submit`, { data: {} });
+  await page.goto(`/#/session/${id}`);
+  await expect(page.getByRole('heading', { name: 'You got 0 out of 1' })).toBeVisible();
+  await expect(page.getByText(/Home estimate/)).toHaveCount(0);
 });

@@ -23,7 +23,7 @@ This is the approved blueprint for whoever builds, including a smaller model. Pr
 - SQLite through built-in `node:sqlite`; no native packages. Keep all calls in `server/db.ts`, as the module is experimental.
 - `data/bank.db` is read-only and in git. `data/progress.db` is git-ignored.
 - British spelling; no references known only in the UK or only in the US.
-- Raw score, accuracy, pace and trend only. Never a predicted CAT4 score.
+- Raw score, accuracy, pace and trend. The one predicted figure is the labelled home estimate on mock results.
 
 ## Exam structure (`shared/exam.ts`)
 - Part 1: FC Figure Classification 24 questions/10 min; FM Figure Matrices 24/10.

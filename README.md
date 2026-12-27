@@ -21,7 +21,7 @@ An offline practice app for one student preparing for CAT4 Level F.
 
 The home page also offers to continue an unfinished section practice, and says when a timed mock's clock is running.
 
-In a question, press **A** to **E** to choose and **Enter** to go on. Scores are raw marks, not CAT4 standardised scores.
+In a question, press **A** to **E** to choose and **Enter** to go on. Scores are raw marks. A finished mock also shows a home estimate of the CAT4 score, worked out from our own assumption of an average, not from GL's tables.
 
 ## Running it (Windows)
 1. Install [Node.js](https://nodejs.org) 22.13 or later, and [Git](https://git-scm.com).
