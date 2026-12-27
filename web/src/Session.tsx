@@ -1,6 +1,7 @@
 import { useCallback, useEffect, useRef, useState, type MouseEvent } from 'react';
 import { getSubtest } from '../../shared/exam';
 import { api, ApiError, type AttemptView, type Feedback, type SectionView } from './api';
+import { Icon, tone, Track } from './Icon';
 import { keyAction } from './keys';
 import { MockIntro, MockRun } from './Mock';
 import { Explanation, Options, StemView } from './Question';
@@ -203,12 +204,14 @@ function SectionRun({ attempt, section, onSubmitted, onNotSaved, onSaved }: RunP
   const nextLabel = instant && !mark ? 'Check' : last ? finishLabel : 'Next';
 
   return (
-    <article data-question-id={question.id}>
-      <p className="hint">
+    <article data-question-id={question.id} className={tone(section.subtest)}>
+      <p className="subtest">
+        <Icon name={section.subtest} />
         {attempt.sections.length > 1 && `Part ${section.position + 1} of ${attempt.sections.length} · `}
         {getSubtest(section.subtest).name} · question {index + 1} of {questions.length}
         {question.repeat && ' · seen before'}
       </p>
+      <Track at={index + 1} of={questions.length} />
       <StemView stem={question.stem} subtest={question.subtest} />
       <Options options={question.options} chosen={chosen} answerIndex={mark?.answerIndex} onChoose={choose} />
       {mark && (

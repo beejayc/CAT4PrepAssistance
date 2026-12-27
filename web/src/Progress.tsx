@@ -1,6 +1,7 @@
 import { useCallback, useEffect, useState, type ChangeEvent } from 'react';
-import { getSubtest } from '../../shared/exam';
+import { EXAM, getSubtest } from '../../shared/exam';
 import { api, type ProgressData } from './api';
+import { Icon, tone } from './Icon';
 import { summarise } from './stats';
 
 const percent = (v: number | null) => (v === null ? '–' : `${Math.round(v * 100)}%`);
@@ -10,12 +11,12 @@ const date = (at: number | string) =>
   new Date(typeof at === 'string' ? `${at}T12:00` : at).toLocaleDateString('en-GB', { day: 'numeric', month: 'short' });
 
 /** One line of weekly accuracy. A single series, so it needs no legend. */
-function Trend({ title, weeks, values }: { title: string; weeks: string[]; values: (number | null)[] }) {
+function Trend({ title, weeks, values, className = '' }: { title: string; weeks: string[]; values: (number | null)[]; className?: string }) {
   const x = (i: number) => (weeks.length === 1 ? 120 : 34 + (i * 172) / (weeks.length - 1));
   const y = (v: number) => 90 - v * 80;
   const points = values.flatMap((v, i) => (v === null ? [] : [{ i, v }]));
   return (
-    <figure className="trend">
+    <figure className={`trend ${className}`}>
       <figcaption>{title}</figcaption>
       <svg viewBox="0 0 240 110" role="img" aria-label={`${title}: accuracy by week`}>
         {[0, 0.5, 1].map((v) => (
@@ -129,7 +130,7 @@ export function Progress() {
           <div className="trends">
             <Trend title="Overall" weeks={weeks} values={s.weeks.map((w) => w.overall)} />
             {s.batteries.map((b) => (
-              <Trend key={b.battery} title={b.battery} weeks={weeks} values={s.weeks.map((w) => w.batteries[b.battery])} />
+              <Trend key={b.battery} className={tone(EXAM.find((x) => x.battery === b.battery)!.code)} title={b.battery} weeks={weeks} values={s.weeks.map((w) => w.batteries[b.battery])} />
             ))}
           </div>
           <table>
@@ -159,8 +160,8 @@ export function Progress() {
             </thead>
             <tbody>
               {s.subtests.map((t) => (
-                <tr key={t.subtest}>
-                  <th scope="row">{getSubtest(t.subtest).name}</th>
+                <tr key={t.subtest} className={tone(t.subtest)}>
+                  <th scope="row"><Icon name={t.subtest} />{getSubtest(t.subtest).name}</th>
                   <td>{t.questions}</td>
                   <td className="meter" style={{ backgroundSize: `${(t.accuracy ?? 0) * 100}% 4px` }}>{percent(t.accuracy)}</td>
                   <td>{seconds(t.seconds)}</td>

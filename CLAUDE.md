@@ -23,6 +23,7 @@ Read [docs/PRD.md](docs/PRD.md) before changing behaviour and [docs/PLAN.md](doc
 - British spelling, with no words or references known only in the UK or only in the US.
 - All SQLite calls go through `server/db.ts`. File paths come from `fileURLToPath`, so they work on Windows.
 - `shared/render-svg.ts` is the only thing that draws figures.
+- A subtest's colour is its battery's: give the element `tone(code)` from `web/src/Icon.tsx`. Figures stay black on white, and printed sheets carry no colour. Fonts are npm packages, never links.
 
 ## Traps
 - Browser tests run the built app: run `npm run build` first, or they test the old one.

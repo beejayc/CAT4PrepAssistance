@@ -2,6 +2,7 @@ import { useEffect, useRef, useState, type MouseEvent } from 'react';
 import { ALLOW_BACK_WITHIN_SUBTEST, getSubtest } from '../../shared/exam';
 import { LESSONS } from '../../shared/lessons';
 import { api, type AttemptView, type SectionView } from './api';
+import { Icon, tone } from './Icon';
 import { keyAction } from './keys';
 import { Example } from './Lessons';
 import { formatTime } from './mocks';
@@ -30,6 +31,7 @@ export function MockIntro({ attempt, section, onBegin }: IntroProps) {
         {attempt.retake && ' · retake'}
       </p>
       {finishedPart > 0 && <p className="notice">Part {finishedPart} is done. Take a break: you can carry on today or another day.</p>}
+      <p className={`subtest ${tone(section.subtest)}`}><Icon name={section.subtest} />{subtest.battery}</p>
       <h1>{subtest.name}</h1>
       <p>
         {subtest.questions} questions.{' '}
@@ -158,9 +160,10 @@ export function MockRun({ attempt, section, onSubmitted, onTimeUp, onNotSaved, o
   };
 
   return (
-    <article data-question-id={question.id}>
+    <article data-question-id={question.id} className={tone(section.subtest)}>
       <div className="bar">
-        <p className="hint">
+        <p className="subtest">
+          <Icon name={section.subtest} />
           Mock {attempt.mock} · {getSubtest(section.subtest).name} · question {index + 1} of {questions.length}
         </p>
         {section.remainingMs !== null && <Countdown remainingMs={section.remainingMs} onTimeUp={onTimeUp} />}

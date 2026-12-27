@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react';
 import { getSubtest } from '../../shared/exam';
 import { api, type ProgressData } from './api';
+import { Icon, ShapeQuilt } from './Icon';
 import { useOnce } from './once';
 
 export function Home() {
@@ -19,8 +20,13 @@ export function Home() {
           <a href={`#/session/${running.attemptId}`}>Go back to it</a>
         </p>
       )}
-      <button type="button" className="primary big" onClick={today}>Today's practice</button>
-      <p className="hint">30 questions, about 20 minutes.</p>
+      <div className="hero">
+        <div>
+          <button type="button" className="big" onClick={today}>Today's practice</button>
+          <p className="hint">30 questions, about 20 minutes.</p>
+        </div>
+        <ShapeQuilt />
+      </div>
       {left && (
         <p>
           <button type="button" onClick={() => (location.hash = `#/session/${left.attemptId}`)}>
@@ -29,11 +35,11 @@ export function Home() {
         </p>
       )}
       <nav className="menu">
-        <a href="#/practice">Section practice</a>
-        <a href="#/lessons">Lessons</a>
-        <a href="#/mocks">Mock exams</a>
-        <a href="#/worksheets">Worksheets</a>
-        <a href="#/progress">Progress</a>
+        <a className="tone-nonverbal" href="#/practice"><Icon name="practice" />Section practice</a>
+        <a className="tone-verbal" href="#/lessons"><Icon name="lessons" />Lessons</a>
+        <a className="tone-number" href="#/mocks"><Icon name="mocks" />Mock exams</a>
+        <a className="tone-spatial" href="#/worksheets"><Icon name="worksheets" />Worksheets</a>
+        <a href="#/progress"><Icon name="progress" />Progress</a>
       </nav>
       {error && <p role="alert">{error}</p>}
     </>

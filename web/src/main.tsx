@@ -10,6 +10,9 @@ import { Review } from './Review';
 import { Session } from './Session';
 import { Sheet } from './Sheet';
 import { Worksheets } from './Worksheets';
+import '@fontsource-variable/bricolage-grotesque';
+import '@fontsource-variable/lexend';
+import { Icon } from './Icon';
 import './styles.css';
 
 /** The address after # picks the screen, so reloading the page stays where it was. */
@@ -27,7 +30,7 @@ function App() {
   const [, page = '', argument = ''] = hash.split('/');
   return (
     <main>
-      {page && <p className="screen-only"><a href="#/">Home</a></p>}
+      {page && <p className="screen-only home-link"><a href="#/"><Icon name="home" />Home</a></p>}
       {page === 'practice' ? <PracticeSetup key={argument} chosen={argument} />
         : page === 'review' ? <Review key={argument} id={Number(argument)} />
         : page === 'worksheets' ? <Worksheets />

@@ -2,6 +2,7 @@ import { useState } from 'react';
 import { getSubtest } from '../../shared/exam';
 import { LESSONS } from '../../shared/lessons';
 import type { Question } from '../../shared/types';
+import { Icon, tone } from './Icon';
 import { Explanation, LETTERS, Options, StemView } from './Question';
 
 export function LessonList() {
@@ -9,7 +10,12 @@ export function LessonList() {
     <>
       <h1>Lessons</h1>
       <nav className="menu">
-        {LESSONS.map((l) => <a key={l.subtest} href={`#/lesson/${l.subtest}`}>{getSubtest(l.subtest).name}</a>)}
+        {LESSONS.map((l) => (
+          <a key={l.subtest} className={tone(l.subtest)} href={`#/lesson/${l.subtest}`}>
+            <Icon name={l.subtest} />
+            {getSubtest(l.subtest).name}
+          </a>
+        ))}
       </nav>
     </>
   );
@@ -41,6 +47,7 @@ export function LessonPage({ code }: { code: string }) {
   if (!lesson) return <p>There is no such lesson.</p>;
   return (
     <>
+      <p className={`subtest ${tone(lesson.subtest)}`}><Icon name={lesson.subtest} />{getSubtest(lesson.subtest).battery}</p>
       <h1>{getSubtest(lesson.subtest).name}</h1>
       <h2>How it works</h2>
       {lesson.howItWorks.map((text) => <p key={text}>{text}</p>)}

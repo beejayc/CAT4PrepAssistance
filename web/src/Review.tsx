@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react';
 import { getSubtest } from '../../shared/exam';
 import { api, type Results } from './api';
+import { Icon, tone } from './Icon';
 import { Explanation, Options, StemView } from './Question';
 import { compare } from './review';
 
@@ -29,7 +30,8 @@ export function Review({ id }: { id: number }) {
       <p><a href={`#/session/${id}`}>Back to the scores</a></p>
       <nav className="subtests" aria-label="Subtests">
         {results.sections.map((s, i) => (
-          <button key={s.subtest} type="button" aria-current={i === section} onClick={() => setAt(startOf(i))}>
+          <button key={s.subtest} type="button" className={tone(s.subtest)} aria-current={i === section} onClick={() => setAt(startOf(i))}>
+            <Icon name={s.subtest} />
             {getSubtest(s.subtest).name} <small>{s.correct}/{s.total}</small>
           </button>
         ))}
