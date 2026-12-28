@@ -18,12 +18,13 @@ const lesson = (subtest: SubtestCode, howItWorks: string[], commonRules: string[
   examples: examples[subtest] as unknown as Question[],
 });
 
+/** CAT4 Level E (Year 8 / US Grade 7) lessons and worked examples, in exam order. */
 export const LESSONS: readonly Lesson[] = [
   lesson(
     'FC',
     [
       'Three figures belong together because they share a rule. Choose the one option out of five that follows the same rule.',
-      'In the test there are 24 questions in 10 minutes — about 25 seconds each.',
+      'In the CAT4 Level E test there are 24 questions in 10 minutes — about 25 seconds each.',
     ],
     [
       'Counting: the number of sides, or of dots, matches or differs by a fixed amount.',
@@ -106,11 +107,11 @@ export const LESSONS: readonly Lesson[] = [
       'Multiply or divide, then add or subtract.',
       'Add or subtract first, then multiply.',
       'A fraction of the number.',
-      'Square or cube the number, then add or subtract.',
+      'Square the number (or, in harder questions, cube a small number), then add or subtract.',
     ],
     [
       'Find a rule for the first pair, then test it on the second before using it.',
-      'If the numbers grow very fast, think of squares and cubes.',
+      'If the numbers grow very fast, think of squares or small cubes.',
       'Watch for a wrong option that fits only the first pair.',
     ],
   ),
@@ -124,7 +125,7 @@ export const LESSONS: readonly Lesson[] = [
       'The gap between numbers grows or doubles each time.',
       'Two operations take turns.',
       'Two separate series are mixed together, one in the odd places and one in the even places.',
-      'Square or cube numbers moved up or down by the same amount.',
+      'Square numbers (or small cube numbers) moved up or down by the same amount.',
       'Each number is the sum of the two before it.',
       'Multiply, then add or subtract, at every step.',
     ],

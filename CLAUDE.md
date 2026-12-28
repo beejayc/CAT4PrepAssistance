@@ -1,4 +1,4 @@
-# CAT4 Level F Prep
+# CAT4 Level E Prep
 
 Offline practice app for one student. The primary machine is a Windows laptop; development is on Ubuntu.
 

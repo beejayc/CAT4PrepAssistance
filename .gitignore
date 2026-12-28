@@ -11,3 +11,6 @@ playwright-report/
 
 # Third-party school material with personal details: never commit
 docs/sampleguide/
+
+claudesession.txt
+

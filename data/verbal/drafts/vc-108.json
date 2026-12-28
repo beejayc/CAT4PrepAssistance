@@ -1,0 +1,1402 @@
+[
+  {
+    "id": "vc108-01",
+    "subtest": "VC",
+    "difficulty": 1,
+    "relationship": "precious-metals",
+    "domain": "science",
+    "words": [
+      "gold",
+      "silver",
+      "platinum"
+    ],
+    "answer": "palladium",
+    "distractors": [
+      "chalk",
+      "plastic",
+      "rubber",
+      "wood"
+    ],
+    "explanation": "All are precious metals, as palladium is. Chalk, plastic, rubber and wood are non-metals."
+  },
+  {
+    "id": "vc108-02",
+    "subtest": "VC",
+    "difficulty": 1,
+    "relationship": "human-organs",
+    "domain": "science",
+    "words": [
+      "heart",
+      "liver",
+      "kidney"
+    ],
+    "answer": "lung",
+    "distractors": [
+      "bone",
+      "nail",
+      "hair",
+      "tooth"
+    ],
+    "explanation": "All are internal organs of the body, as the lung is. Bones, nails, hair and teeth are not internal organs."
+  },
+  {
+    "id": "vc108-03",
+    "subtest": "VC",
+    "difficulty": 1,
+    "relationship": "skeleton-bones",
+    "domain": "science",
+    "words": [
+      "spine",
+      "collarbone",
+      "kneecap"
+    ],
+    "answer": "jawbone",
+    "distractors": [
+      "muscle",
+      "skin",
+      "blood",
+      "nerve"
+    ],
+    "explanation": "All are bones of the human skeleton, as the jawbone is. Muscle, skin, blood and nerves are soft tissues or fluids."
+  },
+  {
+    "id": "vc108-04",
+    "subtest": "VC",
+    "difficulty": 1,
+    "relationship": "states-of-water",
+    "domain": "science",
+    "words": [
+      "ice",
+      "steam",
+      "frost"
+    ],
+    "answer": "dew",
+    "distractors": [
+      "sand",
+      "smoke",
+      "dust",
+      "ash"
+    ],
+    "explanation": "All are forms of water, as dew is. Sand, smoke, dust and ash are not made of water."
+  },
+  {
+    "id": "vc108-05",
+    "subtest": "VC",
+    "difficulty": 1,
+    "relationship": "sources-of-light",
+    "domain": "science",
+    "words": [
+      "candle",
+      "torch",
+      "lantern"
+    ],
+    "answer": "sun",
+    "distractors": [
+      "mirror",
+      "window",
+      "lens",
+      "shadow"
+    ],
+    "explanation": "All produce their own light, as the sun does. Mirrors and lenses redirect light, windows let it through and shadows are where light is blocked."
+  },
+  {
+    "id": "vc108-06",
+    "subtest": "VC",
+    "difficulty": 1,
+    "relationship": "electrical-components",
+    "domain": "science",
+    "words": [
+      "bulb",
+      "switch",
+      "battery"
+    ],
+    "answer": "buzzer",
+    "distractors": [
+      "magnet",
+      "ruler",
+      "beaker",
+      "funnel"
+    ],
+    "explanation": "All are components wired into an electrical circuit, as a buzzer is. Magnets, rulers, beakers and funnels are laboratory items not wired into circuits."
+  },
+  {
+    "id": "vc108-07",
+    "subtest": "VC",
+    "difficulty": 1,
+    "relationship": "lab-glassware",
+    "domain": "science",
+    "words": [
+      "beaker",
+      "flask",
+      "test tube"
+    ],
+    "answer": "pipette",
+    "distractors": [
+      "burner",
+      "tripod",
+      "goggles",
+      "tongs"
+    ],
+    "explanation": "All are glass vessels used to hold or transfer liquids in a laboratory, as a pipette is. Burners heat, tripods support, goggles protect eyes and tongs grip."
+  },
+  {
+    "id": "vc108-08",
+    "subtest": "VC",
+    "difficulty": 1,
+    "relationship": "garden-birds",
+    "domain": "science",
+    "words": [
+      "robin",
+      "blackbird",
+      "sparrow"
+    ],
+    "answer": "thrush",
+    "distractors": [
+      "salmon",
+      "lizard",
+      "beetle",
+      "hedgehog"
+    ],
+    "explanation": "All are small British songbirds, as the thrush is. Salmon are fish, lizards are reptiles, beetles are insects and hedgehogs are mammals."
+  },
+  {
+    "id": "vc108-09",
+    "subtest": "VC",
+    "difficulty": 1,
+    "relationship": "nut-trees-and-nuts",
+    "domain": "science",
+    "words": [
+      "walnut",
+      "hazelnut",
+      "chestnut"
+    ],
+    "answer": "almond",
+    "distractors": [
+      "carrot",
+      "cabbage",
+      "celery",
+      "turnip"
+    ],
+    "explanation": "All are edible nuts or nut-like seeds from trees, as an almond is. Carrots, cabbages, celery and turnips are vegetables."
+  },
+  {
+    "id": "vc108-10",
+    "subtest": "VC",
+    "difficulty": 1,
+    "relationship": "berries",
+    "domain": "science",
+    "words": [
+      "blackberry",
+      "raspberry",
+      "blueberry"
+    ],
+    "answer": "strawberry",
+    "distractors": [
+      "turnip",
+      "onion",
+      "parsnip",
+      "lettuce"
+    ],
+    "explanation": "All are soft sweet berry fruits, as the strawberry is. Turnips, onions, parsnips and lettuce are savoury vegetables."
+  },
+  {
+    "id": "vc108-11",
+    "subtest": "VC",
+    "difficulty": 1,
+    "relationship": "shapes-with-four-sides",
+    "domain": "everyday",
+    "words": [
+      "square",
+      "rectangle",
+      "rhombus"
+    ],
+    "answer": "trapezium",
+    "distractors": [
+      "triangle",
+      "pentagon",
+      "hexagon",
+      "circle"
+    ],
+    "explanation": "All are four-sided flat shapes (quadrilaterals), as a trapezium is. The others have three, five, six or no straight sides."
+  },
+  {
+    "id": "vc108-12",
+    "subtest": "VC",
+    "difficulty": 1,
+    "relationship": "3d-solids",
+    "domain": "everyday",
+    "words": [
+      "cube",
+      "sphere",
+      "cylinder"
+    ],
+    "answer": "cone",
+    "distractors": [
+      "square",
+      "circle",
+      "triangle",
+      "oval"
+    ],
+    "explanation": "All are three-dimensional solid shapes, as a cone is. Squares, circles, triangles and ovals are flat two-dimensional shapes."
+  },
+  {
+    "id": "vc108-13",
+    "subtest": "VC",
+    "difficulty": 1,
+    "relationship": "school-subjects",
+    "domain": "everyday",
+    "words": [
+      "history",
+      "geography",
+      "biology"
+    ],
+    "answer": "chemistry",
+    "distractors": [
+      "homework",
+      "timetable",
+      "textbook",
+      "assembly"
+    ],
+    "explanation": "All are academic subjects taught at school, as chemistry is. The others are school routines or materials."
+  },
+  {
+    "id": "vc108-14",
+    "subtest": "VC",
+    "difficulty": 1,
+    "relationship": "musical-notes-values",
+    "domain": "everyday",
+    "words": [
+      "crotchet",
+      "minim",
+      "quaver"
+    ],
+    "answer": "semibreve",
+    "distractors": [
+      "violin",
+      "trumpet",
+      "chorus",
+      "concert"
+    ],
+    "explanation": "All are British names for musical note lengths, as a semibreve is. The others are instruments, singers or performances."
+  },
+  {
+    "id": "vc108-15",
+    "subtest": "VC",
+    "difficulty": 1,
+    "relationship": "chess-pieces",
+    "domain": "everyday",
+    "words": [
+      "rook",
+      "bishop",
+      "knight"
+    ],
+    "answer": "pawn",
+    "distractors": [
+      "dice",
+      "counter",
+      "card",
+      "domino"
+    ],
+    "explanation": "All are chess pieces, as a pawn is. Dice, counters, cards and dominoes belong to other games."
+  },
+  {
+    "id": "vc108-16",
+    "subtest": "VC",
+    "difficulty": 1,
+    "relationship": "emergency-services",
+    "domain": "everyday",
+    "words": [
+      "ambulance",
+      "fire engine",
+      "lifeboat"
+    ],
+    "answer": "police car",
+    "distractors": [
+      "tractor",
+      "lorry",
+      "caravan",
+      "coach"
+    ],
+    "explanation": "All are emergency response vehicles, as a police car is. Tractors, lorries, caravans and coaches are ordinary working or leisure vehicles."
+  },
+  {
+    "id": "vc108-17",
+    "subtest": "VC",
+    "difficulty": 1,
+    "relationship": "breakfast-foods",
+    "domain": "everyday",
+    "words": [
+      "porridge",
+      "cereal",
+      "toast"
+    ],
+    "answer": "pancake",
+    "distractors": [
+      "teapot",
+      "saucer",
+      "napkin",
+      "kettle"
+    ],
+    "explanation": "All are foods commonly eaten for breakfast, as a pancake is. Teapots, saucers, napkins and kettles are tableware or appliances."
+  },
+  {
+    "id": "vc108-18",
+    "subtest": "VC",
+    "difficulty": 1,
+    "relationship": "types-of-hat",
+    "domain": "everyday",
+    "words": [
+      "cap",
+      "helmet",
+      "bonnet"
+    ],
+    "answer": "bowler",
+    "distractors": [
+      "scarf",
+      "collar",
+      "sleeve",
+      "pocket"
+    ],
+    "explanation": "All are items worn on the head, as a bowler hat is. Scarves, collars, sleeves and pockets are worn on the neck or body."
+  },
+  {
+    "id": "vc108-19",
+    "subtest": "VC",
+    "difficulty": 1,
+    "relationship": "types-of-bag-or-container",
+    "domain": "everyday",
+    "words": [
+      "bottle",
+      "jar",
+      "flask"
+    ],
+    "answer": "jug",
+    "distractors": [
+      "sponge",
+      "towel",
+      "brush",
+      "broom"
+    ],
+    "explanation": "All are rigid containers for holding liquids, as a jug is. Sponges, towels, brushes and brooms are cleaning tools."
+  },
+  {
+    "id": "vc108-20",
+    "subtest": "VC",
+    "difficulty": 1,
+    "relationship": "farm-crops",
+    "domain": "everyday",
+    "words": [
+      "maize",
+      "rice",
+      "millet"
+    ],
+    "answer": "sorghum",
+    "distractors": [
+      "sheep",
+      "tractor",
+      "barn",
+      "fence"
+    ],
+    "explanation": "All are grain crops grown on farms for food, as sorghum is. The others are livestock, machinery or farm structures."
+  },
+  {
+    "id": "vc108-21",
+    "subtest": "VC",
+    "difficulty": 1,
+    "relationship": "punctuation-end-marks",
+    "domain": "language",
+    "words": [
+      "full stop",
+      "question mark",
+      "exclamation mark"
+    ],
+    "answer": "ellipsis",
+    "distractors": [
+      "vowel",
+      "consonant",
+      "adverb",
+      "noun"
+    ],
+    "explanation": "All are punctuation marks that can end a sentence, as an ellipsis can. Vowels, consonants, adverbs and nouns are letters or parts of speech."
+  },
+  {
+    "id": "vc108-22",
+    "subtest": "VC",
+    "difficulty": 2,
+    "relationship": "acids-everyday",
+    "domain": "science",
+    "words": [
+      "vinegar",
+      "lemon juice",
+      "citric acid"
+    ],
+    "answer": "stomach acid",
+    "distractors": [
+      "baking soda",
+      "chalk",
+      "soap",
+      "bleach"
+    ],
+    "explanation": "All are acidic substances, as stomach acid is. Baking soda, chalk, soap and bleach are alkaline."
+  },
+  {
+    "id": "vc108-23",
+    "subtest": "VC",
+    "difficulty": 2,
+    "relationship": "alkalis-everyday",
+    "domain": "science",
+    "words": [
+      "soap",
+      "toothpaste",
+      "baking soda"
+    ],
+    "answer": "bleach",
+    "distractors": [
+      "vinegar",
+      "lemon juice",
+      "orange juice",
+      "fizzy cola"
+    ],
+    "explanation": "All are alkaline household substances, as bleach is. Vinegar, lemon juice, orange juice and fizzy cola are acidic."
+  },
+  {
+    "id": "vc108-24",
+    "subtest": "VC",
+    "difficulty": 2,
+    "relationship": "forces-in-physics",
+    "domain": "science",
+    "words": [
+      "gravity",
+      "friction",
+      "upthrust"
+    ],
+    "answer": "air resistance",
+    "distractors": [
+      "mass",
+      "volume",
+      "temperature",
+      "density"
+    ],
+    "explanation": "All are physical forces that push or pull on objects, as air resistance is. Mass, volume, temperature and density are properties, not forces."
+  },
+  {
+    "id": "vc108-25",
+    "subtest": "VC",
+    "difficulty": 2,
+    "relationship": "nutrients-in-food",
+    "domain": "science",
+    "words": [
+      "protein",
+      "carbohydrate",
+      "vitamin"
+    ],
+    "answer": "mineral",
+    "distractors": [
+      "starch test",
+      "digestion",
+      "appetite",
+      "calorie"
+    ],
+    "explanation": "All are essential groups of nutrients needed in a balanced diet, as minerals are. Digestion is a process, appetite is a feeling and a calorie is a unit of energy."
+  },
+  {
+    "id": "vc108-26",
+    "subtest": "VC",
+    "difficulty": 2,
+    "relationship": "seed-dispersal-methods",
+    "domain": "science",
+    "words": [
+      "wind",
+      "water",
+      "explosion"
+    ],
+    "answer": "animal",
+    "distractors": [
+      "germination",
+      "photosynthesis",
+      "pollination",
+      "respiration"
+    ],
+    "explanation": "All are ways plants disperse their seeds, as animals do by eating fruit or carrying burrs. The others are different plant life processes."
+  },
+  {
+    "id": "vc108-27",
+    "subtest": "VC",
+    "difficulty": 2,
+    "relationship": "habitats",
+    "domain": "science",
+    "words": [
+      "woodland",
+      "meadow",
+      "marsh"
+    ],
+    "answer": "heath",
+    "distractors": [
+      "predator",
+      "herbivore",
+      "burrow",
+      "climate"
+    ],
+    "explanation": "All are natural habitats where communities of organisms live, as a heath is. Predators and herbivores are animals, a burrow is a single shelter and climate is weather."
+  },
+  {
+    "id": "vc108-28",
+    "subtest": "VC",
+    "difficulty": 2,
+    "relationship": "parts-of-respiratory-system",
+    "domain": "science",
+    "words": [
+      "trachea",
+      "bronchus",
+      "diaphragm"
+    ],
+    "answer": "alveolus",
+    "distractors": [
+      "stomach",
+      "kidney",
+      "oesophagus",
+      "bladder"
+    ],
+    "explanation": "All are parts of the breathing system, as an alveolus in the lungs is. Stomachs, kidneys, oesophaguses and bladders belong to digestion or excretion."
+  },
+  {
+    "id": "vc108-29",
+    "subtest": "VC",
+    "difficulty": 2,
+    "relationship": "separation-techniques",
+    "domain": "science",
+    "words": [
+      "filtering",
+      "distilling",
+      "evaporating"
+    ],
+    "answer": "chromatography",
+    "distractors": [
+      "burning",
+      "rusting",
+      "melting",
+      "freezing"
+    ],
+    "explanation": "All are laboratory methods for separating mixtures, as chromatography is. Burning and rusting are chemical reactions, and melting and freezing are simple state changes."
+  },
+  {
+    "id": "vc108-30",
+    "subtest": "VC",
+    "difficulty": 2,
+    "relationship": "electrical-conductors",
+    "domain": "science",
+    "words": [
+      "copper",
+      "silver",
+      "aluminium"
+    ],
+    "answer": "graphite",
+    "distractors": [
+      "rubber",
+      "plastic",
+      "glass",
+      "wood"
+    ],
+    "explanation": "All conduct electricity well, as graphite does. Rubber, plastic, glass and wood are electrical insulators."
+  },
+  {
+    "id": "vc108-31",
+    "subtest": "VC",
+    "difficulty": 2,
+    "relationship": "microscope-parts",
+    "domain": "science",
+    "words": [
+      "eyepiece",
+      "stage",
+      "objective lens"
+    ],
+    "answer": "focus knob",
+    "distractors": [
+      "beaker",
+      "test tube",
+      "pipette",
+      "funnel"
+    ],
+    "explanation": "All are working parts of a light microscope, as the focus knob is. Beakers, test tubes, pipettes and funnels are glassware used for liquids."
+  },
+  {
+    "id": "vc108-32",
+    "subtest": "VC",
+    "difficulty": 2,
+    "relationship": "types-of-wave",
+    "domain": "science",
+    "words": [
+      "sound",
+      "light",
+      "radio"
+    ],
+    "answer": "microwave",
+    "distractors": [
+      "current",
+      "voltage",
+      "friction",
+      "pressure"
+    ],
+    "explanation": "All are types of wave that transfer energy, as microwaves are. Current, voltage, friction and pressure are not waves."
+  },
+  {
+    "id": "vc108-33",
+    "subtest": "VC",
+    "difficulty": 2,
+    "relationship": "colour-spectrum",
+    "domain": "science",
+    "words": [
+      "red",
+      "indigo",
+      "violet"
+    ],
+    "answer": "orange",
+    "distractors": [
+      "brown",
+      "grey",
+      "black",
+      "pink"
+    ],
+    "explanation": "All are colours of the visible rainbow spectrum, as orange is. Brown, grey, black and pink are not single colours in the rainbow spectrum."
+  },
+  {
+    "id": "vc108-34",
+    "subtest": "VC",
+    "difficulty": 2,
+    "relationship": "microorganisms",
+    "domain": "science",
+    "words": [
+      "bacterium",
+      "virus",
+      "yeast"
+    ],
+    "answer": "amoeba",
+    "distractors": [
+      "earthworm",
+      "ladybird",
+      "minnow",
+      "sparrow"
+    ],
+    "explanation": "All are microscopic organisms, as an amoeba is. Earthworms, ladybirds, minnows and sparrows are visible to the naked eye."
+  },
+  {
+    "id": "vc108-35",
+    "subtest": "VC",
+    "difficulty": 2,
+    "relationship": "layers-of-earth",
+    "domain": "science",
+    "words": [
+      "crust",
+      "mantle",
+      "outer core"
+    ],
+    "answer": "inner core",
+    "distractors": [
+      "equator",
+      "horizon",
+      "atmosphere",
+      "glacier"
+    ],
+    "explanation": "All are solid or molten layers inside the Earth, as the inner core is. The atmosphere is air outside, and the others are surface or imaginary features."
+  },
+  {
+    "id": "vc108-36",
+    "subtest": "VC",
+    "difficulty": 2,
+    "relationship": "greenhouse-gases",
+    "domain": "science",
+    "words": [
+      "carbon dioxide",
+      "methane",
+      "water vapour"
+    ],
+    "answer": "nitrous oxide",
+    "distractors": [
+      "oxygen",
+      "nitrogen",
+      "argon",
+      "helium"
+    ],
+    "explanation": "All are greenhouse gases that trap heat in the Earth's atmosphere, as nitrous oxide does. Oxygen, nitrogen, argon and helium are not greenhouse gases."
+  },
+  {
+    "id": "vc108-37",
+    "subtest": "VC",
+    "difficulty": 2,
+    "relationship": "cold-blooded-animals",
+    "domain": "science",
+    "words": [
+      "lizard",
+      "toad",
+      "salmon"
+    ],
+    "answer": "crocodile",
+    "distractors": [
+      "otter",
+      "sparrow",
+      "whale",
+      "badger"
+    ],
+    "explanation": "All are cold-blooded vertebrates whose body temperature changes with their surroundings, as a crocodile is. Otters, sparrows, whales and badgers are warm-blooded."
+  },
+  {
+    "id": "vc108-38",
+    "subtest": "VC",
+    "difficulty": 2,
+    "relationship": "types-of-poem-or-song",
+    "domain": "language",
+    "words": [
+      "elegy",
+      "ode",
+      "epic"
+    ],
+    "answer": "limerick",
+    "distractors": [
+      "chapter",
+      "index",
+      "glossary",
+      "footnote"
+    ],
+    "explanation": "All are forms of poetry, as a limerick is. Chapters, indexes, glossaries and footnotes are parts of prose books."
+  },
+  {
+    "id": "vc108-39",
+    "subtest": "VC",
+    "difficulty": 2,
+    "relationship": "parts-of-speech",
+    "domain": "language",
+    "words": [
+      "noun",
+      "verb",
+      "adjective"
+    ],
+    "answer": "adverb",
+    "distractors": [
+      "comma",
+      "paragraph",
+      "syllable",
+      "rhyme"
+    ],
+    "explanation": "All are word classes (parts of speech), as an adverb is. A comma is punctuation, a paragraph is a block of text, a syllable is a sound unit and rhyme is a sound pattern."
+  },
+  {
+    "id": "vc108-40",
+    "subtest": "VC",
+    "difficulty": 2,
+    "relationship": "story-elements",
+    "domain": "language",
+    "words": [
+      "plot",
+      "setting",
+      "character"
+    ],
+    "answer": "theme",
+    "distractors": [
+      "cover",
+      "spine",
+      "publisher",
+      "bookmark"
+    ],
+    "explanation": "All are literary elements that make up a story, as theme is. Covers, spines, publishers and bookmarks are physical or commercial aspects of a book."
+  },
+  {
+    "id": "vc108-41",
+    "subtest": "VC",
+    "difficulty": 2,
+    "relationship": "theatre-genres",
+    "domain": "everyday",
+    "words": [
+      "tragedy",
+      "comedy",
+      "farce"
+    ],
+    "answer": "melodrama",
+    "distractors": [
+      "stage",
+      "curtain",
+      "rehearsal",
+      "interval"
+    ],
+    "explanation": "All are dramatic genres of play, as melodrama is. The others are parts of a theatre or performance schedule."
+  },
+  {
+    "id": "vc108-42",
+    "subtest": "VC",
+    "difficulty": 2,
+    "relationship": "film-genres",
+    "domain": "everyday",
+    "words": [
+      "documentary",
+      "thriller",
+      "western"
+    ],
+    "answer": "animation",
+    "distractors": [
+      "cinema",
+      "projector",
+      "ticket",
+      "popcorn"
+    ],
+    "explanation": "All are genres or styles of film, as animation is. The others are things found at a cinema."
+  },
+  {
+    "id": "vc108-43",
+    "subtest": "VC",
+    "difficulty": 2,
+    "relationship": "newspaper-sections",
+    "domain": "communication",
+    "words": [
+      "editorial",
+      "headline",
+      "column"
+    ],
+    "answer": "obituary",
+    "distractors": [
+      "newsagent",
+      "printing press",
+      "delivery",
+      "subscriber"
+    ],
+    "explanation": "All are written features or parts inside a newspaper, as an obituary is. The others are people, machines or actions involved in distributing it."
+  },
+  {
+    "id": "vc108-44",
+    "subtest": "VC",
+    "difficulty": 2,
+    "relationship": "historical-periods-british",
+    "domain": "history",
+    "words": [
+      "Tudor",
+      "Stuart",
+      "Georgian"
+    ],
+    "answer": "Victorian",
+    "distractors": [
+      "Roman",
+      "Egyptian",
+      "Greek",
+      "Aztec"
+    ],
+    "explanation": "All are periods of British history named after ruling royal dynasties, as Victorian is. Roman, Egyptian, Greek and Aztec are ancient civilisations."
+  },
+  {
+    "id": "vc108-45",
+    "subtest": "VC",
+    "difficulty": 2,
+    "relationship": "medieval-castle-roles",
+    "domain": "history",
+    "words": [
+      "knight",
+      "squire",
+      "page"
+    ],
+    "answer": "jester",
+    "distractors": [
+      "pilot",
+      "mechanic",
+      "programmer",
+      "astronaut"
+    ],
+    "explanation": "All were traditional roles in a medieval royal or noble court, as a jester was. The others are modern occupations."
+  },
+  {
+    "id": "vc108-46",
+    "subtest": "VC",
+    "difficulty": 2,
+    "relationship": "olympic-medals-and-prizes",
+    "domain": "everyday",
+    "words": [
+      "trophy",
+      "medal",
+      "cup"
+    ],
+    "answer": "shield",
+    "distractors": [
+      "whistle",
+      "stopwatch",
+      "scorecard",
+      "bib"
+    ],
+    "explanation": "All are prizes awarded to winners of a competition, as a sporting shield is. Whistles, stopwatches, scorecards and bibs are equipment used to run the event."
+  },
+  {
+    "id": "vc108-47",
+    "subtest": "VC",
+    "difficulty": 2,
+    "relationship": "cricket-terms",
+    "domain": "everyday",
+    "words": [
+      "wicket",
+      "crease",
+      "stump"
+    ],
+    "answer": "bail",
+    "distractors": [
+      "goalpost",
+      "shuttlecock",
+      "hoop",
+      "puck"
+    ],
+    "explanation": "All are parts of a cricket pitch or wicket, as a bail is. Goalposts, shuttlecocks, hoops and pucks belong to other sports."
+  },
+  {
+    "id": "vc108-48",
+    "subtest": "VC",
+    "difficulty": 2,
+    "relationship": "sailing-directions-and-parts",
+    "domain": "everyday",
+    "words": [
+      "mast",
+      "sail",
+      "boom"
+    ],
+    "answer": "rigging",
+    "distractors": [
+      "anchor",
+      "harbour",
+      "lighthouse",
+      "pier"
+    ],
+    "explanation": "All are parts of a sailing boat's sail system above deck, as rigging is. Anchors hold the boat to the seabed and the others are harbour structures."
+  },
+  {
+    "id": "vc108-49",
+    "subtest": "VC",
+    "difficulty": 2,
+    "relationship": "types-of-path",
+    "domain": "everyday",
+    "words": [
+      "footpath",
+      "bridleway",
+      "lane"
+    ],
+    "answer": "alley",
+    "distractors": [
+      "motorway",
+      "runway",
+      "railway",
+      "canal"
+    ],
+    "explanation": "All are narrow routes mainly for walkers, riders or light local traffic, as an alley is. Motorways, runways, railways and canals carry fast or heavy transport."
+  },
+  {
+    "id": "vc108-50",
+    "subtest": "VC",
+    "difficulty": 2,
+    "relationship": "garden-structures",
+    "domain": "everyday",
+    "words": [
+      "greenhouse",
+      "shed",
+      "pergola"
+    ],
+    "answer": "summerhouse",
+    "distractors": [
+      "trowel",
+      "compost",
+      "seedling",
+      "hosepipe"
+    ],
+    "explanation": "All are built structures placed in a garden, as a summerhouse is. Trowels, compost, seedlings and hosepipes are gardening supplies or plants."
+  },
+  {
+    "id": "vc108-51",
+    "subtest": "VC",
+    "difficulty": 2,
+    "relationship": "cooking-utensils-mixing",
+    "domain": "everyday",
+    "words": [
+      "whisk",
+      "spatula",
+      "wooden spoon"
+    ],
+    "answer": "ladle",
+    "distractors": [
+      "oven",
+      "fridge",
+      "kettle",
+      "toaster"
+    ],
+    "explanation": "All are hand-held kitchen utensils used for stirring, mixing or serving food, as a ladle is. The others are electrical appliances."
+  },
+  {
+    "id": "vc108-52",
+    "subtest": "VC",
+    "difficulty": 2,
+    "relationship": "paper-sizes-and-stationery",
+    "domain": "everyday",
+    "words": [
+      "envelope",
+      "notepad",
+      "folder"
+    ],
+    "answer": "binder",
+    "distractors": [
+      "printer",
+      "keyboard",
+      "monitor",
+      "mouse"
+    ],
+    "explanation": "All are paper or stationery supplies used for organising documents, as a binder is. Printers, keyboards, monitors and mice are computer hardware."
+  },
+  {
+    "id": "vc108-53",
+    "subtest": "VC",
+    "difficulty": 3,
+    "relationship": "chemical-reactions",
+    "domain": "science",
+    "words": [
+      "combustion",
+      "oxidation",
+      "neutralisation"
+    ],
+    "answer": "thermal decomposition",
+    "distractors": [
+      "filtration",
+      "distillation",
+      "evaporation",
+      "condensation"
+    ],
+    "explanation": "All are chemical reactions that form new substances, as thermal decomposition does. Filtration, distillation, evaporation and condensation are physical changes."
+  },
+  {
+    "id": "vc108-54",
+    "subtest": "VC",
+    "difficulty": 3,
+    "relationship": "noble-gases",
+    "domain": "science",
+    "words": [
+      "helium",
+      "neon",
+      "argon"
+    ],
+    "answer": "krypton",
+    "distractors": [
+      "oxygen",
+      "hydrogen",
+      "chlorine",
+      "nitrogen"
+    ],
+    "explanation": "All are unreactive noble gases from Group 0 of the periodic table, as krypton is. Oxygen, hydrogen, chlorine and nitrogen are reactive gases from other groups."
+  },
+  {
+    "id": "vc108-55",
+    "subtest": "VC",
+    "difficulty": 3,
+    "relationship": "reactive-metals",
+    "domain": "science",
+    "words": [
+      "potassium",
+      "sodium",
+      "calcium"
+    ],
+    "answer": "magnesium",
+    "distractors": [
+      "gold",
+      "silver",
+      "platinum",
+      "copper"
+    ],
+    "explanation": "All are reactive metals near the top of the reactivity series, as magnesium is. Gold, silver, platinum and copper are very unreactive metals."
+  },
+  {
+    "id": "vc108-56",
+    "subtest": "VC",
+    "difficulty": 3,
+    "relationship": "food-chain-consumers",
+    "domain": "science",
+    "words": [
+      "herbivore",
+      "carnivore",
+      "omnivore"
+    ],
+    "answer": "scavenger",
+    "distractors": [
+      "producer",
+      "photosynthesis",
+      "chlorophyll",
+      "sunlight"
+    ],
+    "explanation": "All are types of consumer that get energy by eating other organisms, as a scavenger does. Producers make their own food using sunlight and chlorophyll."
+  },
+  {
+    "id": "vc108-57",
+    "subtest": "VC",
+    "difficulty": 3,
+    "relationship": "plant-tissues-and-parts",
+    "domain": "science",
+    "words": [
+      "xylem",
+      "phloem",
+      "stomata"
+    ],
+    "answer": "root hair",
+    "distractors": [
+      "muscle",
+      "tendon",
+      "artery",
+      "cartilage"
+    ],
+    "explanation": "All are specialised structures in plants for transporting water, food or gases, as a root hair is. Muscles, tendons, arteries and cartilage belong to animals."
+  },
+  {
+    "id": "vc108-58",
+    "subtest": "VC",
+    "difficulty": 3,
+    "relationship": "optical-phenomena",
+    "domain": "science",
+    "words": [
+      "reflection",
+      "refraction",
+      "dispersion"
+    ],
+    "answer": "diffraction",
+    "distractors": [
+      "conduction",
+      "convection",
+      "evaporation",
+      "combustion"
+    ],
+    "explanation": "All are ways light waves behave when meeting a surface or boundary, as diffraction is. Conduction, convection, evaporation and combustion are thermal or chemical processes."
+  },
+  {
+    "id": "vc108-59",
+    "subtest": "VC",
+    "difficulty": 3,
+    "relationship": "circuit-quantities",
+    "domain": "science",
+    "words": [
+      "current",
+      "voltage",
+      "resistance"
+    ],
+    "answer": "charge",
+    "distractors": [
+      "friction",
+      "momentum",
+      "density",
+      "volume"
+    ],
+    "explanation": "All are electrical quantities measured in circuits, as electric charge is. Friction, momentum, density and volume belong to mechanics."
+  },
+  {
+    "id": "vc108-60",
+    "subtest": "VC",
+    "difficulty": 3,
+    "relationship": "human-body-systems",
+    "domain": "science",
+    "words": [
+      "digestive",
+      "circulatory",
+      "respiratory"
+    ],
+    "answer": "nervous",
+    "distractors": [
+      "magnetic",
+      "electrical",
+      "hydraulic",
+      "solar"
+    ],
+    "explanation": "All are organ systems in the human body, as the nervous system is. Magnetic, electrical, hydraulic and solar describe physical or engineering systems."
+  },
+  {
+    "id": "vc108-61",
+    "subtest": "VC",
+    "difficulty": 3,
+    "relationship": "types-of-rock-weathering",
+    "domain": "science",
+    "words": [
+      "freeze-thaw",
+      "onion-skin",
+      "acid rain"
+    ],
+    "answer": "biological weathering",
+    "distractors": [
+      "volcanic eruption",
+      "earthquake",
+      "tsunami",
+      "deposition"
+    ],
+    "explanation": "All are processes of weathering that break down rock in place, as biological weathering does. Eruptions, earthquakes and tsunamis are sudden tectonic events, and deposition builds up sediment."
+  },
+  {
+    "id": "vc108-62",
+    "subtest": "VC",
+    "difficulty": 3,
+    "relationship": "persuasive-techniques",
+    "domain": "language",
+    "words": [
+      "rhetorical question",
+      "repetition",
+      "alliteration"
+    ],
+    "answer": "emotive language",
+    "distractors": [
+      "bibliography",
+      "index",
+      "glossary",
+      "contents page"
+    ],
+    "explanation": "All are persuasive or rhetorical techniques used in speeches and writing, as emotive language is. Bibliographies, indexes, glossaries and contents pages are reference sections of a book."
+  },
+  {
+    "id": "vc108-63",
+    "subtest": "VC",
+    "difficulty": 3,
+    "relationship": "types-of-irony-and-humour",
+    "domain": "language",
+    "words": [
+      "satire",
+      "parody",
+      "caricature"
+    ],
+    "answer": "lampoon",
+    "distractors": [
+      "elegy",
+      "eulogy",
+      "biography",
+      "textbook"
+    ],
+    "explanation": "All use humour or exaggeration to poke fun at people or society, as a lampoon does. Elegies, eulogies, biographies and textbooks are serious forms."
+  },
+  {
+    "id": "vc108-64",
+    "subtest": "VC",
+    "difficulty": 3,
+    "relationship": "historical-sources-primary",
+    "domain": "history",
+    "words": [
+      "diary",
+      "letter",
+      "photograph"
+    ],
+    "answer": "eyewitness account",
+    "distractors": [
+      "textbook",
+      "encyclopaedia",
+      "biography",
+      "documentary"
+    ],
+    "explanation": "All are primary historical sources created at the time of an event, as an eyewitness account is. Textbooks, encyclopaedias, biographies and documentaries are secondary sources."
+  },
+  {
+    "id": "vc108-65",
+    "subtest": "VC",
+    "difficulty": 3,
+    "relationship": "voting-and-parliament",
+    "domain": "law",
+    "words": [
+      "ballot",
+      "constituency",
+      "manifesto"
+    ],
+    "answer": "referendum",
+    "distractors": [
+      "verdict",
+      "jury",
+      "defendant",
+      "witness"
+    ],
+    "explanation": "All are terms connected with elections and voting, as a referendum is. Verdicts, juries, defendants and witnesses belong to law courts."
+  },
+  {
+    "id": "vc108-66",
+    "subtest": "VC",
+    "difficulty": 3,
+    "relationship": "musical-forms",
+    "domain": "everyday",
+    "words": [
+      "symphony",
+      "concerto",
+      "sonata"
+    ],
+    "answer": "oratorio",
+    "distractors": [
+      "metronome",
+      "baton",
+      "music stand",
+      "tuning fork"
+    ],
+    "explanation": "All are large-scale classical musical compositions, as an oratorio is. Metronomes, batons, music stands and tuning forks are physical tools."
+  },
+  {
+    "id": "vc108-67",
+    "subtest": "VC",
+    "difficulty": 3,
+    "relationship": "camera-parts",
+    "domain": "everyday",
+    "words": [
+      "shutter",
+      "aperture",
+      "viewfinder"
+    ],
+    "answer": "lens",
+    "distractors": [
+      "frame",
+      "album",
+      "gallery",
+      "easel"
+    ],
+    "explanation": "All are working parts of a camera, as the lens is. Frames, albums, galleries and easels are used to display or store finished pictures."
+  },
+  {
+    "id": "vc108-68",
+    "subtest": "VC",
+    "difficulty": 3,
+    "relationship": "economic-terms",
+    "domain": "trade",
+    "words": [
+      "inflation",
+      "recession",
+      "tariff"
+    ],
+    "answer": "subsidy",
+    "distractors": [
+      "glacier",
+      "equator",
+      "monsoon",
+      "tundra"
+    ],
+    "explanation": "All are economic terms describing prices, trade or financial policy, as a subsidy is. Glaciers, equators, monsoons and tundra are geographical terms."
+  },
+  {
+    "id": "vc108-69",
+    "subtest": "VC",
+    "difficulty": 3,
+    "relationship": "types-of-argument-flaw",
+    "domain": "abstract",
+    "words": [
+      "bias",
+      "prejudice",
+      "stereotype"
+    ],
+    "answer": "partiality",
+    "distractors": [
+      "evidence",
+      "objectivity",
+      "proof",
+      "neutrality"
+    ],
+    "explanation": "All describe unfair, one-sided attitudes or judgements, as partiality does. Evidence, objectivity, proof and neutrality aim for fairness and accuracy."
+  },
+  {
+    "id": "vc108-70",
+    "subtest": "VC",
+    "difficulty": 3,
+    "relationship": "ways-of-solving-disputes",
+    "domain": "law",
+    "words": [
+      "mediation",
+      "arbitration",
+      "compromise"
+    ],
+    "answer": "reconciliation",
+    "distractors": [
+      "feud",
+      "vendetta",
+      "rivalry",
+      "boycott"
+    ],
+    "explanation": "All are peaceful ways of settling a disagreement, as reconciliation is. Feuds, vendettas, rivalries and boycotts prolong conflict."
+  }
+]

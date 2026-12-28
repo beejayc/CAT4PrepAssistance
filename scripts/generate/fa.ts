@@ -106,7 +106,7 @@ function make(tag: string, foldCount: number, punchCount: number, diagonal: bool
   const punches = r.shuffle(spots).slice(0, punchCount);
   const answer = unfold(folds, punches);
 
-  // Each wrong sheet comes from a typical slip.
+  // Each wrong sheet comes from a typical slip; include same-hole-count distractors so counting alone never solves it.
   const flip = (l: Line) => answer.map((p) => mirror(l, p));
   const slide = folds.reduceRight<Point[]>((found, f) => {
     const gap = f.line.a && f.line.b ? 25 : 2 * Math.abs(f.line.c - (f.line.a ? punches[0]![0] : punches[0]![1]));
@@ -114,11 +114,20 @@ function make(tag: string, foldCount: number, punchCount: number, diagonal: bool
     return unique([...found, ...moved]);
   }, punches);
   const inside = (points: Point[]) => unique(points).filter(([x, y]) => x > 0 && x < 100 && y > 0 && y < 100);
-  const wrong = [
-    ...folds.map((_, skip) => unfold(folds.filter((__, i) => i !== skip), punches)),
-    inside(slide),
+  const altSpots = r.shuffle(spots.filter((sp) => !punches.some((p) => key(p) === key(sp))));
+  const altUnfolded = altSpots.slice(0, 3).map((sp) => unfold(folds, [sp, ...punches.slice(1)]));
+  const sameCountWrong = [
     inside(flip({ a: 1, b: 0, c: 50 })),
     inside(flip({ a: 0, b: 1, c: 50 })),
+    inside(answer.map(([x, y]): Point => [100 - y, x])),
+    inside(answer.map(([x, y]): Point => [y, x])),
+    ...altUnfolded.map(inside),
+  ].filter((w) => w.length === answer.length);
+  const wrong = [
+    ...sameCountWrong.slice(0, 2),
+    ...folds.map((_, skip) => unfold(folds.filter((__, i) => i !== skip), punches)),
+    inside(slide),
+    ...sameCountWrong.slice(2),
     inside([...answer.slice(1), mirror({ a: 1, b: -1, c: 0 }, answer[0]!)]),
     inside([...answer.slice(1), [(answer[0]![0] + 25) % 100, answer[0]![1]]]),
     punches,
@@ -153,8 +162,8 @@ const RULES: [string, 1 | 2 | 3, number, number, boolean][] = [
   ['two-folds-two-holes', 2, 2, 2, false],
   ['diagonal-two-holes', 2, 1, 2, true],
   ['diagonal-second-fold', 2, 2, 1, true],
+  ['three-folds-orth-one-hole', 3, 3, 1, false],
   ['three-folds-one-hole', 3, 3, 1, true],
-  ['three-folds-two-holes', 3, 3, 2, false],
   ['diagonal-two-folds-two-holes', 3, 2, 2, true],
 ];
 

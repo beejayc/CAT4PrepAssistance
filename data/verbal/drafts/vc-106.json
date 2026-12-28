@@ -1,0 +1,1402 @@
+[
+  {
+    "id": "vc106-01",
+    "subtest": "VC",
+    "difficulty": 1,
+    "relationship": "footwear",
+    "domain": "everyday",
+    "words": [
+      "boot",
+      "sandal",
+      "slipper"
+    ],
+    "answer": "trainer",
+    "distractors": [
+      "sock",
+      "glove",
+      "scarf",
+      "belt"
+    ],
+    "explanation": "All are types of footwear worn on the outside of the foot, as a trainer is. Socks are worn inside shoes, and the others are worn elsewhere."
+  },
+  {
+    "id": "vc106-02",
+    "subtest": "VC",
+    "difficulty": 1,
+    "relationship": "writing-tools",
+    "domain": "everyday",
+    "words": [
+      "pencil",
+      "pen",
+      "crayon"
+    ],
+    "answer": "marker",
+    "distractors": [
+      "rubber",
+      "ruler",
+      "stapler",
+      "folder"
+    ],
+    "explanation": "All are tools used to make marks or write on paper, as a marker is. A rubber erases, a ruler measures and a stapler fastens."
+  },
+  {
+    "id": "vc106-03",
+    "subtest": "VC",
+    "difficulty": 1,
+    "relationship": "kitchen-appliances",
+    "domain": "everyday",
+    "words": [
+      "toaster",
+      "kettle",
+      "blender"
+    ],
+    "answer": "microwave",
+    "distractors": [
+      "plate",
+      "saucepan",
+      "cutlery",
+      "napkin"
+    ],
+    "explanation": "All are electrical kitchen appliances, as a microwave is. Plates, saucepans, cutlery and napkins do not run on electricity."
+  },
+  {
+    "id": "vc106-04",
+    "subtest": "VC",
+    "difficulty": 1,
+    "relationship": "board-games",
+    "domain": "everyday",
+    "words": [
+      "chess",
+      "draughts",
+      "backgammon"
+    ],
+    "answer": "ludo",
+    "distractors": [
+      "poker",
+      "darts",
+      "snooker",
+      "bowling"
+    ],
+    "explanation": "All are games played on a board with pieces, as ludo is. Poker uses cards, and darts, snooker and bowling are skill games without a board."
+  },
+  {
+    "id": "vc106-05",
+    "subtest": "VC",
+    "difficulty": 1,
+    "relationship": "card-suits-and-games",
+    "domain": "everyday",
+    "words": [
+      "poker",
+      "bridge",
+      "whist"
+    ],
+    "answer": "rummy",
+    "distractors": [
+      "chess",
+      "dominoes",
+      "bingo",
+      "roulette"
+    ],
+    "explanation": "All are games played with a standard pack of playing cards, as rummy is. The others use a board, tiles, balls or a wheel."
+  },
+  {
+    "id": "vc106-06",
+    "subtest": "VC",
+    "difficulty": 1,
+    "relationship": "rooms-in-house",
+    "domain": "everyday",
+    "words": [
+      "kitchen",
+      "bedroom",
+      "bathroom"
+    ],
+    "answer": "attic",
+    "distractors": [
+      "garden",
+      "pavement",
+      "chimney",
+      "fence"
+    ],
+    "explanation": "All are rooms or interior spaces inside a house, as an attic is. A garden, pavement, fence and chimney are outside."
+  },
+  {
+    "id": "vc106-07",
+    "subtest": "VC",
+    "difficulty": 1,
+    "relationship": "capital-cities",
+    "domain": "geography",
+    "words": [
+      "Paris",
+      "Tokyo",
+      "Madrid"
+    ],
+    "answer": "Ottawa",
+    "distractors": [
+      "Sydney",
+      "Barcelona",
+      "Munich",
+      "Venice"
+    ],
+    "explanation": "All are national capital cities, as Ottawa is for Canada. Sydney, Barcelona, Munich and Venice are well-known cities but not national capitals."
+  },
+  {
+    "id": "vc106-08",
+    "subtest": "VC",
+    "difficulty": 1,
+    "relationship": "continents",
+    "domain": "geography",
+    "words": [
+      "Africa",
+      "Europe",
+      "Asia"
+    ],
+    "answer": "Antarctica",
+    "distractors": [
+      "Greenland",
+      "Britain",
+      "Madagascar",
+      "Iceland"
+    ],
+    "explanation": "All are continents, as Antarctica is. Greenland, Britain, Madagascar and Iceland are islands."
+  },
+  {
+    "id": "vc106-09",
+    "subtest": "VC",
+    "difficulty": 1,
+    "relationship": "oceans",
+    "domain": "geography",
+    "words": [
+      "Atlantic",
+      "Pacific",
+      "Indian"
+    ],
+    "answer": "Arctic",
+    "distractors": [
+      "Mediterranean",
+      "Baltic",
+      "Caspian",
+      "Caribbean"
+    ],
+    "explanation": "All are major world oceans, as the Arctic Ocean is. The others are smaller seas."
+  },
+  {
+    "id": "vc106-10",
+    "subtest": "VC",
+    "difficulty": 1,
+    "relationship": "mountain-ranges",
+    "domain": "geography",
+    "words": [
+      "Alps",
+      "Andes",
+      "Himalayas"
+    ],
+    "answer": "Rockies",
+    "distractors": [
+      "Everest",
+      "Sahara",
+      "Amazon",
+      "Thames"
+    ],
+    "explanation": "All are mountain ranges, as the Rockies are. Everest is a single peak, the Sahara is a desert and the Amazon and Thames are rivers."
+  },
+  {
+    "id": "vc106-11",
+    "subtest": "VC",
+    "difficulty": 1,
+    "relationship": "baked-goods",
+    "domain": "everyday",
+    "words": [
+      "scone",
+      "muffin",
+      "croissant"
+    ],
+    "answer": "biscuit",
+    "distractors": [
+      "porridge",
+      "soup",
+      "salad",
+      "yoghurt"
+    ],
+    "explanation": "All are baked flour foods, as a biscuit is. The others are boiled, mixed or cultured rather than baked."
+  },
+  {
+    "id": "vc106-12",
+    "subtest": "VC",
+    "difficulty": 1,
+    "relationship": "compass-points",
+    "domain": "geography",
+    "words": [
+      "north",
+      "south",
+      "east"
+    ],
+    "answer": "west",
+    "distractors": [
+      "left",
+      "upward",
+      "forward",
+      "centre"
+    ],
+    "explanation": "All are cardinal points of the compass, as west is. Left, upward, forward and centre are relative positions, not compass directions."
+  },
+  {
+    "id": "vc106-13",
+    "subtest": "VC",
+    "difficulty": 1,
+    "relationship": "cutlery",
+    "domain": "everyday",
+    "words": [
+      "knife",
+      "fork",
+      "spoon"
+    ],
+    "answer": "teaspoon",
+    "distractors": [
+      "plate",
+      "bowl",
+      "saucer",
+      "napkin"
+    ],
+    "explanation": "All are pieces of cutlery used for eating food, as a teaspoon is. Plates, bowls and saucers are crockery and a napkin is cloth or paper."
+  },
+  {
+    "id": "vc106-14",
+    "subtest": "VC",
+    "difficulty": 1,
+    "relationship": "public-transport",
+    "domain": "everyday",
+    "words": [
+      "bus",
+      "tram",
+      "ferry"
+    ],
+    "answer": "train",
+    "distractors": [
+      "bicycle",
+      "tractor",
+      "skateboard",
+      "wheelbarrow"
+    ],
+    "explanation": "All are forms of public transport that carry many fare-paying passengers, as a train does. The others are private or working vehicles."
+  },
+  {
+    "id": "vc106-15",
+    "subtest": "VC",
+    "difficulty": 1,
+    "relationship": "bags-for-carrying",
+    "domain": "everyday",
+    "words": [
+      "rucksack",
+      "satchel",
+      "suitcase"
+    ],
+    "answer": "briefcase",
+    "distractors": [
+      "cupboard",
+      "shelf",
+      "drawer",
+      "table"
+    ],
+    "explanation": "All are portable bags or cases for carrying belongings, as a briefcase is. The others are pieces of furniture."
+  },
+  {
+    "id": "vc106-16",
+    "subtest": "VC",
+    "difficulty": 1,
+    "relationship": "garden-tools",
+    "domain": "everyday",
+    "words": [
+      "rake",
+      "hoe",
+      "spade"
+    ],
+    "answer": "fork",
+    "distractors": [
+      "lawn",
+      "flowerbed",
+      "hedge",
+      "shed"
+    ],
+    "explanation": "All are hand tools used for working the soil in a garden, as a garden fork is. The others are parts or buildings of a garden."
+  },
+  {
+    "id": "vc106-17",
+    "subtest": "VC",
+    "difficulty": 1,
+    "relationship": "team-ball-games",
+    "domain": "everyday",
+    "words": [
+      "football",
+      "rugby",
+      "netball"
+    ],
+    "answer": "basketball",
+    "distractors": [
+      "swimming",
+      "archery",
+      "gymnastics",
+      "cycling"
+    ],
+    "explanation": "All are team sports played with a ball, as basketball is. The others are individual sports without a ball."
+  },
+  {
+    "id": "vc106-18",
+    "subtest": "VC",
+    "difficulty": 1,
+    "relationship": "parts-of-a-book",
+    "domain": "everyday",
+    "words": [
+      "cover",
+      "spine",
+      "chapter"
+    ],
+    "answer": "page",
+    "distractors": [
+      "author",
+      "reader",
+      "library",
+      "bookshelf"
+    ],
+    "explanation": "All are physical or structural parts of a book, as a page is. Authors and readers are people, and libraries and bookshelves hold books."
+  },
+  {
+    "id": "vc106-19",
+    "subtest": "VC",
+    "difficulty": 1,
+    "relationship": "bedding",
+    "domain": "everyday",
+    "words": [
+      "sheet",
+      "duvet",
+      "blanket"
+    ],
+    "answer": "pillow",
+    "distractors": [
+      "wardrobe",
+      "curtain",
+      "carpet",
+      "lamp"
+    ],
+    "explanation": "All are items of bedding used on a bed, as a pillow is. The others are bedroom furnishings not placed on the bed."
+  },
+  {
+    "id": "vc106-20",
+    "subtest": "VC",
+    "difficulty": 1,
+    "relationship": "jewellery",
+    "domain": "everyday",
+    "words": [
+      "necklace",
+      "bracelet",
+      "brooch"
+    ],
+    "answer": "earring",
+    "distractors": [
+      "handbag",
+      "umbrella",
+      "spectacles",
+      "watchstrap"
+    ],
+    "explanation": "All are pieces of decorative jewellery worn on the body, as an earring is. The others are practical accessories."
+  },
+  {
+    "id": "vc106-21",
+    "subtest": "VC",
+    "difficulty": 1,
+    "relationship": "seasons-and-festivals",
+    "domain": "everyday",
+    "words": [
+      "spring",
+      "summer",
+      "autumn"
+    ],
+    "answer": "winter",
+    "distractors": [
+      "Monday",
+      "January",
+      "midnight",
+      "century"
+    ],
+    "explanation": "All are seasons of the year, as winter is. The others are a day, a month, a time of day and a span of years."
+  },
+  {
+    "id": "vc106-22",
+    "subtest": "VC",
+    "difficulty": 2,
+    "relationship": "multi-event-athletics",
+    "domain": "everyday",
+    "words": [
+      "triathlon",
+      "heptathlon",
+      "decathlon"
+    ],
+    "answer": "pentathlon",
+    "distractors": [
+      "sprint",
+      "marathon",
+      "hurdles",
+      "relay"
+    ],
+    "explanation": "All are multi-event competitions combining several disciplines, as a pentathlon does. Sprints, marathons, hurdles and relays are single running events."
+  },
+  {
+    "id": "vc106-23",
+    "subtest": "VC",
+    "difficulty": 2,
+    "relationship": "parts-of-a-ship",
+    "domain": "everyday",
+    "words": [
+      "bow",
+      "stern",
+      "keel"
+    ],
+    "answer": "hull",
+    "distractors": [
+      "harbour",
+      "lighthouse",
+      "buoy",
+      "pier"
+    ],
+    "explanation": "All are structural parts of a ship itself, as the hull is. Harbours, lighthouses, buoys and piers are outside the ship."
+  },
+  {
+    "id": "vc106-24",
+    "subtest": "VC",
+    "difficulty": 2,
+    "relationship": "parts-of-a-bicycle",
+    "domain": "everyday",
+    "words": [
+      "pedal",
+      "saddle",
+      "spoke"
+    ],
+    "answer": "chain",
+    "distractors": [
+      "helmet",
+      "pavement",
+      "cyclist",
+      "garage"
+    ],
+    "explanation": "All are mechanical parts of a bicycle, as the chain is. A helmet is worn by the cyclist, and pavement and garage are places."
+  },
+  {
+    "id": "vc106-25",
+    "subtest": "VC",
+    "difficulty": 2,
+    "relationship": "world-deserts",
+    "domain": "geography",
+    "words": [
+      "Sahara",
+      "Gobi",
+      "Kalahari"
+    ],
+    "answer": "Atacama",
+    "distractors": [
+      "Amazon",
+      "Danube",
+      "Andes",
+      "Siberia"
+    ],
+    "explanation": "All are famous deserts, as the Atacama is. The Amazon and Danube are rivers, the Andes are mountains and Siberia is a cold region."
+  },
+  {
+    "id": "vc106-26",
+    "subtest": "VC",
+    "difficulty": 2,
+    "relationship": "major-rivers",
+    "domain": "geography",
+    "words": [
+      "Nile",
+      "Amazon",
+      "Danube"
+    ],
+    "answer": "Thames",
+    "distractors": [
+      "Everest",
+      "Sahara",
+      "Pacific",
+      "Sicily"
+    ],
+    "explanation": "All are rivers, as the Thames is. Everest is a mountain, the Sahara is a desert, the Pacific is an ocean and Sicily is an island."
+  },
+  {
+    "id": "vc106-27",
+    "subtest": "VC",
+    "difficulty": 2,
+    "relationship": "island-nations",
+    "domain": "geography",
+    "words": [
+      "Japan",
+      "Iceland",
+      "Ireland"
+    ],
+    "answer": "New Zealand",
+    "distractors": [
+      "Switzerland",
+      "Brazil",
+      "Egypt",
+      "Canada"
+    ],
+    "explanation": "All are island countries completely surrounded by sea, as New Zealand is. The others are mainland or landlocked nations."
+  },
+  {
+    "id": "vc106-28",
+    "subtest": "VC",
+    "difficulty": 2,
+    "relationship": "historical-civilisations",
+    "domain": "history",
+    "words": [
+      "Roman",
+      "Greek",
+      "Egyptian"
+    ],
+    "answer": "Mayan",
+    "distractors": [
+      "Victorian",
+      "medieval",
+      "modern",
+      "prehistoric"
+    ],
+    "explanation": "All name ancient civilisations, as Mayan does. Victorian, medieval, modern and prehistoric name broad time periods rather than specific civilisations."
+  },
+  {
+    "id": "vc106-29",
+    "subtest": "VC",
+    "difficulty": 2,
+    "relationship": "medieval-weapons",
+    "domain": "history",
+    "words": [
+      "sword",
+      "spear",
+      "mace"
+    ],
+    "answer": "halberd",
+    "distractors": [
+      "helmet",
+      "shield",
+      "chainmail",
+      "rampart"
+    ],
+    "explanation": "All are hand-held medieval weapons for attacking, as a halberd is. Helmets, shields, chainmail and ramparts are for defence."
+  },
+  {
+    "id": "vc106-30",
+    "subtest": "VC",
+    "difficulty": 2,
+    "relationship": "parts-of-a-church",
+    "domain": "everyday",
+    "words": [
+      "nave",
+      "choir",
+      "spire"
+    ],
+    "answer": "belfry",
+    "distractors": [
+      "vicar",
+      "hymn",
+      "sermon",
+      "parish"
+    ],
+    "explanation": "All are architectural parts of a church building, as a belfry is. A vicar is a person, a parish is a district and hymns and sermons are part of a service."
+  },
+  {
+    "id": "vc106-31",
+    "subtest": "VC",
+    "difficulty": 2,
+    "relationship": "window-coverings",
+    "domain": "everyday",
+    "words": [
+      "curtain",
+      "blind",
+      "shutter"
+    ],
+    "answer": "drape",
+    "distractors": [
+      "pane",
+      "sill",
+      "frame",
+      "hinge"
+    ],
+    "explanation": "All are coverings used to block light or give privacy at a window, as a drape is. Panes, sills, frames and hinges are fixed parts of the window itself."
+  },
+  {
+    "id": "vc106-32",
+    "subtest": "VC",
+    "difficulty": 2,
+    "relationship": "lighting-fixtures",
+    "domain": "everyday",
+    "words": [
+      "chandelier",
+      "lantern",
+      "sconce"
+    ],
+    "answer": "lamp",
+    "distractors": [
+      "mirror",
+      "curtain",
+      "carpet",
+      "fireplace"
+    ],
+    "explanation": "All are fixtures designed to hold a light source, as a lamp is. Mirrors reflect light but do not produce it, and the others are furnishings."
+  },
+  {
+    "id": "vc106-33",
+    "subtest": "VC",
+    "difficulty": 2,
+    "relationship": "map-projections-and-types",
+    "domain": "geography",
+    "words": [
+      "atlas",
+      "globe",
+      "chart"
+    ],
+    "answer": "map",
+    "distractors": [
+      "compass",
+      "telescope",
+      "diary",
+      "novel"
+    ],
+    "explanation": "All are representations of the Earth's surface or sea routes, as a map is. A compass shows direction and a telescope magnifies distant objects."
+  },
+  {
+    "id": "vc106-34",
+    "subtest": "VC",
+    "difficulty": 2,
+    "relationship": "ways-to-cook-dry-heat",
+    "domain": "everyday",
+    "words": [
+      "roast",
+      "bake",
+      "grill"
+    ],
+    "answer": "toast",
+    "distractors": [
+      "boil",
+      "steam",
+      "poach",
+      "stew"
+    ],
+    "explanation": "All cook food with dry heat rather than water, as toasting does. Boiling, steaming, poaching and stewing use water or steam."
+  },
+  {
+    "id": "vc106-35",
+    "subtest": "VC",
+    "difficulty": 2,
+    "relationship": "herbs-and-spices",
+    "domain": "everyday",
+    "words": [
+      "cinnamon",
+      "ginger",
+      "nutmeg"
+    ],
+    "answer": "clove",
+    "distractors": [
+      "flour",
+      "sugar",
+      "butter",
+      "vinegar"
+    ],
+    "explanation": "All are aromatic spices used to flavour food, as clove is. Flour, sugar, butter and vinegar are staple ingredients rather than spices."
+  },
+  {
+    "id": "vc106-36",
+    "subtest": "VC",
+    "difficulty": 2,
+    "relationship": "culinary-herbs",
+    "domain": "everyday",
+    "words": [
+      "basil",
+      "thyme",
+      "rosemary"
+    ],
+    "answer": "parsley",
+    "distractors": [
+      "pepper",
+      "salt",
+      "mustard",
+      "garlic"
+    ],
+    "explanation": "All are leafy green herbs used in cooking, as parsley is. Salt is a mineral, pepper and mustard come from seeds and garlic is a bulb."
+  },
+  {
+    "id": "vc106-37",
+    "subtest": "VC",
+    "difficulty": 2,
+    "relationship": "types-of-boat",
+    "domain": "everyday",
+    "words": [
+      "kayak",
+      "dinghy",
+      "gondola"
+    ],
+    "answer": "punt",
+    "distractors": [
+      "anchor",
+      "harbour",
+      "lighthouse",
+      "jetty"
+    ],
+    "explanation": "All are small boats propelled by oars, paddles or poles, as a punt is. The others are harbour structures or boat equipment."
+  },
+  {
+    "id": "vc106-38",
+    "subtest": "VC",
+    "difficulty": 2,
+    "relationship": "road-features",
+    "domain": "everyday",
+    "words": [
+      "roundabout",
+      "junction",
+      "crossroads"
+    ],
+    "answer": "lay-by",
+    "distractors": [
+      "lorry",
+      "motorist",
+      "petrol",
+      "tyre"
+    ],
+    "explanation": "All are engineered features of a road, as a lay-by is. The others are vehicles, drivers, fuel or vehicle parts."
+  },
+  {
+    "id": "vc106-39",
+    "subtest": "VC",
+    "difficulty": 2,
+    "relationship": "railway-features",
+    "domain": "everyday",
+    "words": [
+      "platform",
+      "signal",
+      "siding"
+    ],
+    "answer": "level crossing",
+    "distractors": [
+      "passenger",
+      "ticket",
+      "luggage",
+      "timetable"
+    ],
+    "explanation": "All are fixed structures or features of a railway line, as a level crossing is. The others are people or items carried on a journey."
+  },
+  {
+    "id": "vc106-40",
+    "subtest": "VC",
+    "difficulty": 2,
+    "relationship": "sewing-notions",
+    "domain": "everyday",
+    "words": [
+      "needle",
+      "thimble",
+      "bobbin"
+    ],
+    "answer": "pin",
+    "distractors": [
+      "velvet",
+      "cotton",
+      "wool",
+      "silk"
+    ],
+    "explanation": "All are small tools or aids used in sewing, as a pin is. Velvet, cotton, wool and silk are fabrics or fibres."
+  },
+  {
+    "id": "vc106-41",
+    "subtest": "VC",
+    "difficulty": 2,
+    "relationship": "art-genres",
+    "domain": "everyday",
+    "words": [
+      "cubism",
+      "impressionism",
+      "realism"
+    ],
+    "answer": "surrealism",
+    "distractors": [
+      "canvas",
+      "easel",
+      "brush",
+      "palette"
+    ],
+    "explanation": "All are named movements or styles in art history, as surrealism is. The others are physical equipment used by a painter."
+  },
+  {
+    "id": "vc106-42",
+    "subtest": "VC",
+    "difficulty": 2,
+    "relationship": "orchestra-sections",
+    "domain": "everyday",
+    "words": [
+      "strings",
+      "brass",
+      "woodwind"
+    ],
+    "answer": "percussion",
+    "distractors": [
+      "conductor",
+      "concert",
+      "symphony",
+      "rehearsal"
+    ],
+    "explanation": "All are the four main instrument families of an orchestra, as percussion is. The others are a person, a piece or an event."
+  },
+  {
+    "id": "vc106-43",
+    "subtest": "VC",
+    "difficulty": 2,
+    "relationship": "vocal-ranges",
+    "domain": "everyday",
+    "words": [
+      "soprano",
+      "alto",
+      "tenor"
+    ],
+    "answer": "bass",
+    "distractors": [
+      "chorus",
+      "solo",
+      "melody",
+      "rhythm"
+    ],
+    "explanation": "All are standard singing voice ranges, as bass is. Chorus, solo, melody and rhythm are musical terms but not voice ranges."
+  },
+  {
+    "id": "vc106-44",
+    "subtest": "VC",
+    "difficulty": 2,
+    "relationship": "athletics-track-events",
+    "domain": "everyday",
+    "words": [
+      "sprint",
+      "hurdles",
+      "relay"
+    ],
+    "answer": "steeplechase",
+    "distractors": [
+      "javelin",
+      "discus",
+      "long jump",
+      "high jump"
+    ],
+    "explanation": "All are running events held on an athletics track, as the steeplechase is. The others are throwing or jumping field events."
+  },
+  {
+    "id": "vc106-45",
+    "subtest": "VC",
+    "difficulty": 2,
+    "relationship": "winter-sports",
+    "domain": "everyday",
+    "words": [
+      "skiing",
+      "skating",
+      "curling"
+    ],
+    "answer": "snowboarding",
+    "distractors": [
+      "rowing",
+      "surfing",
+      "archery",
+      "fencing"
+    ],
+    "explanation": "All are sports performed on snow or ice, as snowboarding is. The others take place on water or indoors."
+  },
+  {
+    "id": "vc106-46",
+    "subtest": "VC",
+    "difficulty": 2,
+    "relationship": "gymnastics-apparatus",
+    "domain": "everyday",
+    "words": [
+      "vault",
+      "beam",
+      "pommel horse"
+    ],
+    "answer": "uneven bars",
+    "distractors": [
+      "racket",
+      "shuttlecock",
+      "wicket",
+      "hurdle"
+    ],
+    "explanation": "All are pieces of gymnastics apparatus, as uneven bars are. The others belong to racket sports, cricket or athletics."
+  },
+  {
+    "id": "vc106-47",
+    "subtest": "VC",
+    "difficulty": 2,
+    "relationship": "camping-gear",
+    "domain": "everyday",
+    "words": [
+      "tent",
+      "sleeping bag",
+      "lantern"
+    ],
+    "answer": "camping stove",
+    "distractors": [
+      "hotel",
+      "suitcase",
+      "reception",
+      "lift"
+    ],
+    "explanation": "All are portable items used when camping outdoors, as a camping stove is. The others belong to staying in a hotel."
+  },
+  {
+    "id": "vc106-48",
+    "subtest": "VC",
+    "difficulty": 2,
+    "relationship": "postal-items",
+    "domain": "everyday",
+    "words": [
+      "stamp",
+      "envelope",
+      "parcel"
+    ],
+    "answer": "postcard",
+    "distractors": [
+      "telephone",
+      "radio",
+      "television",
+      "newspaper"
+    ],
+    "explanation": "All are items sent or used in the postal system, as a postcard is. The others are broadcast or electronic media."
+  },
+  {
+    "id": "vc106-49",
+    "subtest": "VC",
+    "difficulty": 2,
+    "relationship": "archery-gear",
+    "domain": "everyday",
+    "words": [
+      "bow",
+      "arrow",
+      "quiver"
+    ],
+    "answer": "target",
+    "distractors": [
+      "sword",
+      "helmet",
+      "lance",
+      "shield"
+    ],
+    "explanation": "All are items directly used in archery, as a target is. The others are knightly combat gear."
+  },
+  {
+    "id": "vc106-50",
+    "subtest": "VC",
+    "difficulty": 2,
+    "relationship": "weather-instruments",
+    "domain": "geography",
+    "words": [
+      "rain gauge",
+      "anemometer",
+      "wind vane"
+    ],
+    "answer": "barometer",
+    "distractors": [
+      "compass",
+      "sextant",
+      "odometer",
+      "stopwatch"
+    ],
+    "explanation": "All are instruments used to measure weather conditions, as a barometer measures air pressure. The others measure direction, angle, distance or time."
+  },
+  {
+    "id": "vc106-51",
+    "subtest": "VC",
+    "difficulty": 2,
+    "relationship": "farm-buildings",
+    "domain": "everyday",
+    "words": [
+      "barn",
+      "sty",
+      "henhouse"
+    ],
+    "answer": "cowshed",
+    "distractors": [
+      "tractor",
+      "plough",
+      "harvester",
+      "scarecrow"
+    ],
+    "explanation": "All are buildings on a farm for crops or livestock, as a cowshed is. The others are farm machines or outdoor objects."
+  },
+  {
+    "id": "vc106-52",
+    "subtest": "VC",
+    "difficulty": 2,
+    "relationship": "types-of-map-symbol",
+    "domain": "geography",
+    "words": [
+      "contour",
+      "grid line",
+      "isobar"
+    ],
+    "answer": "key",
+    "distractors": [
+      "cliff",
+      "valley",
+      "estuary",
+      "island"
+    ],
+    "explanation": "All are features printed on maps or weather charts to convey information, as a key is. The others are real physical landforms."
+  },
+  {
+    "id": "vc106-53",
+    "subtest": "VC",
+    "difficulty": 3,
+    "relationship": "architectural-arches-and-tops",
+    "domain": "everyday",
+    "words": [
+      "dome",
+      "spire",
+      "turret"
+    ],
+    "answer": "cupola",
+    "distractors": [
+      "cellar",
+      "foundation",
+      "basement",
+      "crypt"
+    ],
+    "explanation": "All are features built at the top of a building's roof, as a cupola is. Cellars, foundations, basements and crypts are underground."
+  },
+  {
+    "id": "vc106-54",
+    "subtest": "VC",
+    "difficulty": 3,
+    "relationship": "underground-spaces",
+    "domain": "everyday",
+    "words": [
+      "cellar",
+      "crypt",
+      "vault"
+    ],
+    "answer": "catacomb",
+    "distractors": [
+      "attic",
+      "balcony",
+      "spire",
+      "terrace"
+    ],
+    "explanation": "All are underground chambers or passages, as a catacomb is. Attics, balconies, spires and terraces are above ground."
+  },
+  {
+    "id": "vc106-55",
+    "subtest": "VC",
+    "difficulty": 3,
+    "relationship": "navigation-aids",
+    "domain": "geography",
+    "words": [
+      "compass",
+      "sextant",
+      "astrolabe"
+    ],
+    "answer": "chronometer",
+    "distractors": [
+      "anchor",
+      "rudder",
+      "mast",
+      "capstan"
+    ],
+    "explanation": "All are instruments used by navigators to find position or course at sea, as a marine chronometer is. Anchors, rudders, masts and capstans are ship fittings, not navigation instruments."
+  },
+  {
+    "id": "vc106-56",
+    "subtest": "VC",
+    "difficulty": 3,
+    "relationship": "bookbinding-parts",
+    "domain": "everyday",
+    "words": [
+      "spine",
+      "endpaper",
+      "dust jacket"
+    ],
+    "answer": "flyleaf",
+    "distractors": [
+      "chapter",
+      "index",
+      "footnote",
+      "plot"
+    ],
+    "explanation": "All are physical parts of how a book is bound and covered, as a flyleaf is. Chapters, indexes, footnotes and plots are parts of the written content."
+  },
+  {
+    "id": "vc106-57",
+    "subtest": "VC",
+    "difficulty": 3,
+    "relationship": "theatre-backstage-roles",
+    "domain": "work",
+    "words": [
+      "director",
+      "prompter",
+      "stagehand"
+    ],
+    "answer": "lighting technician",
+    "distractors": [
+      "spectator",
+      "critic",
+      "usher",
+      "playwright"
+    ],
+    "explanation": "All work directly on running a live stage performance behind the scenes, as a lighting technician does. Spectators, critics and ushers are in the audience area, and a playwright writes the script beforehand."
+  },
+  {
+    "id": "vc106-58",
+    "subtest": "VC",
+    "difficulty": 3,
+    "relationship": "heraldry-and-emblems",
+    "domain": "history",
+    "words": [
+      "crest",
+      "emblem",
+      "insignia"
+    ],
+    "answer": "coat of arms",
+    "distractors": [
+      "treaty",
+      "chronicle",
+      "ballad",
+      "charter"
+    ],
+    "explanation": "All are visual badges or symbols representing a family, group or rank, as a coat of arms is. The others are written documents or songs."
+  },
+  {
+    "id": "vc106-59",
+    "subtest": "VC",
+    "difficulty": 3,
+    "relationship": "ancient-monuments",
+    "domain": "history",
+    "words": [
+      "pyramid",
+      "obelisk",
+      "ziggurat"
+    ],
+    "answer": "monolith",
+    "distractors": [
+      "factory",
+      "stadium",
+      "warehouse",
+      "station"
+    ],
+    "explanation": "All are monumental stone structures built in antiquity, as a monolith is. The others are modern functional buildings."
+  },
+  {
+    "id": "vc106-60",
+    "subtest": "VC",
+    "difficulty": 3,
+    "relationship": "water-engineering",
+    "domain": "everyday",
+    "words": [
+      "aqueduct",
+      "canal",
+      "sluice"
+    ],
+    "answer": "lock",
+    "distractors": [
+      "bridge",
+      "tunnel",
+      "viaduct",
+      "motorway"
+    ],
+    "explanation": "All are man-made structures built to channel or control water, as a canal lock is. The others carry road or rail traffic."
+  },
+  {
+    "id": "vc106-61",
+    "subtest": "VC",
+    "difficulty": 3,
+    "relationship": "harbour-structures",
+    "domain": "everyday",
+    "words": [
+      "pier",
+      "jetty",
+      "breakwater"
+    ],
+    "answer": "quay",
+    "distractors": [
+      "buoy",
+      "anchor",
+      "sail",
+      "rudder"
+    ],
+    "explanation": "All are fixed structures built along a harbour or coast to shelter or berth boats, as a quay is. The others are floating or boat-mounted items."
+  },
+  {
+    "id": "vc106-62",
+    "subtest": "VC",
+    "difficulty": 3,
+    "relationship": "cloth-patterns",
+    "domain": "everyday",
+    "words": [
+      "tartan",
+      "gingham",
+      "paisley"
+    ],
+    "answer": "herringbone",
+    "distractors": [
+      "cotton",
+      "linen",
+      "wool",
+      "nylon"
+    ],
+    "explanation": "All are woven or printed patterns on fabric, as herringbone is. Cotton, linen, wool and nylon are materials rather than patterns."
+  },
+  {
+    "id": "vc106-63",
+    "subtest": "VC",
+    "difficulty": 3,
+    "relationship": "types-of-cheese-making-or-fermented",
+    "domain": "everyday",
+    "words": [
+      "vinegar",
+      "yoghurt",
+      "sourdough"
+    ],
+    "answer": "cheese",
+    "distractors": [
+      "sugar",
+      "salt",
+      "water",
+      "olive oil"
+    ],
+    "explanation": "All are foods made by fermentation using microbes, as cheese is. Sugar, salt, water and olive oil are not fermented."
+  },
+  {
+    "id": "vc106-64",
+    "subtest": "VC",
+    "difficulty": 3,
+    "relationship": "types-of-bread",
+    "domain": "everyday",
+    "words": [
+      "baguette",
+      "ciabatta",
+      "naan"
+    ],
+    "answer": "pitta",
+    "distractors": [
+      "pasta",
+      "risotto",
+      "porridge",
+      "couscous"
+    ],
+    "explanation": "All are kinds of baked bread from around the world, as pitta is. Pasta, risotto, porridge and couscous are boiled or steamed grain dishes."
+  },
+  {
+    "id": "vc106-65",
+    "subtest": "VC",
+    "difficulty": 3,
+    "relationship": "precision-timekeepers",
+    "domain": "everyday",
+    "words": [
+      "stopwatch",
+      "metronome",
+      "chronometer"
+    ],
+    "answer": "atomic clock",
+    "distractors": [
+      "calendar",
+      "almanac",
+      "diary",
+      "timetable"
+    ],
+    "explanation": "All are devices that measure exact intervals of time, as an atomic clock does. Calendars, almanacs, diaries and timetables record dates or schedules."
+  },
+  {
+    "id": "vc106-66",
+    "subtest": "VC",
+    "difficulty": 3,
+    "relationship": "ceramic-and-glass-crafts",
+    "domain": "everyday",
+    "words": [
+      "pottery",
+      "porcelain",
+      "stoneware"
+    ],
+    "answer": "earthenware",
+    "distractors": [
+      "bronze",
+      "pewter",
+      "timber",
+      "leather"
+    ],
+    "explanation": "All are types of ceramic made from clay, as earthenware is. Bronze and pewter are metals, timber is wood and leather is animal hide."
+  },
+  {
+    "id": "vc106-67",
+    "subtest": "VC",
+    "difficulty": 3,
+    "relationship": "river-features",
+    "domain": "geography",
+    "words": [
+      "meander",
+      "estuary",
+      "delta"
+    ],
+    "answer": "tributary",
+    "distractors": [
+      "glacier",
+      "volcano",
+      "dune",
+      "atoll"
+    ],
+    "explanation": "All are features of a river system, as a tributary is. Glaciers, volcanoes, dunes and atolls are ice, volcanic, desert or coral features."
+  },
+  {
+    "id": "vc106-68",
+    "subtest": "VC",
+    "difficulty": 3,
+    "relationship": "glacial-landforms",
+    "domain": "geography",
+    "words": [
+      "moraine",
+      "corrie",
+      "tarn"
+    ],
+    "answer": "arête",
+    "distractors": [
+      "delta",
+      "estuary",
+      "oasis",
+      "lagoon"
+    ],
+    "explanation": "All are landforms shaped by glaciers, as an arête ridge is. Deltas, estuaries, oases and lagoons are shaped by rivers, deserts or the sea."
+  },
+  {
+    "id": "vc106-69",
+    "subtest": "VC",
+    "difficulty": 3,
+    "relationship": "climate-zones",
+    "domain": "geography",
+    "words": [
+      "tundra",
+      "savanna",
+      "taiga"
+    ],
+    "answer": "steppe",
+    "distractors": [
+      "monsoon",
+      "blizzard",
+      "drought",
+      "cyclone"
+    ],
+    "explanation": "All are large natural vegetation and climate zones (biomes), as steppe is. Monsoons, blizzards, droughts and cyclones are weather events."
+  },
+  {
+    "id": "vc106-70",
+    "subtest": "VC",
+    "difficulty": 3,
+    "relationship": "historic-records",
+    "domain": "history",
+    "words": [
+      "chronicle",
+      "annals",
+      "archive"
+    ],
+    "answer": "register",
+    "distractors": [
+      "legend",
+      "myth",
+      "fable",
+      "fantasy"
+    ],
+    "explanation": "All are factual historical records of events or people, as a register is. Legends, myths, fables and fantasies are traditional or invented stories."
+  }
+]

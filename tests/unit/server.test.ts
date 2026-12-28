@@ -2,7 +2,7 @@ import { existsSync, readdirSync } from 'node:fs';
 import { request } from 'node:http';
 import { join } from 'node:path';
 import { afterEach, beforeEach, describe, expect, it } from 'vitest';
-import { getSubtest } from '../../shared/exam';
+import { MOCK_COUNT, PRACTICE_PER_SUBTEST, getSubtest } from '../../shared/exam';
 import { byId, startServer, type TestServer } from './server-helpers';
 
 let s: TestServer;
@@ -73,7 +73,7 @@ describe('practice', () => {
   it('does not repeat a question until the pool runs out, then reuses the oldest and says so', async () => {
     const seen = new Set<string>();
     const first: string[] = [];
-    for (let i = 0; i < 5; i++) {
+    for (let i = 0; i < 6; i++) {
       s.clock.now += 1000;
       const { body } = await practice({ count: 50 });
       for (const q of body.sections[0].questions) {
@@ -82,7 +82,7 @@ describe('practice', () => {
         if (i === 0) first.push(q.id);
       }
     }
-    expect(seen.size).toBe(250);
+    expect(seen.size).toBe(PRACTICE_PER_SUBTEST);
     s.clock.now += 1000;
     const { body } = await practice({ count: 10 });
     for (const q of body.sections[0].questions) {
@@ -94,7 +94,7 @@ describe('practice', () => {
   it.each([
     { subtest: 'XX' },
     { count: 0 },
-    { count: 251 },
+    { count: PRACTICE_PER_SUBTEST + 1 },
     { count: 2.5 },
     { difficulty: 4 },
     { feedback: 'never' },
@@ -206,7 +206,7 @@ describe('mock exams', () => {
   }, 30_000);
 
   it('refuses a mock that does not exist', async () => {
-    expect((await s.call('POST', '/api/mocks', { mock: 6, timed: true })).status).toBe(400);
+    expect((await s.call('POST', '/api/mocks', { mock: MOCK_COUNT + 1, timed: true })).status).toBe(400);
   });
 });
 

@@ -1,470 +1,482 @@
 [
- {
-  "id": "vc002-01",
-  "subtest": "VC",
-  "difficulty": 1,
-  "relationship": "metamorphic-rock",
-  "words": [
-   "slate",
-   "marble",
-   "quartzite"
-  ],
-  "answer": "gneiss",
-  "distractors": [
-   "granite",
-   "basalt",
-   "limestone",
-   "sandstone"
-  ],
-  "explanation": "All are metamorphic rocks, changed by heat or pressure, as gneiss is. Granite and basalt are igneous, while limestone and sandstone are sedimentary.",
-  "domain": "science"
- },
- {
-  "id": "vc002-02",
-  "subtest": "VC",
-  "difficulty": 1,
-  "relationship": "arachnid",
-  "words": [
-   "scorpion",
-   "tick",
-   "mite"
-  ],
-  "answer": "harvestman",
-  "distractors": [
-   "centipede",
-   "woodlouse",
-   "millipede",
-   "earwig"
-  ],
-  "explanation": "All are arachnids, and so is the eight-legged harvestman. Centipedes and millipedes are myriapods, a woodlouse is a crustacean and an earwig is an insect.",
-  "domain": "science"
- },
- {
-  "id": "vc002-03",
-  "subtest": "VC",
-  "difficulty": 1,
-  "relationship": "cephalopod",
-  "words": [
-   "squid",
-   "cuttlefish",
-   "octopus"
-  ],
-  "answer": "nautilus",
-  "distractors": [
-   "oyster",
-   "limpet",
-   "jellyfish",
-   "sea slug"
-  ],
-  "explanation": "All are cephalopods, molluscs with arms around the head, like the nautilus. Oysters, limpets and sea slugs are other kinds of mollusc, and a jellyfish is not a mollusc.",
-  "domain": "science"
- },
- {
-  "id": "vc002-04",
-  "subtest": "VC",
-  "difficulty": 1,
-  "relationship": "study-of-animal-group",
-  "words": [
-   "entomology",
-   "ornithology",
-   "herpetology"
-  ],
-  "answer": "ichthyology",
-  "distractors": [
-   "ecology",
-   "etymology",
-   "palaeontology",
-   "botany"
-  ],
-  "explanation": "Each is the study of a particular group of animals: insects, birds, reptiles and amphibians, and, for ichthyology, fish. Ecology and palaeontology are not limited to one animal group, botany concerns plants and etymology concerns word origins.",
-  "domain": "science"
- },
- {
-  "id": "vc002-05",
-  "subtest": "VC",
-  "difficulty": 1,
-  "relationship": "alloy",
-  "words": [
-   "brass",
-   "bronze",
-   "pewter"
-  ],
-  "answer": "solder",
-  "distractors": [
-   "zinc",
-   "tungsten",
-   "platinum",
-   "graphite"
-  ],
-  "explanation": "All are alloys, mixtures containing metals, as solder is. Zinc, tungsten and platinum are pure elements, and graphite is a form of carbon.",
-  "domain": "science"
- },
- {
-  "id": "vc002-06",
-  "subtest": "VC",
-  "difficulty": 1,
-  "relationship": "short-lived",
-  "words": [
-   "ephemeral",
-   "transient",
-   "fleeting"
-  ],
-  "answer": "evanescent",
-  "distractors": [
-   "perennial",
-   "sporadic",
-   "intermittent",
-   "imminent"
-  ],
-  "explanation": "All describe something that lasts only a short time, as evanescent does. Sporadic and intermittent mean happening now and then, perennial means long-lasting and imminent means about to happen."
- },
- {
-  "id": "vc002-07",
-  "subtest": "VC",
-  "difficulty": 1,
-  "relationship": "done-in-secret",
-  "words": [
-   "furtive",
-   "surreptitious",
-   "clandestine"
-  ],
-  "answer": "covert",
-  "distractors": [
-   "overt",
-   "illicit",
-   "reclusive",
-   "ambiguous"
-  ],
-  "explanation": "All describe something done secretly, which is what covert means. Illicit means forbidden, whether or not it is hidden, and reclusive means avoiding company."
- },
- {
-  "id": "vc002-08",
-  "subtest": "VC",
-  "difficulty": 2,
-  "relationship": "hormone-gland",
-  "words": [
-   "thyroid",
-   "pituitary",
-   "adrenal"
-  ],
-  "answer": "pineal",
-  "distractors": [
-   "salivary",
-   "lacrimal",
-   "sweat",
-   "sebaceous"
-  ],
-  "explanation": "All are glands that release hormones into the blood, as the pineal gland does. Salivary, tear (lacrimal), sweat and oil (sebaceous) glands release their substances through ducts or onto surfaces.",
-  "domain": "science"
- },
- {
-  "id": "vc002-09",
-  "subtest": "VC",
-  "difficulty": 2,
-  "relationship": "formed-by-deposition",
-  "words": [
-   "delta",
-   "spit",
-   "tombolo"
-  ],
-  "answer": "moraine",
-  "distractors": [
-   "fjord",
-   "ar\u00eate",
-   "gorge",
-   "corrie"
-  ],
-  "explanation": "All are landforms built up from deposited material, as a moraine is from debris left by a glacier. Fjords, ar\u00eates, gorges and corries are carved out by erosion.",
-  "domain": "science"
- },
- {
-  "id": "vc002-10",
-  "subtest": "VC",
-  "difficulty": 2,
-  "relationship": "fixed-verse-form",
-  "words": [
-   "villanelle",
-   "sestina",
-   "rondeau"
-  ],
-  "answer": "triolet",
-  "distractors": [
-   "stanza",
-   "refrain",
-   "rhyme",
-   "sonata"
-  ],
-  "explanation": "All are poetic forms with fixed rules of structure, like the eight-line triolet. A stanza, refrain or rhyme is only a feature of a poem, and a sonata is a musical form."
- },
- {
-  "id": "vc002-11",
-  "subtest": "VC",
-  "difficulty": 2,
-  "relationship": "ease-without-curing",
-  "words": [
-   "mitigate",
-   "alleviate",
-   "assuage"
-  ],
-  "answer": "palliate",
-  "distractors": [
-   "eradicate",
-   "aggravate",
-   "prevent",
-   "condone"
-  ],
-  "explanation": "All mean to make something bad less severe, as palliate does. Eradicating or preventing removes the problem altogether, aggravating worsens it and condoning accepts it."
- },
- {
-  "id": "vc002-12",
-  "subtest": "VC",
-  "difficulty": 2,
-  "relationship": "giving-generously",
-  "words": [
-   "munificent",
-   "bounteous",
-   "lavish"
-  ],
-  "answer": "unstinting",
-  "distractors": [
-   "affluent",
-   "prosperous",
-   "magnanimous",
-   "thrifty"
-  ],
-  "explanation": "All can describe giving in great quantity, as unstinting does. Affluent and prosperous describe having wealth, magnanimous means generous in forgiving and thrifty means careful with money."
- },
- {
-  "id": "vc002-13",
-  "subtest": "VC",
-  "difficulty": 2,
-  "relationship": "botanical-berry",
-  "words": [
-   "banana",
-   "tomato",
-   "kiwi fruit"
-  ],
-  "answer": "aubergine",
-  "distractors": [
-   "strawberry",
-   "raspberry",
-   "cherry",
-   "fig"
-  ],
-  "explanation": "All are berries in the botanical sense, fleshy fruits from a single ovary with seeds inside, as an aubergine is. A raspberry is a cluster of tiny fruits, a cherry has a stone, and strawberries and figs develop from other parts of the flower or many flowers.",
-  "domain": "science"
- },
- {
-  "id": "vc002-14",
-  "subtest": "VC",
-  "difficulty": 2,
-  "relationship": "reproduces-by-spores",
-  "words": [
-   "fern",
-   "moss",
-   "horsetail"
-  ],
-  "answer": "liverwort",
-  "distractors": [
-   "cycad",
-   "conifer",
-   "orchid",
-   "duckweed"
-  ],
-  "explanation": "All are plants that spread by spores and never produce seeds, like the liverwort. Cycads, conifers, orchids and duckweed are all seed plants.",
-  "domain": "science"
- },
- {
-  "id": "vc002-15",
-  "subtest": "VC",
-  "difficulty": 2,
-  "relationship": "figure-of-speech",
-  "words": [
-   "hyperbole",
-   "oxymoron",
-   "litotes"
-  ],
-  "answer": "synecdoche",
-  "distractors": [
-   "synonym",
-   "syntax",
-   "stanza",
-   "syllable"
-  ],
-  "explanation": "All are figures of speech, as is synecdoche, where a part stands for the whole. The other options are language terms but not figures of speech."
- },
- {
-  "id": "vc002-16",
-  "subtest": "VC",
-  "difficulty": 2,
-  "relationship": "rebuke-severely",
-  "words": [
-   "berate",
-   "castigate",
-   "upbraid"
-  ],
-  "answer": "excoriate",
-  "distractors": [
-   "deride",
-   "accuse",
-   "lament",
-   "exonerate"
-  ],
-  "explanation": "All mean to criticise or scold very harshly, as excoriate does. To deride is to mock, to accuse is only to charge someone with a fault and to exonerate is to clear them of blame."
- },
- {
-  "id": "vc002-17",
-  "subtest": "VC",
-  "difficulty": 2,
-  "relationship": "beginner",
-  "words": [
-   "novice",
-   "neophyte",
-   "tyro"
-  ],
-  "answer": "fledgling",
-  "distractors": [
-   "veteran",
-   "prodigy",
-   "mentor",
-   "pundit"
-  ],
-  "explanation": "All are words for someone new to an activity, as a fledgling is. A prodigy is exceptionally gifted, while veterans, mentors and pundits are experienced."
- },
- {
-  "id": "vc002-18",
-  "subtest": "VC",
-  "difficulty": 2,
-  "relationship": "double-reed-instrument",
-  "words": [
-   "oboe",
-   "bassoon",
-   "cor anglais"
-  ],
-  "answer": "shawm",
-  "distractors": [
-   "clarinet",
-   "saxophone",
-   "flute",
-   "recorder"
-  ],
-  "explanation": "All are woodwind instruments played with a double reed, as the shawm is. Clarinets and saxophones use a single reed, and flutes and recorders have none.",
-  "domain": "science"
- },
- {
-  "id": "vc002-19",
-  "subtest": "VC",
-  "difficulty": 3,
-  "relationship": "metalloid",
-  "words": [
-   "boron",
-   "silicon",
-   "germanium"
-  ],
-  "answer": "arsenic",
-  "distractors": [
-   "phosphorus",
-   "sulphur",
-   "tin",
-   "lead"
-  ],
-  "explanation": "All are metalloids, elements with properties between those of metals and non-metals, as arsenic is. Phosphorus and sulphur are non-metals, and tin and lead are classed as metals.",
-  "domain": "science"
- },
- {
-  "id": "vc002-20",
-  "subtest": "VC",
-  "difficulty": 3,
-  "relationship": "wrist-bone",
-  "words": [
-   "scaphoid",
-   "lunate",
-   "capitate"
-  ],
-  "answer": "hamate",
-  "distractors": [
-   "talus",
-   "cuboid",
-   "calcaneus",
-   "sternum"
-  ],
-  "explanation": "All are bones of the wrist, as the hamate is. The talus, cuboid and calcaneus are in the ankle and foot, and the sternum is the breastbone.",
-  "domain": "science"
- },
- {
-  "id": "vc002-21",
-  "subtest": "VC",
-  "difficulty": 3,
-  "relationship": "two-masted-vessel",
-  "words": [
-   "brig",
-   "ketch",
-   "yawl"
-  ],
-  "answer": "schooner",
-  "distractors": [
-   "sloop",
-   "cutter",
-   "catboat",
-   "barque"
-  ],
-  "explanation": "All are sailing vessels usually rigged with two masts, as a schooner classically is. Sloops, cutters and catboats have one mast, and a barque has at least three."
- },
- {
-  "id": "vc002-22",
-  "subtest": "VC",
-  "difficulty": 3,
-  "relationship": "si-base-unit",
-  "words": [
-   "kelvin",
-   "ampere",
-   "mole"
-  ],
-  "answer": "candela",
-  "distractors": [
-   "newton",
-   "volt",
-   "joule",
-   "litre"
-  ],
-  "explanation": "All are SI base units, as is the candela, which measures luminous intensity. Newtons, volts and joules are derived units, and the litre is not a base unit."
- },
- {
-  "id": "vc002-23",
-  "subtest": "VC",
-  "difficulty": 3,
-  "relationship": "slow-tempo-marking",
-  "words": [
-   "adagio",
-   "largo",
-   "lento"
-  ],
-  "answer": "grave",
-  "distractors": [
-   "allegro",
-   "vivace",
-   "forte",
-   "legato"
-  ],
-  "explanation": "All are Italian musical markings for a slow speed, as grave is. Allegro and vivace are fast, forte means loud and legato means played smoothly."
- },
- {
-  "id": "vc002-24",
-  "subtest": "VC",
-  "difficulty": 3,
-  "relationship": "opposite-meanings",
-  "words": [
-   "sanction",
-   "cleave",
-   "dust"
-  ],
-  "answer": "oversight",
-  "distractors": [
-   "permit",
-   "split",
-   "polish",
-   "neglect"
-  ],
-  "explanation": "Each word can carry two roughly opposite meanings, and oversight can mean careful supervision or a failure to notice. The other options each point in only one direction."
- }
+  {
+    "id": "vc002-01",
+    "subtest": "VC",
+    "difficulty": 1,
+    "relationship": "punctuation-marks",
+    "domain": "language",
+    "words": [
+      "comma",
+      "colon",
+      "semicolon"
+    ],
+    "answer": "apostrophe",
+    "distractors": [
+      "syllable",
+      "vowel",
+      "prefix",
+      "paragraph"
+    ],
+    "explanation": "All are punctuation marks used in writing, as is an apostrophe. The others are parts of words or text rather than punctuation."
+  },
+  {
+    "id": "vc002-02",
+    "subtest": "VC",
+    "difficulty": 1,
+    "relationship": "arachnids",
+    "domain": "science",
+    "words": [
+      "scorpion",
+      "tick",
+      "mite"
+    ],
+    "answer": "spider",
+    "distractors": [
+      "centipede",
+      "woodlouse",
+      "millipede",
+      "earwig"
+    ],
+    "explanation": "All are arachnids with eight legs, as is the spider. Centipedes and millipedes have many legs, a woodlouse is a crustacean and an earwig is an insect."
+  },
+  {
+    "id": "vc002-03",
+    "subtest": "VC",
+    "difficulty": 1,
+    "relationship": "simple-machines",
+    "domain": "science",
+    "words": [
+      "lever",
+      "pulley",
+      "wedge"
+    ],
+    "answer": "screw",
+    "distractors": [
+      "battery",
+      "magnet",
+      "thermometer",
+      "bulb"
+    ],
+    "explanation": "All are classical simple machines that help apply or redirect force, as a screw is. Batteries, magnets, bulbs and thermometers are not simple machines."
+  },
+  {
+    "id": "vc002-04",
+    "subtest": "VC",
+    "difficulty": 1,
+    "relationship": "world-currencies",
+    "domain": "trade",
+    "words": [
+      "pound",
+      "euro",
+      "yen"
+    ],
+    "answer": "rupee",
+    "distractors": [
+      "cheque",
+      "coin",
+      "budget",
+      "tariff"
+    ],
+    "explanation": "All are named national or regional currencies, as is the rupee. The others are forms of money, plans or charges rather than named currencies."
+  },
+  {
+    "id": "vc002-05",
+    "subtest": "VC",
+    "difficulty": 1,
+    "relationship": "alloy",
+    "domain": "science",
+    "words": [
+      "brass",
+      "bronze",
+      "pewter"
+    ],
+    "answer": "solder",
+    "distractors": [
+      "zinc",
+      "tungsten",
+      "platinum",
+      "graphite"
+    ],
+    "explanation": "All are alloys, mixtures containing metals, as solder is. Zinc, tungsten and platinum are pure elements, and graphite is a form of carbon."
+  },
+  {
+    "id": "vc002-06",
+    "subtest": "VC",
+    "difficulty": 1,
+    "relationship": "short-lived",
+    "domain": "language",
+    "words": [
+      "brief",
+      "fleeting",
+      "momentary"
+    ],
+    "answer": "temporary",
+    "distractors": [
+      "permanent",
+      "frequent",
+      "gradual",
+      "upcoming"
+    ],
+    "explanation": "All describe something that lasts only a short time, as temporary does. Frequent means happening often, permanent means lasting for ever, gradual means slow and upcoming means about to happen."
+  },
+  {
+    "id": "vc002-07",
+    "subtest": "VC",
+    "difficulty": 1,
+    "relationship": "winter-clothing",
+    "domain": "everyday",
+    "words": [
+      "scarf",
+      "coat",
+      "jumper"
+    ],
+    "answer": "mittens",
+    "distractors": [
+      "sandals",
+      "shorts",
+      "swimsuit",
+      "sunhat"
+    ],
+    "explanation": "All are warm garments worn in cold weather, as mittens are. The others are worn in warm weather or for swimming."
+  },
+  {
+    "id": "vc002-08",
+    "subtest": "VC",
+    "difficulty": 2,
+    "relationship": "plant-cell-parts",
+    "domain": "science",
+    "words": [
+      "nucleus",
+      "cytoplasm",
+      "vacuole"
+    ],
+    "answer": "chloroplast",
+    "distractors": [
+      "petal",
+      "stem",
+      "root",
+      "leaf"
+    ],
+    "explanation": "All are structures found inside a plant cell, as is a chloroplast. Petals, stems, roots and leaves are whole plant organs."
+  },
+  {
+    "id": "vc002-09",
+    "subtest": "VC",
+    "difficulty": 2,
+    "relationship": "forms-of-energy",
+    "domain": "science",
+    "words": [
+      "kinetic",
+      "thermal",
+      "chemical"
+    ],
+    "answer": "electrical",
+    "distractors": [
+      "friction",
+      "mass",
+      "velocity",
+      "density"
+    ],
+    "explanation": "All are forms of energy, as is electrical energy. Friction is a force, and mass, velocity and density are physical properties rather than forms of energy."
+  },
+  {
+    "id": "vc002-10",
+    "subtest": "VC",
+    "difficulty": 2,
+    "relationship": "rotating-devices",
+    "domain": "everyday",
+    "words": [
+      "gyroscope",
+      "turbine",
+      "propeller"
+    ],
+    "answer": "windmill",
+    "distractors": [
+      "pendulum",
+      "lever",
+      "piston",
+      "anvil"
+    ],
+    "explanation": "All work by spinning continuously around an axis, as a windmill does. A pendulum swings back and forth, a piston moves in a line and a lever pivots."
+  },
+  {
+    "id": "vc002-11",
+    "subtest": "VC",
+    "difficulty": 2,
+    "relationship": "ease-pain-or-trouble",
+    "domain": "language",
+    "words": [
+      "ease",
+      "relieve",
+      "lessen"
+    ],
+    "answer": "alleviate",
+    "distractors": [
+      "worsen",
+      "prevent",
+      "ignore",
+      "provoke"
+    ],
+    "explanation": "All mean to make pain or difficulty less severe, as alleviate does. Preventing stops it happening at all, worsening increases it and provoking causes it."
+  },
+  {
+    "id": "vc002-12",
+    "subtest": "VC",
+    "difficulty": 2,
+    "relationship": "coastal-landforms",
+    "domain": "geography",
+    "words": [
+      "cliff",
+      "arch",
+      "stack"
+    ],
+    "answer": "headland",
+    "distractors": [
+      "glacier",
+      "volcano",
+      "plateau",
+      "oasis"
+    ],
+    "explanation": "All are coastal landforms shaped by the sea, as a headland is. Glaciers, volcanoes, plateaus and oases are inland features."
+  },
+  {
+    "id": "vc002-13",
+    "subtest": "VC",
+    "difficulty": 2,
+    "relationship": "ways-of-cooking-in-water",
+    "domain": "everyday",
+    "words": [
+      "boil",
+      "simmer",
+      "poach"
+    ],
+    "answer": "stew",
+    "distractors": [
+      "roast",
+      "grill",
+      "fry",
+      "toast"
+    ],
+    "explanation": "All cook food in liquid, as stewing does. Roasting, grilling, frying and toasting use dry heat or oil rather than water."
+  },
+  {
+    "id": "vc002-14",
+    "subtest": "VC",
+    "difficulty": 2,
+    "relationship": "types-of-bridge",
+    "domain": "everyday",
+    "words": [
+      "suspension",
+      "cantilever",
+      "arch"
+    ],
+    "answer": "viaduct",
+    "distractors": [
+      "tunnel",
+      "pier",
+      "harbour",
+      "canal"
+    ],
+    "explanation": "All are kinds of bridge carrying a route across a gap, as a viaduct is. A tunnel goes underground, a pier projects into water and a canal is a waterway."
+  },
+  {
+    "id": "vc002-15",
+    "subtest": "VC",
+    "difficulty": 2,
+    "relationship": "parts-of-a-theatre",
+    "domain": "everyday",
+    "words": [
+      "stalls",
+      "balcony",
+      "circle"
+    ],
+    "answer": "gallery",
+    "distractors": [
+      "stage",
+      "wings",
+      "foyer",
+      "curtain"
+    ],
+    "explanation": "All are seating areas for the audience in a theatre, as the gallery is. The stage, wings, curtain and foyer are not audience seating areas."
+  },
+  {
+    "id": "vc002-16",
+    "subtest": "VC",
+    "difficulty": 2,
+    "relationship": "scold-harshly",
+    "domain": "language",
+    "words": [
+      "berate",
+      "chide",
+      "tell off"
+    ],
+    "answer": "reprove",
+    "distractors": [
+      "praise",
+      "excuse",
+      "ignore",
+      "amuse"
+    ],
+    "explanation": "All mean to criticise or scold someone for doing wrong, as reprove does. The others praise, forgive, ignore or entertain."
+  },
+  {
+    "id": "vc002-17",
+    "subtest": "VC",
+    "difficulty": 2,
+    "relationship": "ways-of-fastening-wood",
+    "domain": "everyday",
+    "words": [
+      "nail",
+      "screw",
+      "bolt"
+    ],
+    "answer": "rivet",
+    "distractors": [
+      "hammer",
+      "drill",
+      "saw",
+      "pliers"
+    ],
+    "explanation": "All are metal fasteners used to join pieces together, as a rivet is. The others are tools rather than fasteners."
+  },
+  {
+    "id": "vc002-18",
+    "subtest": "VC",
+    "difficulty": 2,
+    "relationship": "plucked-strings",
+    "domain": "everyday",
+    "words": [
+      "guitar",
+      "banjo",
+      "harp"
+    ],
+    "answer": "mandolin",
+    "distractors": [
+      "violin",
+      "cello",
+      "flute",
+      "trumpet"
+    ],
+    "explanation": "All are string instruments usually played by plucking, as a mandolin is. Violins and cellos are bowed, and flutes and trumpets are wind instruments."
+  },
+  {
+    "id": "vc002-19",
+    "subtest": "VC",
+    "difficulty": 3,
+    "relationship": "venomous-animals",
+    "domain": "science",
+    "words": [
+      "cobra",
+      "scorpion",
+      "jellyfish"
+    ],
+    "answer": "hornet",
+    "distractors": [
+      "python",
+      "shark",
+      "crocodile",
+      "eagle"
+    ],
+    "explanation": "All use venom to subdue prey or defend themselves, as a hornet does. Pythons, sharks, crocodiles and eagles are predators without venom."
+  },
+  {
+    "id": "vc002-20",
+    "subtest": "VC",
+    "difficulty": 3,
+    "relationship": "forms-of-government",
+    "domain": "law",
+    "words": [
+      "monarchy",
+      "republic",
+      "oligarchy"
+    ],
+    "answer": "democracy",
+    "distractors": [
+      "parliament",
+      "constitution",
+      "election",
+      "treaty"
+    ],
+    "explanation": "All are systems of government describing who holds power, as democracy is. The others are institutions, documents or events within a political system."
+  },
+  {
+    "id": "vc002-21",
+    "subtest": "VC",
+    "difficulty": 3,
+    "relationship": "condemn-publicly",
+    "domain": "language",
+    "words": [
+      "denounce",
+      "condemn",
+      "censure"
+    ],
+    "answer": "decry",
+    "distractors": [
+      "commend",
+      "concede",
+      "debate",
+      "overlook"
+    ],
+    "explanation": "All mean to express strong public disapproval of something, as decry does. Commend praises, concede admits and overlook ignores."
+  },
+  {
+    "id": "vc002-22",
+    "subtest": "VC",
+    "difficulty": 3,
+    "relationship": "signs-of-future",
+    "domain": "abstract",
+    "words": [
+      "omen",
+      "portent",
+      "harbinger"
+    ],
+    "answer": "forerunner",
+    "distractors": [
+      "relic",
+      "memento",
+      "echo",
+      "aftermath"
+    ],
+    "explanation": "All are signs or things that announce what is about to come, as a forerunner does. Relics, mementos, echoes and aftermaths belong to what has already passed."
+  },
+  {
+    "id": "vc002-23",
+    "subtest": "VC",
+    "difficulty": 3,
+    "relationship": "obstacles-and-hindrances",
+    "domain": "abstract",
+    "words": [
+      "impediment",
+      "hindrance",
+      "obstacle"
+    ],
+    "answer": "encumbrance",
+    "distractors": [
+      "incentive",
+      "catalyst",
+      "remedy",
+      "shortcut"
+    ],
+    "explanation": "All are things that slow down or get in the way of progress, as an encumbrance does. The others help, speed up or solve a problem."
+  },
+  {
+    "id": "vc002-24",
+    "subtest": "VC",
+    "difficulty": 3,
+    "relationship": "lines-on-a-globe",
+    "domain": "geography",
+    "words": [
+      "equator",
+      "meridian",
+      "tropic"
+    ],
+    "answer": "parallel",
+    "distractors": [
+      "compass",
+      "atlas",
+      "peninsula",
+      "archipelago"
+    ],
+    "explanation": "All are imaginary reference lines drawn on a globe or map, as a parallel of latitude is. The others are a tool, a book or physical landforms."
+  }
 ]

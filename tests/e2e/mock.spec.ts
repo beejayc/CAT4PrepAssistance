@@ -19,7 +19,7 @@ test.beforeEach(async ({ request }) => {
 
 async function openMock(page: Page, number: number, how: 'Timed' | 'Untimed') {
   await page.goto('/#/mocks');
-  await page.getByRole('region', { name: `Mock ${number}` }).getByRole('button', { name: how, exact: true }).click();
+  await page.getByRole('region', { name: `Mock ${number}`, exact: true }).getByRole('button', { name: how, exact: true }).click();
 }
 
 async function begin(page: Page) {
@@ -61,7 +61,7 @@ test('a whole mock: examples, eight subtests, two breaks, then the results', asy
   await expect(page.getByText(/probably higher than on the day/)).toHaveCount(0);
 
   await page.goto('/#/mocks');
-  await expect(page.getByRole('region', { name: 'Mock 1' }).getByRole('link', { name: /168 out of 168/ })).toBeVisible();
+  await expect(page.getByRole('region', { name: 'Mock 1', exact: true }).getByRole('link', { name: /168 out of 168/ })).toBeVisible();
 });
 
 test('when time runs out the subtest is submitted and the next one is offered', async ({ page }) => {
@@ -113,7 +113,7 @@ test('finishing early warns about unanswered questions, and another day carries 
 
   moveServerClock(86_400_000);
   await page.goto('/#/mocks');
-  await page.getByRole('region', { name: 'Mock 4' }).getByRole('button', { name: 'Continue' }).click();
+  await page.getByRole('region', { name: 'Mock 4', exact: true }).getByRole('button', { name: 'Continue' }).click();
   await expect(page.getByRole('heading', { name: 'Verbal Classification' })).toBeVisible();
   await expect(page.getByText(/Take a break/)).toBeVisible();
 });

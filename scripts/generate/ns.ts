@@ -4,7 +4,7 @@ import { makeQuestion, type Draft, type RuleMaker } from './common';
 
 /** Builds the draft from a series whose last value is the answer. */
 function draft(tag: string, series: number[], mistakes: number[], steps: string[]): Draft | null {
-  if (series.some((n) => !Number.isInteger(n) || n < 0 || n > 500)) return null;
+  if (series.some((n) => !Number.isInteger(n) || n < 0 || n > 250)) return null;
   const shown = series.slice(0, -1);
   // A series that stalls on one number has no rule worth finding.
   if (new Set(shown).size < shown.length - 1) return null;
@@ -42,7 +42,7 @@ function steadyGaps(tag: string, r: Random, direction: 1 | -1): Draft | null {
   ]);
 }
 
-/** Level follows the reference paper: no series is a plain constant step or ratio. */
+/** CAT4 Level E (Year 8): no plain constant step/ratio, no cubes, all terms ≤ 250. */
 export const NS_RULES: RuleMaker[] = [
   { tag: 'growing-differences', difficulty: 1, make: (r) => steadyGaps('growing-differences', r, 1) },
   { tag: 'shrinking-numbers', difficulty: 1, make: (r) => steadyGaps('shrinking-numbers', r, -1) },
@@ -86,8 +86,8 @@ export const NS_RULES: RuleMaker[] = [
     difficulty: 2,
     make: (r) => {
       const m = r.int(2, 3);
-      const k = r.int(1, 5) * r.pick([1, -1]);
-      const s = build(r.int(2, 9), 6, (x) => x * m + k);
+      const k = r.int(1, 8) * r.pick([1, -1]);
+      const s = build(r.int(2, 10), 6, (x) => x * m + k);
       const [a, last] = [s.at(-1)!, s.at(-2)!];
       const sign = k > 0 ? '+' : '−';
       return draft('multiply-then-adjust', s, [last * m, last * m - k, a + k], [
@@ -114,8 +114,8 @@ export const NS_RULES: RuleMaker[] = [
     tag: 'squares-shifted',
     difficulty: 2,
     make: (r) => {
-      const from = r.int(1, 7);
-      const k = r.int(1, 7) * r.pick([1, -1]);
+      const from = r.int(1, 6);
+      const k = r.int(1, 9) * r.pick([1, -1]);
       const s = Array.from({ length: 7 }, (_, i) => (from + i) ** 2 + k);
       const [a, last] = [s.at(-1)!, s.at(-2)!];
       const n = from + 6;
@@ -159,29 +159,33 @@ export const NS_RULES: RuleMaker[] = [
     difficulty: 3,
     make: (r) => {
       const m = r.int(2, 3);
-      const k = r.int(2, 9);
-      // Six terms are shown, so the step to the answer adds k.
-      const s = build(r.int(10, 80) * m * m, 7, (x, i) => (i % 2 === 0 ? x / m : x + k));
+      const k = r.int(2, 9) * r.pick([1, -1]);
+      // Six terms are shown, so the step to the answer adjusts by k.
+      const s = build(r.int(6, 50) * m * m, 7, (x, i) => (i % 2 === 0 ? x / m : x + k));
       const [a, last] = [s.at(-1)!, s.at(-2)!];
+      const words = k > 0 ? `add ${k}` : `subtract ${-k}`;
+      const sign = k > 0 ? '+' : '−';
       return draft('alternating-divide', s, [last - k, a + m, last + m, a - m], [
-        `The steps take turns: divide by ${m}, then add ${k}.`,
-        `The next step is add ${k}: ${last} + ${k} = ${a}.`,
+        `The steps take turns: divide by ${m}, then ${words}.`,
+        `The next step is ${words}: ${last} ${sign} ${Math.abs(k)} = ${a}.`,
       ]);
     },
   },
   {
-    tag: 'cubes-shifted',
+    tag: 'halving-differences',
     difficulty: 3,
     make: (r) => {
-      const from = r.int(1, 2);
-      const k = r.int(1, 9) * r.pick([1, -1]);
-      const s = Array.from({ length: 6 }, (_, i) => (from + i) ** 3 + k);
+      const endGap = r.int(1, 6);
+      const direction = r.pick([1, -1] as const);
+      const totalSpan = endGap * 31;
+      const first = direction > 0 ? r.int(3, Math.max(4, 240 - totalSpan)) : r.int(totalSpan + 5, 245);
+      const s = build(first, 6, (x, i) => x + direction * endGap * 2 ** (4 - i));
       const [a, last] = [s.at(-1)!, s.at(-2)!];
-      const n = from + 5;
-      const sign = k > 0 ? '+' : '−';
-      return draft('cubes-shifted', s, [n ** 3, n ** 3 - k, a - 6, a + 6], [
-        `These are cube numbers ${sign} ${Math.abs(k)}, starting from ${from} × ${from} × ${from}.`,
-        `${n} × ${n} × ${n} ${sign} ${Math.abs(k)} = ${a}; the number before it was ${last}.`,
+      const gaps = s.slice(1).map((n, i) => Math.abs(n - s[i]!));
+      const sign = direction > 0 ? '+' : '−';
+      return draft('halving-differences', s, [last + direction * gaps.at(-2)!, a + direction * endGap, a - direction * endGap], [
+        `The gaps are ${gaps.slice(0, -1).join(', ')}: each gap is half the one before.`,
+        `The next gap is ${gaps.at(-1)}, and ${last} ${sign} ${gaps.at(-1)} = ${a}.`,
       ]);
     },
   },

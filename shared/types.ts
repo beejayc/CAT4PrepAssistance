@@ -36,7 +36,11 @@ export interface ExplanationStep {
   scene?: Scene;
 }
 
-export const POOLS = ['practice', 'mock1', 'mock2', 'mock3', 'mock4', 'mock5'] as const;
+export const POOLS = [
+  'practice',
+  'mock1', 'mock2', 'mock3', 'mock4', 'mock5',
+  'mock6', 'mock7', 'mock8', 'mock9', 'mock10',
+] as const;
 export type Pool = (typeof POOLS)[number];
 
 export interface Question {

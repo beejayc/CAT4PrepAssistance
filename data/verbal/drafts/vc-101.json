@@ -1,92 +1,1802 @@
 [
-{"id": "vc101-01", "subtest": "VC", "difficulty": 2, "relationship": "move-downwards-suddenly", "domain": "language", "words": ["plummet", "plunge", "nosedive"], "answer": "tumble", "distractors": ["sink", "descend", "soar", "dangle"], "explanation": "These are sudden, rapid falls, like tumble. Sink and descend can be slow and gentle."},
-{"id": "vc101-02", "subtest": "VC", "difficulty": 1, "relationship": "laugh-quietly", "domain": "language", "words": ["chuckle", "giggle", "titter"], "answer": "snigger", "distractors": ["guffaw", "weep", "grin", "roar"], "explanation": "All are quiet or suppressed laughs, like snigger. A guffaw is loud and a grin makes no sound."},
-{"id": "vc101-03", "subtest": "VC", "difficulty": 3, "relationship": "wander-without-aim", "domain": "language", "words": ["meander", "ramble", "rove"], "answer": "drift", "distractors": ["trek", "dash", "patrol", "commute"], "explanation": "All mean to move with no fixed route or destination, like drift. A trek, patrol and commute each have a set purpose."},
-{"id": "vc101-04", "subtest": "VC", "difficulty": 2, "relationship": "speak-unclearly", "domain": "language", "words": ["mumble", "slur", "splutter"], "answer": "gabble", "distractors": ["enunciate", "whisper", "shriek", "quote"], "explanation": "Each produces speech that is hard to make out, as gabbling does. A whisper is quiet but may be perfectly clear."},
-{"id": "vc101-05", "subtest": "VC", "difficulty": 1, "relationship": "speak-in-anger", "domain": "language", "words": ["snap", "snarl", "growl"], "answer": "bark", "distractors": ["sigh", "chant", "lisp", "coo"], "explanation": "All are short, fierce ways of speaking, as is bark. Sighing and cooing are gentle and chanting is rhythmic."},
-{"id": "vc101-06", "subtest": "VC", "difficulty": 2, "relationship": "take-back-statement", "domain": "language", "words": ["retract", "recant", "withdraw"], "answer": "disavow", "distractors": ["repeat", "defend", "regret", "amend"], "explanation": "These mean to take back or reject something once said or supported, as disavow does. Regretting it does not take it back and amending only alters it."},
-{"id": "vc101-07", "subtest": "VC", "difficulty": 3, "relationship": "show-contempt-or-disdain", "domain": "language", "words": ["sneer", "scorn", "disparage"], "answer": "belittle", "distractors": ["envy", "fear", "criticise", "ignore"], "explanation": "All treat someone or something as worthless, like belittle. Criticism may be respectful and ignoring shows no expressed contempt."},
-{"id": "vc101-08", "subtest": "VC", "difficulty": 2, "relationship": "make-fun-of", "domain": "language", "words": ["mock", "deride", "jeer"], "answer": "scoff", "distractors": ["tease", "rebuke", "chuckle", "boast"], "explanation": "These are scornful ways of laughing at or dismissing someone, as is scoff. Teasing is usually friendly and a rebuke is serious disapproval."},
-{"id": "vc101-09", "subtest": "VC", "difficulty": 1, "relationship": "mark-paper-quickly", "domain": "language", "words": ["sketch", "doodle", "scribble"], "answer": "scrawl", "distractors": ["engrave", "trace", "etch", "illuminate"], "explanation": "All are quick, careless ways of marking paper, like scrawl. The others are careful, exact kinds of work."},
-{"id": "vc101-10", "subtest": "VC", "difficulty": 2, "relationship": "take-suddenly", "domain": "language", "words": ["snatch", "grab", "seize"], "answer": "nab", "distractors": ["receive", "borrow", "hoard", "offer"], "explanation": "All mean to take quickly or by force, like nab. Receive and borrow are calm and hoard means to store up."},
-{"id": "vc101-11", "subtest": "VC", "difficulty": 3, "relationship": "act-to-deceive", "domain": "language", "words": ["feign", "simulate", "sham"], "answer": "pretend", "distractors": ["conceal", "deny", "imagine", "perform"], "explanation": "These mean to give a false show of something, as pretend does. Concealing and denying hide or reject the truth rather than act out a false one."},
-{"id": "vc101-12", "subtest": "VC", "difficulty": 1, "relationship": "angry-look", "domain": "language", "words": ["glare", "scowl", "glower"], "answer": "frown", "distractors": ["beam", "leer", "smirk", "blink"], "explanation": "All are looks showing displeasure, like frown. A smirk shows smugness, a leer is sly and a beam shows joy."},
-{"id": "vc101-13", "subtest": "VC", "difficulty": 2, "relationship": "make-roughly-quickly", "domain": "language", "words": ["cobble", "improvise", "rig"], "answer": "concoct", "distractors": ["craft", "refine", "polish", "engineer"], "explanation": "All mean to make something hastily from whatever is to hand, like concoct. Crafting and refining imply care."},
-{"id": "vc101-14", "subtest": "VC", "difficulty": 2, "relationship": "calm-someone", "domain": "language", "words": ["soothe", "pacify", "placate"], "answer": "mollify", "distractors": ["excite", "pity", "amuse", "persuade"], "explanation": "These mean to make an upset person calmer, as mollify does. Pity and amuse need not calm anyone."},
-{"id": "vc101-15", "subtest": "VC", "difficulty": 3, "relationship": "avoid-direct-answer", "domain": "language", "words": ["prevaricate", "hedge", "equivocate"], "answer": "waffle", "distractors": ["fib", "stammer", "refuse", "argue"], "explanation": "All mean to avoid giving a clear, committed answer, like waffle. A fib is a definite but false statement and a refusal is direct."},
-{"id": "vc101-16", "subtest": "VC", "difficulty": 1, "relationship": "take-in-small-amounts", "domain": "language", "words": ["sip", "taste", "sup"], "answer": "savour", "distractors": ["gulp", "swig", "quaff", "pour"], "explanation": "These mean to take drink or food in small amounts to enjoy or test it, as savour does. Gulping, swigging and quaffing take large mouthfuls."},
-{"id": "vc101-17", "subtest": "VC", "difficulty": 2, "relationship": "look-for-thoroughly", "domain": "language", "words": ["rummage", "ransack", "forage"], "answer": "scour", "distractors": ["stumble", "notice", "store", "sort"], "explanation": "These mean to search busily for something, as scour does. Stumbling on or noticing a thing needs no search, and sorting arranges what is already found."},
-{"id": "vc101-18", "subtest": "VC", "difficulty": 1, "relationship": "walk-with-difficulty", "domain": "language", "words": ["limp", "hobble", "shuffle"], "answer": "shamble", "distractors": ["skip", "glide", "swagger", "stride"], "explanation": "Each is an awkward, impaired way of walking, as is shambling. The other gaits are easy or confident."},
-{"id": "vc101-19", "subtest": "VC", "difficulty": 3, "relationship": "change-to-mislead", "domain": "language", "words": ["distort", "falsify", "doctor"], "answer": "fudge", "distractors": ["edit", "translate", "summarise", "correct"], "explanation": "These mean to alter information so that it misleads, like fudge. Editing, translating and summarising change it honestly."},
-{"id": "vc101-20", "subtest": "VC", "difficulty": 2, "relationship": "examine-closely", "domain": "language", "words": ["scrutinise", "inspect", "pore"], "answer": "peruse", "distractors": ["skim", "glimpse", "admire", "notice"], "explanation": "These mean to look at something carefully and in detail, as peruse does. Skimming and glimpsing are hurried."},
-{"id": "vc101-21", "subtest": "VC", "difficulty": 2, "relationship": "cut-small-pieces", "domain": "language", "words": ["chop", "dice", "mince"], "answer": "cube", "distractors": ["peel", "carve", "stir", "slice"], "explanation": "These mean to cut food into small pieces, like cube. Slicing and carving produce larger flat pieces and peeling removes skin."},
-{"id": "vc101-22", "subtest": "VC", "difficulty": 1, "relationship": "shout-loudly", "domain": "language", "words": ["bellow", "holler", "roar"], "answer": "bawl", "distractors": ["murmur", "recite", "sigh", "drawl"], "explanation": "All mean to cry out very loudly, as does bawl. The others are not loud."},
-{"id": "vc101-23", "subtest": "VC", "difficulty": 3, "relationship": "move-smoothly-without-effort", "domain": "language", "words": ["glide", "coast", "freewheel"], "answer": "skim", "distractors": ["trudge", "jolt", "clamber", "hurry"], "explanation": "All describe moving along smoothly with little effort, like skim. Hurrying may take effort, while trudging and jolting are not smooth."},
-{"id": "vc101-24", "subtest": "VC", "difficulty": 2, "relationship": "sleep-lightly", "domain": "language", "words": ["doze", "nap", "snooze"], "answer": "drowse", "distractors": ["hibernate", "yawn", "wake", "rest"], "explanation": "These mean to sleep lightly or be half asleep, as drowse does. One can rest awake, and hibernation is long and deep."},
-{"id": "vc101-25", "subtest": "VC", "difficulty": 1, "relationship": "move-low-or-twisting", "domain": "language", "words": ["crawl", "creep", "wriggle"], "answer": "squirm", "distractors": ["leap", "march", "sprint", "hover"], "explanation": "These are movements made low down or by twisting the body, as squirm is. The others are upright, fast or airborne."},
-{"id": "vc101-26", "subtest": "VC", "difficulty": 2, "relationship": "steal-small-things", "domain": "language", "words": ["pilfer", "filch", "purloin"], "answer": "pinch", "distractors": ["plunder", "ransack", "borrow", "swindle"], "explanation": "These mean to steal things quietly and in a small way, as pinch does. Plunder and ransack are violent and large-scale, and swindle cheats by deceit."},
-{"id": "vc101-27", "subtest": "VC", "difficulty": 3, "relationship": "improve-by-repetition", "domain": "language", "words": ["rehearse", "drill", "practise"], "answer": "train", "distractors": ["perform", "compete", "invent", "admire"], "explanation": "All involve repeating something in order to get better at it, like train. Performing shows the skill and inventing creates something new."},
-{"id": "vc101-28", "subtest": "VC", "difficulty": 2, "relationship": "press-out-of-shape", "domain": "language", "words": ["crush", "squash", "mash"], "answer": "squish", "distractors": ["snap", "stretch", "chip", "bend"], "explanation": "All mean to press something until it loses its shape, like squish. Snapping and chipping break it without pressing it flat."},
-{"id": "vc101-29", "subtest": "VC", "difficulty": 1, "relationship": "hit-hard", "domain": "language", "words": ["wallop", "thump", "clout"], "answer": "whack", "distractors": ["nudge", "stroke", "hurl", "grip"], "explanation": "These mean to strike with force, as whack does. A nudge is gentle and hurl means to throw."},
-{"id": "vc101-30", "subtest": "VC", "difficulty": 2, "relationship": "talk-idly-at-length", "domain": "language", "words": ["prattle", "babble", "jabber"], "answer": "blather", "distractors": ["lecture", "whisper", "debate", "testify"], "explanation": "These mean to talk quickly or at length about nothing important, like blather. A lecture is long but has serious content."},
-{"id": "vc101-31", "subtest": "VC", "difficulty": 3, "relationship": "twist-out-of-shape", "domain": "language", "words": ["warp", "buckle", "contort"], "answer": "deform", "distractors": ["shatter", "shrink", "repair", "revolve"], "explanation": "These mean to bend out of the proper shape, as deform does. Shatter breaks into pieces and revolve only turns."},
-{"id": "vc101-32", "subtest": "VC", "difficulty": 1, "relationship": "make-bigger", "domain": "language", "words": ["enlarge", "expand", "magnify"], "answer": "amplify", "distractors": ["shorten", "exceed", "repeat", "lighten"], "explanation": "These mean to make something greater, as amplify does. Exceed means to go beyond, not to enlarge."},
-{"id": "vc101-33", "subtest": "VC", "difficulty": 2, "relationship": "make-less-severe", "domain": "language", "words": ["alleviate", "mitigate", "allay"], "answer": "assuage", "distractors": ["aggravate", "cure", "ignore", "postpone"], "explanation": "These mean to make pain or worry less intense, as assuage does. Curing removes the problem entirely."},
-{"id": "vc101-34", "subtest": "VC", "difficulty": 2, "relationship": "eat-greedily", "domain": "language", "words": ["devour", "gobble", "guzzle"], "answer": "wolf", "distractors": ["nibble", "chew", "sip", "digest"], "explanation": "All mean to consume quickly and greedily, like wolf. Nibble and sip are dainty."},
-{"id": "vc101-35", "subtest": "VC", "difficulty": 3, "relationship": "work-hard", "domain": "language", "words": ["toil", "labour", "strive"], "answer": "drudge", "distractors": ["dabble", "idle", "succeed", "plan"], "explanation": "All mean to work hard and with effort, like drudge. Dabbling is casual, and succeeding or planning is not the same as labouring."},
-{"id": "vc101-36", "subtest": "VC", "difficulty": 1, "relationship": "look-long-and-fixedly", "domain": "language", "words": ["stare", "gaze", "gape"], "answer": "goggle", "distractors": ["glance", "blink", "squint", "wink"], "explanation": "These mean to look steadily for some time, as does goggle. Glance, blink and wink are brief."},
-{"id": "vc101-37", "subtest": "VC", "difficulty": 2, "relationship": "make-worse", "domain": "language", "words": ["aggravate", "exacerbate", "worsen"], "answer": "compound", "distractors": ["soothe", "prolong", "cause", "alter"], "explanation": "All mean to make a bad situation worse, like compound. Prolong makes it last longer but not necessarily worse, and cause starts it."},
-{"id": "vc101-38", "subtest": "VC", "difficulty": 1, "relationship": "tear-or-cut-roughly", "domain": "language", "words": ["rip", "shred", "slash"], "answer": "lacerate", "distractors": ["fold", "snip", "crumple", "stretch"], "explanation": "All mean to tear or cut in a rough, damaging way, as lacerate does. Snipping is neat, while folding and crumpling do not cut."},
-{"id": "vc101-39", "subtest": "VC", "difficulty": 2, "relationship": "gradually-disappear", "domain": "language", "words": ["fade", "wane", "ebb"], "answer": "peter out", "distractors": ["vanish", "stop", "collapse", "swell"], "explanation": "All mean to become weaker little by little, as peter out does. Vanishing, stopping and collapsing can happen all at once."},
-{"id": "vc101-40", "subtest": "VC", "difficulty": 3, "relationship": "complain-continually", "domain": "language", "words": ["grumble", "grouse", "carp"], "answer": "gripe", "distractors": ["protest", "denounce", "lament", "sulk"], "explanation": "All mean to complain in a petty, persistent way, like gripe. Protest and denounce are formal objections, lament is sorrowful and sulking is silent."},
-{"id": "vc101-41", "subtest": "VC", "difficulty": 2, "relationship": "walk-with-heavy-effort", "domain": "language", "words": ["trudge", "plod", "lumber"], "answer": "slog", "distractors": ["saunter", "stomp", "sprint", "tiptoe"], "explanation": "The three mean to move slowly and heavily, as does slog. Stomp is heavy but shows temper rather than laboured slowness."},
-{"id": "vc101-42", "subtest": "VC", "difficulty": 1, "relationship": "make-shorter", "domain": "language", "words": ["abridge", "curtail", "truncate"], "answer": "shorten", "distractors": ["extend", "rewrite", "delay", "fold"], "explanation": "These mean to make something shorter, especially a text or a length of time, as shorten does. Rewriting need not reduce the length."},
-{"id": "vc101-43", "subtest": "VC", "difficulty": 2, "relationship": "walk-proudly", "domain": "language", "words": ["strut", "swagger", "parade"], "answer": "prance", "distractors": ["slouch", "march", "scamper", "creep"], "explanation": "All are showy ways of moving meant to be admired, like prance. A march is formal and firm but need not show off."},
-{"id": "vc101-44", "subtest": "VC", "difficulty": 3, "relationship": "plan-cleverly-in-mind", "domain": "language", "words": ["devise", "contrive", "formulate"], "answer": "hatch", "distractors": ["copy", "perform", "finish", "examine"], "explanation": "All mean to think up a plan or scheme, like hatch. The others carry out, check or copy something that already exists."},
-{"id": "vc101-45", "subtest": "VC", "difficulty": 1, "relationship": "walk-slowly-for-pleasure", "domain": "language", "words": ["stroll", "saunter", "amble"], "answer": "mosey", "distractors": ["trudge", "march", "scurry", "stride"], "explanation": "All three mean to walk in a slow, relaxed way, as does mosey. Trudge is slow but weary, while march, stride and scurry are brisk."},
-{"id": "vc101-46", "subtest": "VC", "difficulty": 2, "relationship": "criticise-sharply", "domain": "language", "words": ["rebuke", "scold", "reprimand"], "answer": "admonish", "distractors": ["insult", "accuse", "mock", "complain"], "explanation": "These mean to tell someone off for a fault, as does admonish. Insult and mock aim to hurt rather than correct, and accuse only alleges."},
-{"id": "vc101-47", "subtest": "VC", "difficulty": 3, "relationship": "refuse-or-reject-scornfully", "domain": "language", "words": ["spurn", "rebuff", "snub"], "answer": "shun", "distractors": ["decline", "accept", "question", "forgive"], "explanation": "All mean to reject someone or something in a cold or unfriendly way, like shun. One may decline politely."},
-{"id": "vc101-48", "subtest": "VC", "difficulty": 2, "relationship": "throw-with-force", "domain": "language", "words": ["hurl", "fling", "pitch"], "answer": "sling", "distractors": ["catch", "drop", "toss", "strike"], "explanation": "All mean to throw something with energy, like sling. A toss is light and casual and drop uses no force."},
-{"id": "vc101-49", "subtest": "VC", "difficulty": 1, "relationship": "ask-earnestly", "domain": "language", "words": ["beg", "implore", "beseech"], "answer": "entreat", "distractors": ["demand", "enquire", "suggest", "command"], "explanation": "All mean to ask humbly and urgently, like entreat. Demand and command insist, and enquire merely asks for information."},
-{"id": "vc101-50", "subtest": "VC", "difficulty": 2, "relationship": "look-briefly-or-secretly", "domain": "language", "words": ["peek", "peep", "glimpse"], "answer": "glance", "distractors": ["gaze", "scrutinise", "behold", "ogle"], "explanation": "All are quick looks, like glance. The others involve longer or closer looking."},
-{"id": "vc101-51", "subtest": "VC", "difficulty": 3, "relationship": "make-weaker-gradually", "domain": "language", "words": ["undermine", "sap", "erode"], "answer": "enfeeble", "distractors": ["shatter", "attack", "bolster", "criticise"], "explanation": "All mean to weaken something, like enfeeble. Shattering destroys at once and attacking may not weaken at all."},
-{"id": "vc101-52", "subtest": "VC", "difficulty": 2, "relationship": "build-from-parts", "domain": "language", "words": ["assemble", "construct", "erect"], "answer": "fabricate", "distractors": ["demolish", "repair", "design", "dismantle"], "explanation": "These mean to make something by putting parts together, as fabricate does. Design only plans it and repair mends what already exists."},
-{"id": "vc101-53", "subtest": "VC", "difficulty": 1, "relationship": "spread-around", "domain": "language", "words": ["scatter", "strew", "sprinkle"], "answer": "disperse", "distractors": ["gather", "pour", "bury", "arrange"], "explanation": "All mean to throw or spread things loosely over an area, like disperse. Pouring sends something in one stream and burying hides it."},
-{"id": "vc101-54", "subtest": "VC", "difficulty": 2, "relationship": "say-again", "domain": "language", "words": ["reiterate", "restate", "recap"], "answer": "repeat", "distractors": ["retract", "reply", "revise", "recall"], "explanation": "These mean to say something once more. Retract takes it back, revise changes it and recall only remembers."},
-{"id": "vc101-55", "subtest": "VC", "difficulty": 1, "relationship": "praise-highly", "domain": "language", "words": ["applaud", "commend", "extol"], "answer": "laud", "distractors": ["flatter", "console", "thank", "greet"], "explanation": "All express sincere praise or approval, like laud. Flattery is praise that is excessive or insincere."},
-{"id": "vc101-56", "subtest": "VC", "difficulty": 3, "relationship": "move-secretly", "domain": "language", "words": ["skulk", "slink", "prowl"], "answer": "sneak", "distractors": ["dawdle", "swagger", "hobble", "roam"], "explanation": "All mean to move stealthily so as not to be noticed, like sneak. Roam and dawdle involve no secrecy."},
-{"id": "vc101-57", "subtest": "VC", "difficulty": 2, "relationship": "avoid-duty-or-person", "domain": "language", "words": ["shirk", "evade", "dodge"], "answer": "sidestep", "distractors": ["confront", "neglect", "flee", "forget"], "explanation": "All mean to get out of something by deliberately avoiding it, like sidestep. Neglect and forgetting may not be deliberate and fleeing is running from danger."},
-{"id": "vc101-58", "subtest": "VC", "difficulty": 2, "relationship": "reveal-secret", "domain": "language", "words": ["divulge", "disclose", "reveal"], "answer": "impart", "distractors": ["conceal", "invent", "suspect", "discover"], "explanation": "All mean to make something known to others, like impart. Discovering is finding out for oneself and suspecting is only guessing."},
-{"id": "vc101-59", "subtest": "VC", "difficulty": 1, "relationship": "shape-by-hand", "domain": "language", "words": ["mould", "knead", "sculpt"], "answer": "model", "distractors": ["print", "paint", "weigh", "stack"], "explanation": "These involve shaping a soft or solid material by hand, as modelling does. Painting and printing add a surface only."},
-{"id": "vc101-60", "subtest": "VC", "difficulty": 3, "relationship": "change-repeatedly-unpredictably", "domain": "language", "words": ["fluctuate", "vacillate", "oscillate"], "answer": "waver", "distractors": ["increase", "decline", "stabilise", "mutate"], "explanation": "These mean to swing back and forth between states, as waver does. Increase and decline go one way only."},
-{"id": "vc101-61", "subtest": "VC", "difficulty": 2, "relationship": "make-beautiful", "domain": "language", "words": ["adorn", "embellish", "decorate"], "answer": "ornament", "distractors": ["clean", "tidy", "repair", "conceal"], "explanation": "All mean to add attractive features, like ornament. Cleaning and tidying add nothing."},
-{"id": "vc101-62", "subtest": "VC", "difficulty": 1, "relationship": "hold-tightly", "domain": "language", "words": ["grip", "clutch", "grasp"], "answer": "clench", "distractors": ["touch", "carry", "release", "stroke"], "explanation": "These mean to hold firmly, as clench does. Carrying and touching need not be tight."},
-{"id": "vc101-63", "subtest": "VC", "difficulty": 2, "relationship": "promise-solemnly", "domain": "language", "words": ["vow", "swear", "pledge"], "answer": "undertake", "distractors": ["boast", "predict", "propose", "hope"], "explanation": "All mean to commit oneself seriously to doing something, as undertake does. Proposing and hoping involve no promise."},
-{"id": "vc101-64", "subtest": "VC", "difficulty": 3, "relationship": "delay-leaving", "domain": "language", "words": ["dally", "dawdle", "linger"], "answer": "tarry", "distractors": ["hasten", "roam", "halt", "stroll"], "explanation": "All mean to delay or stay on when one should be moving along, as tarry does. Halting is simply stopping and a stroll is an unhurried walk, not a delay."},
-{"id": "vc101-65", "subtest": "VC", "difficulty": 2, "relationship": "mend-damaged-thing", "domain": "language", "words": ["repair", "patch", "restore"], "answer": "fix", "distractors": ["replace", "discard", "inspect", "damage"], "explanation": "These mean to put something damaged back into good order, as fix does. Replacing swaps it for another and inspecting only examines it."},
-{"id": "vc101-66", "subtest": "VC", "difficulty": 1, "relationship": "make-smaller", "domain": "language", "words": ["shrink", "diminish", "dwindle"], "answer": "lessen", "distractors": ["split", "vanish", "collapse", "soften"], "explanation": "All describe becoming smaller, like lessen. Vanish means to disappear completely and split means to divide."},
-{"id": "vc101-67", "subtest": "VC", "difficulty": 2, "relationship": "cry-noisily-or-weakly", "domain": "language", "words": ["sob", "weep", "whimper"], "answer": "snivel", "distractors": ["scream", "sigh", "moan", "chortle"], "explanation": "These involve crying with tears, as snivel does. A sigh or moan can express sorrow without crying."},
-{"id": "vc101-68", "subtest": "VC", "difficulty": 3, "relationship": "give-up-formally", "domain": "language", "words": ["abdicate", "renounce", "relinquish"], "answer": "forgo", "distractors": ["lose", "expel", "forget", "retain"], "explanation": "These mean to give something up by choice, as forgo does. Losing and forgetting are not deliberate."},
-{"id": "vc101-69", "subtest": "VC", "difficulty": 1, "relationship": "change-completely", "domain": "language", "words": ["transform", "convert", "metamorphose"], "answer": "revolutionise", "distractors": ["adjust", "trim", "preserve", "move"], "explanation": "All mean to change thoroughly into something different, like revolutionise. Adjust and trim are minor changes."},
-{"id": "vc101-70", "subtest": "VC", "difficulty": 2, "relationship": "wet-thoroughly", "domain": "language", "words": ["soak", "drench", "saturate"], "answer": "douse", "distractors": ["dampen", "rinse", "drain", "sprinkle"], "explanation": "All mean to make something very wet, like douse. Dampen and sprinkle wet only slightly."},
-{"id": "vc101-71", "subtest": "VC", "difficulty": 2, "relationship": "move-quickly-small-steps", "domain": "language", "words": ["scurry", "scuttle", "scamper"], "answer": "skitter", "distractors": ["gallop", "bound", "dart", "waddle"], "explanation": "These mean to run with short, quick steps, as does skitter. Gallop and bound use long strides, a dart is one sudden rush and a waddle is slow."},
-{"id": "vc101-72", "subtest": "VC", "difficulty": 3, "relationship": "gather-gradually", "domain": "language", "words": ["amass", "accumulate", "accrue"], "answer": "hoard", "distractors": ["scatter", "seize", "purchase", "count"], "explanation": "All mean to build up a store over time, like hoard. Seize and purchase can happen all at once."},
-{"id": "vc101-73", "subtest": "VC", "difficulty": 1, "relationship": "go-up", "domain": "language", "words": ["ascend", "clamber", "scale"], "answer": "mount", "distractors": ["descend", "hover", "traverse", "plunge"], "explanation": "All mean to go up something, as does mount. Traverse means to cross and hover means to stay at one height."},
-{"id": "vc101-74", "subtest": "VC", "difficulty": 2, "relationship": "boast-about-oneself", "domain": "language", "words": ["brag", "crow", "gloat"], "answer": "swank", "distractors": ["praise", "cheer", "exaggerate", "rejoice"], "explanation": "All mean to show off or exult over one's own success, like swank. Praise is for others and one may exaggerate or rejoice without boasting."},
-{"id": "vc101-75", "subtest": "VC", "difficulty": 1, "relationship": "speak-with-broken-flow", "domain": "language", "words": ["stammer", "stutter", "falter"], "answer": "stumble", "distractors": ["shout", "recite", "mumble", "drawl"], "explanation": "Each means to speak with hesitations or breaks, as stumble does. Mumbling is unclear and drawling is slow, but both can flow smoothly."},
-{"id": "vc101-76", "subtest": "VC", "difficulty": 3, "relationship": "hint-indirectly", "domain": "language", "words": ["imply", "insinuate", "intimate"], "answer": "allude", "distractors": ["declare", "infer", "deny", "specify"], "explanation": "All mean to convey something without saying it outright, like allude. Infer is what the listener does, not the speaker."},
-{"id": "vc101-77", "subtest": "VC", "difficulty": 2, "relationship": "see-suddenly-notice", "domain": "language", "words": ["spot", "discern", "descry"], "answer": "espy", "distractors": ["search", "stare", "imagine", "ignore"], "explanation": "These mean to catch sight of something, as does espy. Searching and staring do not mean anything has been seen."},
-{"id": "vc101-78", "subtest": "VC", "difficulty": 2, "relationship": "join-materials-with-thread", "domain": "language", "words": ["stitch", "darn", "embroider"], "answer": "sew", "distractors": ["weld", "glue", "unpick", "iron"], "explanation": "All are kinds of needlework, working cloth with thread, like sew. Welding and gluing join without thread, and unpicking removes stitches."},
-{"id": "vc101-79", "subtest": "VC", "difficulty": 1, "relationship": "jump-playfully", "domain": "language", "words": ["skip", "frolic", "gambol"], "answer": "caper", "distractors": ["vault", "plunge", "stagger", "hurdle"], "explanation": "These are light-hearted, playful leaping movements, as is caper. Vault and hurdle are jumps made to clear something."},
-{"id": "vc101-80", "subtest": "VC", "difficulty": 3, "relationship": "encourage-to-act", "domain": "language", "words": ["urge", "exhort", "goad"], "answer": "spur", "distractors": ["deter", "permit", "advise", "command"], "explanation": "These push someone eagerly to act, as spur does. Advice and permission do not drive, and command orders."},
-{"id": "vc101-81", "subtest": "VC", "difficulty": 2, "relationship": "refuse-to-accept-claim", "domain": "language", "words": ["deny", "refute", "rebut"], "answer": "contradict", "distractors": ["refuse", "doubt", "ignore", "concede"], "explanation": "These all state that a claim is untrue, as does contradict. Refuse rejects a request, and doubt only questions."},
-{"id": "vc101-82", "subtest": "VC", "difficulty": 1, "relationship": "busy-oneself-casually", "domain": "language", "words": ["dabble", "potter", "tinker"], "answer": "fiddle", "distractors": ["toil", "excel", "rush", "specialise"], "explanation": "All mean to busy oneself in a casual way with no serious purpose, like fiddle. Toiling and specialising are serious efforts."},
-{"id": "vc101-83", "subtest": "VC", "difficulty": 2, "relationship": "change-slightly-to-improve", "domain": "language", "words": ["tweak", "refine", "amend"], "answer": "adjust", "distractors": ["overhaul", "transform", "spoil", "duplicate"], "explanation": "These are small changes to make something better, as adjust is. Overhaul and transform are sweeping changes."},
-{"id": "vc101-84", "subtest": "VC", "difficulty": 3, "relationship": "stop-from-happening", "domain": "language", "words": ["thwart", "foil", "stymie"], "answer": "frustrate", "distractors": ["postpone", "oppose", "criticise", "hinder"], "explanation": "All mean to prevent a plan from succeeding, like frustrate. Hinder only slows it and oppose may not succeed."},
-{"id": "vc101-85", "subtest": "VC", "difficulty": 2, "relationship": "summon-or-gather-people", "domain": "language", "words": ["muster", "rally", "marshal"], "answer": "mobilise", "distractors": ["dismiss", "address", "follow", "count"], "explanation": "All mean to bring people together ready for action, like mobilise. Addressing speaks to people already there and counting only numbers them."},
-{"id": "vc101-86", "subtest": "VC", "difficulty": 1, "relationship": "hit-lightly", "domain": "language", "words": ["tap", "pat", "dab"], "answer": "flick", "distractors": ["thump", "wallop", "kick", "squeeze"], "explanation": "All are brief, light touches or strikes, like flick. Thump and wallop are heavy and a squeeze is not a strike."},
-{"id": "vc101-87", "subtest": "VC", "difficulty": 2, "relationship": "turn-on-an-axis", "domain": "language", "words": ["pivot", "swivel", "rotate"], "answer": "twirl", "distractors": ["swerve", "sway", "veer", "tilt"], "explanation": "All mean to turn round on an axis or point, as does twirl. Swerve and veer change direction of travel, and sway and tilt do not go round."},
-{"id": "vc101-88", "subtest": "VC", "difficulty": 3, "relationship": "follow-and-watch", "domain": "language", "words": ["monitor", "track", "shadow"], "answer": "trail", "distractors": ["glimpse", "spot", "overlook", "lead"], "explanation": "These mean to follow or keep watch on something continuously, as trail does. Spotting and glimpsing happen in a moment, and leading goes in front."},
-{"id": "vc101-89", "subtest": "VC", "difficulty": 1, "relationship": "speak-very-quietly", "domain": "language", "words": ["whisper", "murmur", "mumble"], "answer": "mutter", "distractors": ["bellow", "declare", "chatter", "holler"], "explanation": "These are ways of speaking in a low voice, like mutter. Chatter is quick talk but not necessarily quiet."},
-{"id": "vc101-90", "subtest": "VC", "difficulty": 2, "relationship": "move-unsteadily", "domain": "language", "words": ["stagger", "totter", "reel"], "answer": "lurch", "distractors": ["stride", "crawl", "stoop", "pivot"], "explanation": "Each means to move as if about to lose balance, like lurch. Crawling and stooping are low movements but not unsteady ones."}
+  {
+    "id": "vc101-01",
+    "subtest": "VC",
+    "difficulty": 2,
+    "relationship": "move-downwards-suddenly",
+    "domain": "language",
+    "words": [
+      "plummet",
+      "plunge",
+      "nosedive"
+    ],
+    "answer": "tumble",
+    "distractors": [
+      "sink",
+      "descend",
+      "soar",
+      "dangle"
+    ],
+    "explanation": "These are sudden, rapid falls, like tumble. Sink and descend can be slow and gentle."
+  },
+  {
+    "id": "vc101-02",
+    "subtest": "VC",
+    "difficulty": 1,
+    "relationship": "laugh-quietly",
+    "domain": "language",
+    "words": [
+      "chuckle",
+      "giggle",
+      "titter"
+    ],
+    "answer": "snigger",
+    "distractors": [
+      "guffaw",
+      "weep",
+      "grin",
+      "roar"
+    ],
+    "explanation": "All are quiet or suppressed laughs, like snigger. A guffaw is loud and a grin makes no sound."
+  },
+  {
+    "id": "vc101-03",
+    "subtest": "VC",
+    "difficulty": 3,
+    "relationship": "wander-without-aim",
+    "domain": "language",
+    "words": [
+      "meander",
+      "ramble",
+      "rove"
+    ],
+    "answer": "drift",
+    "distractors": [
+      "trek",
+      "dash",
+      "patrol",
+      "commute"
+    ],
+    "explanation": "All mean to move with no fixed route or destination, like drift. A trek, patrol and commute each have a set purpose."
+  },
+  {
+    "id": "vc101-04",
+    "subtest": "VC",
+    "difficulty": 2,
+    "relationship": "speak-unclearly",
+    "domain": "language",
+    "words": [
+      "mumble",
+      "slur",
+      "splutter"
+    ],
+    "answer": "gabble",
+    "distractors": [
+      "enunciate",
+      "whisper",
+      "shriek",
+      "quote"
+    ],
+    "explanation": "Each produces speech that is hard to make out, as gabbling does. A whisper is quiet but may be perfectly clear."
+  },
+  {
+    "id": "vc101-05",
+    "subtest": "VC",
+    "difficulty": 1,
+    "relationship": "speak-in-anger",
+    "domain": "language",
+    "words": [
+      "snap",
+      "snarl",
+      "growl"
+    ],
+    "answer": "bark",
+    "distractors": [
+      "sigh",
+      "chant",
+      "lisp",
+      "coo"
+    ],
+    "explanation": "All are short, fierce ways of speaking, as is bark. Sighing and cooing are gentle and chanting is rhythmic."
+  },
+  {
+    "id": "vc101-06",
+    "subtest": "VC",
+    "difficulty": 2,
+    "relationship": "take-back-statement",
+    "domain": "language",
+    "words": [
+      "retract",
+      "recant",
+      "withdraw"
+    ],
+    "answer": "disavow",
+    "distractors": [
+      "repeat",
+      "defend",
+      "regret",
+      "amend"
+    ],
+    "explanation": "These mean to take back or reject something once said or supported, as disavow does. Regretting it does not take it back and amending only alters it."
+  },
+  {
+    "id": "vc101-07",
+    "subtest": "VC",
+    "difficulty": 3,
+    "relationship": "show-contempt-or-disdain",
+    "domain": "language",
+    "words": [
+      "sneer",
+      "scorn",
+      "disparage"
+    ],
+    "answer": "belittle",
+    "distractors": [
+      "envy",
+      "fear",
+      "criticise",
+      "ignore"
+    ],
+    "explanation": "All treat someone or something as worthless, like belittle. Criticism may be respectful and ignoring shows no expressed contempt."
+  },
+  {
+    "id": "vc101-08",
+    "subtest": "VC",
+    "difficulty": 2,
+    "relationship": "make-fun-of",
+    "domain": "language",
+    "words": [
+      "mock",
+      "deride",
+      "jeer"
+    ],
+    "answer": "scoff",
+    "distractors": [
+      "tease",
+      "rebuke",
+      "chuckle",
+      "boast"
+    ],
+    "explanation": "These are scornful ways of laughing at or dismissing someone, as is scoff. Teasing is usually friendly and a rebuke is serious disapproval."
+  },
+  {
+    "id": "vc101-09",
+    "subtest": "VC",
+    "difficulty": 1,
+    "relationship": "mark-paper-quickly",
+    "domain": "language",
+    "words": [
+      "sketch",
+      "doodle",
+      "scribble"
+    ],
+    "answer": "scrawl",
+    "distractors": [
+      "engrave",
+      "trace",
+      "etch",
+      "illuminate"
+    ],
+    "explanation": "All are quick, careless ways of marking paper, like scrawl. The others are careful, exact kinds of work."
+  },
+  {
+    "id": "vc101-10",
+    "subtest": "VC",
+    "difficulty": 2,
+    "relationship": "take-suddenly",
+    "domain": "language",
+    "words": [
+      "snatch",
+      "grab",
+      "seize"
+    ],
+    "answer": "nab",
+    "distractors": [
+      "receive",
+      "borrow",
+      "hoard",
+      "offer"
+    ],
+    "explanation": "All mean to take quickly or by force, like nab. Receive and borrow are calm and hoard means to store up."
+  },
+  {
+    "id": "vc101-11",
+    "subtest": "VC",
+    "difficulty": 3,
+    "relationship": "act-to-deceive",
+    "domain": "language",
+    "words": [
+      "feign",
+      "simulate",
+      "sham"
+    ],
+    "answer": "pretend",
+    "distractors": [
+      "conceal",
+      "deny",
+      "imagine",
+      "perform"
+    ],
+    "explanation": "These mean to give a false show of something, as pretend does. Concealing and denying hide or reject the truth rather than act out a false one."
+  },
+  {
+    "id": "vc101-12",
+    "subtest": "VC",
+    "difficulty": 1,
+    "relationship": "angry-look",
+    "domain": "language",
+    "words": [
+      "glare",
+      "scowl",
+      "glower"
+    ],
+    "answer": "frown",
+    "distractors": [
+      "beam",
+      "leer",
+      "smirk",
+      "blink"
+    ],
+    "explanation": "All are looks showing displeasure, like frown. A smirk shows smugness, a leer is sly and a beam shows joy."
+  },
+  {
+    "id": "vc101-13",
+    "subtest": "VC",
+    "difficulty": 2,
+    "relationship": "make-roughly-quickly",
+    "domain": "language",
+    "words": [
+      "cobble",
+      "improvise",
+      "rig"
+    ],
+    "answer": "concoct",
+    "distractors": [
+      "craft",
+      "refine",
+      "polish",
+      "engineer"
+    ],
+    "explanation": "All mean to make something hastily from whatever is to hand, like concoct. Crafting and refining imply care."
+  },
+  {
+    "id": "vc101-14",
+    "subtest": "VC",
+    "difficulty": 2,
+    "relationship": "calm-someone",
+    "domain": "language",
+    "words": [
+      "soothe",
+      "pacify",
+      "placate"
+    ],
+    "answer": "mollify",
+    "distractors": [
+      "excite",
+      "pity",
+      "amuse",
+      "persuade"
+    ],
+    "explanation": "These mean to make an upset person calmer, as mollify does. Pity and amuse need not calm anyone."
+  },
+  {
+    "id": "vc101-15",
+    "subtest": "VC",
+    "difficulty": 3,
+    "relationship": "delay-until-later",
+    "domain": "language",
+    "words": [
+      "postpone",
+      "defer",
+      "adjourn"
+    ],
+    "answer": "shelve",
+    "distractors": [
+      "hasten",
+      "cancel",
+      "begin",
+      "complete"
+    ],
+    "explanation": "All mean to put something off until a later time, as shelve does. Cancelling ends it permanently, and hastening speeds it up."
+  },
+  {
+    "id": "vc101-16",
+    "subtest": "VC",
+    "difficulty": 1,
+    "relationship": "take-in-small-amounts",
+    "domain": "language",
+    "words": [
+      "sip",
+      "taste",
+      "sample"
+    ],
+    "answer": "savour",
+    "distractors": [
+      "gulp",
+      "swig",
+      "quaff",
+      "pour"
+    ],
+    "explanation": "All mean to take food or drink in small amounts to enjoy or test it, as savour does. Gulping, swigging and quaffing take large mouthfuls."
+  },
+  {
+    "id": "vc101-17",
+    "subtest": "VC",
+    "difficulty": 2,
+    "relationship": "look-for-thoroughly",
+    "domain": "language",
+    "words": [
+      "rummage",
+      "ransack",
+      "forage"
+    ],
+    "answer": "scour",
+    "distractors": [
+      "stumble",
+      "notice",
+      "store",
+      "sort"
+    ],
+    "explanation": "These mean to search busily for something, as scour does. Stumbling on or noticing a thing needs no search, and sorting arranges what is already found."
+  },
+  {
+    "id": "vc101-18",
+    "subtest": "VC",
+    "difficulty": 1,
+    "relationship": "walk-with-difficulty",
+    "domain": "language",
+    "words": [
+      "limp",
+      "hobble",
+      "shuffle"
+    ],
+    "answer": "shamble",
+    "distractors": [
+      "skip",
+      "glide",
+      "swagger",
+      "stride"
+    ],
+    "explanation": "Each is an awkward, impaired way of walking, as is shambling. The other gaits are easy or confident."
+  },
+  {
+    "id": "vc101-19",
+    "subtest": "VC",
+    "difficulty": 3,
+    "relationship": "change-to-mislead",
+    "domain": "language",
+    "words": [
+      "distort",
+      "falsify",
+      "doctor"
+    ],
+    "answer": "fudge",
+    "distractors": [
+      "edit",
+      "translate",
+      "summarise",
+      "correct"
+    ],
+    "explanation": "These mean to alter information so that it misleads, like fudge. Editing, translating and summarising change it honestly."
+  },
+  {
+    "id": "vc101-20",
+    "subtest": "VC",
+    "difficulty": 2,
+    "relationship": "examine-closely",
+    "domain": "language",
+    "words": [
+      "scrutinise",
+      "inspect",
+      "pore"
+    ],
+    "answer": "peruse",
+    "distractors": [
+      "skim",
+      "glimpse",
+      "admire",
+      "notice"
+    ],
+    "explanation": "These mean to look at something carefully and in detail, as peruse does. Skimming and glimpsing are hurried."
+  },
+  {
+    "id": "vc101-21",
+    "subtest": "VC",
+    "difficulty": 2,
+    "relationship": "cut-small-pieces",
+    "domain": "language",
+    "words": [
+      "chop",
+      "dice",
+      "mince"
+    ],
+    "answer": "cube",
+    "distractors": [
+      "peel",
+      "carve",
+      "stir",
+      "slice"
+    ],
+    "explanation": "These mean to cut food into small pieces, like cube. Slicing and carving produce larger flat pieces and peeling removes skin."
+  },
+  {
+    "id": "vc101-22",
+    "subtest": "VC",
+    "difficulty": 1,
+    "relationship": "shout-loudly",
+    "domain": "language",
+    "words": [
+      "bellow",
+      "holler",
+      "roar"
+    ],
+    "answer": "bawl",
+    "distractors": [
+      "murmur",
+      "recite",
+      "sigh",
+      "drawl"
+    ],
+    "explanation": "All mean to cry out very loudly, as does bawl. The others are not loud."
+  },
+  {
+    "id": "vc101-23",
+    "subtest": "VC",
+    "difficulty": 3,
+    "relationship": "move-smoothly-without-effort",
+    "domain": "language",
+    "words": [
+      "glide",
+      "coast",
+      "freewheel"
+    ],
+    "answer": "skim",
+    "distractors": [
+      "trudge",
+      "jolt",
+      "clamber",
+      "hurry"
+    ],
+    "explanation": "All describe moving along smoothly with little effort, like skim. Hurrying may take effort, while trudging and jolting are not smooth."
+  },
+  {
+    "id": "vc101-24",
+    "subtest": "VC",
+    "difficulty": 2,
+    "relationship": "sleep-lightly",
+    "domain": "language",
+    "words": [
+      "doze",
+      "nap",
+      "snooze"
+    ],
+    "answer": "drowse",
+    "distractors": [
+      "hibernate",
+      "yawn",
+      "wake",
+      "rest"
+    ],
+    "explanation": "These mean to sleep lightly or be half asleep, as drowse does. One can rest awake, and hibernation is long and deep."
+  },
+  {
+    "id": "vc101-25",
+    "subtest": "VC",
+    "difficulty": 1,
+    "relationship": "move-low-or-twisting",
+    "domain": "language",
+    "words": [
+      "crawl",
+      "creep",
+      "wriggle"
+    ],
+    "answer": "squirm",
+    "distractors": [
+      "leap",
+      "march",
+      "sprint",
+      "hover"
+    ],
+    "explanation": "These are movements made low down or by twisting the body, as squirm is. The others are upright, fast or airborne."
+  },
+  {
+    "id": "vc101-26",
+    "subtest": "VC",
+    "difficulty": 2,
+    "relationship": "steal-small-things",
+    "domain": "language",
+    "words": [
+      "pilfer",
+      "filch",
+      "purloin"
+    ],
+    "answer": "pinch",
+    "distractors": [
+      "plunder",
+      "ransack",
+      "borrow",
+      "swindle"
+    ],
+    "explanation": "These mean to steal things quietly and in a small way, as pinch does. Plunder and ransack are violent and large-scale, and swindle cheats by deceit."
+  },
+  {
+    "id": "vc101-27",
+    "subtest": "VC",
+    "difficulty": 3,
+    "relationship": "improve-by-repetition",
+    "domain": "language",
+    "words": [
+      "rehearse",
+      "drill",
+      "practise"
+    ],
+    "answer": "train",
+    "distractors": [
+      "perform",
+      "compete",
+      "invent",
+      "admire"
+    ],
+    "explanation": "All involve repeating something in order to get better at it, like train. Performing shows the skill and inventing creates something new."
+  },
+  {
+    "id": "vc101-28",
+    "subtest": "VC",
+    "difficulty": 2,
+    "relationship": "press-out-of-shape",
+    "domain": "language",
+    "words": [
+      "crush",
+      "squash",
+      "mash"
+    ],
+    "answer": "squish",
+    "distractors": [
+      "snap",
+      "stretch",
+      "chip",
+      "bend"
+    ],
+    "explanation": "All mean to press something until it loses its shape, like squish. Snapping and chipping break it without pressing it flat."
+  },
+  {
+    "id": "vc101-29",
+    "subtest": "VC",
+    "difficulty": 1,
+    "relationship": "hit-hard",
+    "domain": "language",
+    "words": [
+      "wallop",
+      "thump",
+      "clout"
+    ],
+    "answer": "whack",
+    "distractors": [
+      "nudge",
+      "stroke",
+      "hurl",
+      "grip"
+    ],
+    "explanation": "These mean to strike with force, as whack does. A nudge is gentle and hurl means to throw."
+  },
+  {
+    "id": "vc101-30",
+    "subtest": "VC",
+    "difficulty": 2,
+    "relationship": "talk-idly-at-length",
+    "domain": "language",
+    "words": [
+      "prattle",
+      "babble",
+      "jabber"
+    ],
+    "answer": "blather",
+    "distractors": [
+      "lecture",
+      "whisper",
+      "debate",
+      "testify"
+    ],
+    "explanation": "These mean to talk quickly or at length about nothing important, like blather. A lecture is long but has serious content."
+  },
+  {
+    "id": "vc101-31",
+    "subtest": "VC",
+    "difficulty": 3,
+    "relationship": "twist-out-of-shape",
+    "domain": "language",
+    "words": [
+      "warp",
+      "buckle",
+      "contort"
+    ],
+    "answer": "deform",
+    "distractors": [
+      "shatter",
+      "shrink",
+      "repair",
+      "revolve"
+    ],
+    "explanation": "These mean to bend out of the proper shape, as deform does. Shatter breaks into pieces and revolve only turns."
+  },
+  {
+    "id": "vc101-32",
+    "subtest": "VC",
+    "difficulty": 1,
+    "relationship": "make-bigger",
+    "domain": "language",
+    "words": [
+      "enlarge",
+      "expand",
+      "magnify"
+    ],
+    "answer": "amplify",
+    "distractors": [
+      "shorten",
+      "exceed",
+      "repeat",
+      "lighten"
+    ],
+    "explanation": "These mean to make something greater, as amplify does. Exceed means to go beyond, not to enlarge."
+  },
+  {
+    "id": "vc101-33",
+    "subtest": "VC",
+    "difficulty": 2,
+    "relationship": "make-less-severe",
+    "domain": "language",
+    "words": [
+      "alleviate",
+      "mitigate",
+      "allay"
+    ],
+    "answer": "assuage",
+    "distractors": [
+      "aggravate",
+      "cure",
+      "ignore",
+      "postpone"
+    ],
+    "explanation": "These mean to make pain or worry less intense, as assuage does. Curing removes the problem entirely."
+  },
+  {
+    "id": "vc101-34",
+    "subtest": "VC",
+    "difficulty": 2,
+    "relationship": "eat-greedily",
+    "domain": "language",
+    "words": [
+      "devour",
+      "gobble",
+      "guzzle"
+    ],
+    "answer": "wolf",
+    "distractors": [
+      "nibble",
+      "chew",
+      "sip",
+      "digest"
+    ],
+    "explanation": "All mean to consume quickly and greedily, like wolf. Nibble and sip are dainty."
+  },
+  {
+    "id": "vc101-35",
+    "subtest": "VC",
+    "difficulty": 3,
+    "relationship": "work-hard",
+    "domain": "language",
+    "words": [
+      "toil",
+      "labour",
+      "strive"
+    ],
+    "answer": "drudge",
+    "distractors": [
+      "dabble",
+      "idle",
+      "succeed",
+      "plan"
+    ],
+    "explanation": "All mean to work hard and with effort, like drudge. Dabbling is casual, and succeeding or planning is not the same as labouring."
+  },
+  {
+    "id": "vc101-36",
+    "subtest": "VC",
+    "difficulty": 1,
+    "relationship": "look-long-and-fixedly",
+    "domain": "language",
+    "words": [
+      "stare",
+      "gaze",
+      "gape"
+    ],
+    "answer": "goggle",
+    "distractors": [
+      "glance",
+      "blink",
+      "squint",
+      "wink"
+    ],
+    "explanation": "These mean to look steadily for some time, as does goggle. Glance, blink and wink are brief."
+  },
+  {
+    "id": "vc101-37",
+    "subtest": "VC",
+    "difficulty": 2,
+    "relationship": "make-worse",
+    "domain": "language",
+    "words": [
+      "aggravate",
+      "exacerbate",
+      "worsen"
+    ],
+    "answer": "compound",
+    "distractors": [
+      "soothe",
+      "prolong",
+      "cause",
+      "alter"
+    ],
+    "explanation": "All mean to make a bad situation worse, like compound. Prolong makes it last longer but not necessarily worse, and cause starts it."
+  },
+  {
+    "id": "vc101-38",
+    "subtest": "VC",
+    "difficulty": 1,
+    "relationship": "tear-or-cut-roughly",
+    "domain": "language",
+    "words": [
+      "rip",
+      "shred",
+      "slash"
+    ],
+    "answer": "lacerate",
+    "distractors": [
+      "fold",
+      "snip",
+      "crumple",
+      "stretch"
+    ],
+    "explanation": "All mean to tear or cut in a rough, damaging way, as lacerate does. Snipping is neat, while folding and crumpling do not cut."
+  },
+  {
+    "id": "vc101-39",
+    "subtest": "VC",
+    "difficulty": 2,
+    "relationship": "gradually-disappear",
+    "domain": "language",
+    "words": [
+      "fade",
+      "wane",
+      "ebb"
+    ],
+    "answer": "peter out",
+    "distractors": [
+      "vanish",
+      "stop",
+      "collapse",
+      "swell"
+    ],
+    "explanation": "All mean to become weaker little by little, as peter out does. Vanishing, stopping and collapsing can happen all at once."
+  },
+  {
+    "id": "vc101-40",
+    "subtest": "VC",
+    "difficulty": 3,
+    "relationship": "complain-continually",
+    "domain": "language",
+    "words": [
+      "grumble",
+      "grouse",
+      "carp"
+    ],
+    "answer": "gripe",
+    "distractors": [
+      "protest",
+      "denounce",
+      "lament",
+      "sulk"
+    ],
+    "explanation": "All mean to complain in a petty, persistent way, like gripe. Protest and denounce are formal objections, lament is sorrowful and sulking is silent."
+  },
+  {
+    "id": "vc101-41",
+    "subtest": "VC",
+    "difficulty": 2,
+    "relationship": "walk-with-heavy-effort",
+    "domain": "language",
+    "words": [
+      "trudge",
+      "plod",
+      "lumber"
+    ],
+    "answer": "slog",
+    "distractors": [
+      "saunter",
+      "stomp",
+      "sprint",
+      "tiptoe"
+    ],
+    "explanation": "The three mean to move slowly and heavily, as does slog. Stomp is heavy but shows temper rather than laboured slowness."
+  },
+  {
+    "id": "vc101-42",
+    "subtest": "VC",
+    "difficulty": 1,
+    "relationship": "make-shorter",
+    "domain": "language",
+    "words": [
+      "abridge",
+      "curtail",
+      "truncate"
+    ],
+    "answer": "shorten",
+    "distractors": [
+      "extend",
+      "rewrite",
+      "delay",
+      "fold"
+    ],
+    "explanation": "These mean to make something shorter, especially a text or a length of time, as shorten does. Rewriting need not reduce the length."
+  },
+  {
+    "id": "vc101-43",
+    "subtest": "VC",
+    "difficulty": 2,
+    "relationship": "walk-proudly",
+    "domain": "language",
+    "words": [
+      "strut",
+      "swagger",
+      "parade"
+    ],
+    "answer": "prance",
+    "distractors": [
+      "slouch",
+      "march",
+      "scamper",
+      "creep"
+    ],
+    "explanation": "All are showy ways of moving meant to be admired, like prance. A march is formal and firm but need not show off."
+  },
+  {
+    "id": "vc101-44",
+    "subtest": "VC",
+    "difficulty": 3,
+    "relationship": "plan-cleverly-in-mind",
+    "domain": "language",
+    "words": [
+      "devise",
+      "contrive",
+      "formulate"
+    ],
+    "answer": "hatch",
+    "distractors": [
+      "copy",
+      "perform",
+      "finish",
+      "examine"
+    ],
+    "explanation": "All mean to think up a plan or scheme, like hatch. The others carry out, check or copy something that already exists."
+  },
+  {
+    "id": "vc101-45",
+    "subtest": "VC",
+    "difficulty": 1,
+    "relationship": "walk-slowly-for-pleasure",
+    "domain": "language",
+    "words": [
+      "stroll",
+      "saunter",
+      "amble"
+    ],
+    "answer": "mosey",
+    "distractors": [
+      "trudge",
+      "march",
+      "scurry",
+      "stride"
+    ],
+    "explanation": "All three mean to walk in a slow, relaxed way, as does mosey. Trudge is slow but weary, while march, stride and scurry are brisk."
+  },
+  {
+    "id": "vc101-46",
+    "subtest": "VC",
+    "difficulty": 2,
+    "relationship": "criticise-sharply",
+    "domain": "language",
+    "words": [
+      "rebuke",
+      "scold",
+      "reprimand"
+    ],
+    "answer": "admonish",
+    "distractors": [
+      "insult",
+      "accuse",
+      "mock",
+      "complain"
+    ],
+    "explanation": "These mean to tell someone off for a fault, as does admonish. Insult and mock aim to hurt rather than correct, and accuse only alleges."
+  },
+  {
+    "id": "vc101-47",
+    "subtest": "VC",
+    "difficulty": 3,
+    "relationship": "refuse-or-reject-scornfully",
+    "domain": "language",
+    "words": [
+      "spurn",
+      "rebuff",
+      "snub"
+    ],
+    "answer": "shun",
+    "distractors": [
+      "decline",
+      "accept",
+      "question",
+      "forgive"
+    ],
+    "explanation": "All mean to reject someone or something in a cold or unfriendly way, like shun. One may decline politely."
+  },
+  {
+    "id": "vc101-48",
+    "subtest": "VC",
+    "difficulty": 2,
+    "relationship": "throw-with-force",
+    "domain": "language",
+    "words": [
+      "hurl",
+      "fling",
+      "pitch"
+    ],
+    "answer": "sling",
+    "distractors": [
+      "catch",
+      "drop",
+      "toss",
+      "strike"
+    ],
+    "explanation": "All mean to throw something with energy, like sling. A toss is light and casual and drop uses no force."
+  },
+  {
+    "id": "vc101-49",
+    "subtest": "VC",
+    "difficulty": 1,
+    "relationship": "ask-earnestly",
+    "domain": "language",
+    "words": [
+      "beg",
+      "implore",
+      "beseech"
+    ],
+    "answer": "entreat",
+    "distractors": [
+      "demand",
+      "enquire",
+      "suggest",
+      "command"
+    ],
+    "explanation": "All mean to ask humbly and urgently, like entreat. Demand and command insist, and enquire merely asks for information."
+  },
+  {
+    "id": "vc101-50",
+    "subtest": "VC",
+    "difficulty": 2,
+    "relationship": "look-briefly-or-secretly",
+    "domain": "language",
+    "words": [
+      "peek",
+      "peep",
+      "glimpse"
+    ],
+    "answer": "glance",
+    "distractors": [
+      "gaze",
+      "scrutinise",
+      "behold",
+      "ogle"
+    ],
+    "explanation": "All are quick looks, like glance. The others involve longer or closer looking."
+  },
+  {
+    "id": "vc101-51",
+    "subtest": "VC",
+    "difficulty": 3,
+    "relationship": "make-weaker-gradually",
+    "domain": "language",
+    "words": [
+      "undermine",
+      "sap",
+      "erode"
+    ],
+    "answer": "enfeeble",
+    "distractors": [
+      "shatter",
+      "attack",
+      "bolster",
+      "criticise"
+    ],
+    "explanation": "All mean to weaken something, like enfeeble. Shattering destroys at once and attacking may not weaken at all."
+  },
+  {
+    "id": "vc101-52",
+    "subtest": "VC",
+    "difficulty": 2,
+    "relationship": "build-from-parts",
+    "domain": "language",
+    "words": [
+      "assemble",
+      "construct",
+      "erect"
+    ],
+    "answer": "fabricate",
+    "distractors": [
+      "demolish",
+      "repair",
+      "design",
+      "dismantle"
+    ],
+    "explanation": "These mean to make something by putting parts together, as fabricate does. Design only plans it and repair mends what already exists."
+  },
+  {
+    "id": "vc101-53",
+    "subtest": "VC",
+    "difficulty": 1,
+    "relationship": "spread-around",
+    "domain": "language",
+    "words": [
+      "scatter",
+      "strew",
+      "sprinkle"
+    ],
+    "answer": "disperse",
+    "distractors": [
+      "gather",
+      "pour",
+      "bury",
+      "arrange"
+    ],
+    "explanation": "All mean to throw or spread things loosely over an area, like disperse. Pouring sends something in one stream and burying hides it."
+  },
+  {
+    "id": "vc101-54",
+    "subtest": "VC",
+    "difficulty": 2,
+    "relationship": "say-again",
+    "domain": "language",
+    "words": [
+      "reiterate",
+      "restate",
+      "recap"
+    ],
+    "answer": "repeat",
+    "distractors": [
+      "retract",
+      "reply",
+      "revise",
+      "recall"
+    ],
+    "explanation": "These mean to say something once more. Retract takes it back, revise changes it and recall only remembers."
+  },
+  {
+    "id": "vc101-55",
+    "subtest": "VC",
+    "difficulty": 1,
+    "relationship": "praise-highly",
+    "domain": "language",
+    "words": [
+      "applaud",
+      "commend",
+      "extol"
+    ],
+    "answer": "laud",
+    "distractors": [
+      "flatter",
+      "console",
+      "thank",
+      "greet"
+    ],
+    "explanation": "All express sincere praise or approval, like laud. Flattery is praise that is excessive or insincere."
+  },
+  {
+    "id": "vc101-56",
+    "subtest": "VC",
+    "difficulty": 3,
+    "relationship": "move-secretly",
+    "domain": "language",
+    "words": [
+      "skulk",
+      "slink",
+      "prowl"
+    ],
+    "answer": "sneak",
+    "distractors": [
+      "dawdle",
+      "swagger",
+      "hobble",
+      "roam"
+    ],
+    "explanation": "All mean to move stealthily so as not to be noticed, like sneak. Roam and dawdle involve no secrecy."
+  },
+  {
+    "id": "vc101-57",
+    "subtest": "VC",
+    "difficulty": 2,
+    "relationship": "avoid-duty-or-person",
+    "domain": "language",
+    "words": [
+      "shirk",
+      "evade",
+      "dodge"
+    ],
+    "answer": "sidestep",
+    "distractors": [
+      "confront",
+      "neglect",
+      "flee",
+      "forget"
+    ],
+    "explanation": "All mean to get out of something by deliberately avoiding it, like sidestep. Neglect and forgetting may not be deliberate and fleeing is running from danger."
+  },
+  {
+    "id": "vc101-58",
+    "subtest": "VC",
+    "difficulty": 2,
+    "relationship": "reveal-secret",
+    "domain": "language",
+    "words": [
+      "divulge",
+      "disclose",
+      "reveal"
+    ],
+    "answer": "impart",
+    "distractors": [
+      "conceal",
+      "invent",
+      "suspect",
+      "discover"
+    ],
+    "explanation": "All mean to make something known to others, like impart. Discovering is finding out for oneself and suspecting is only guessing."
+  },
+  {
+    "id": "vc101-59",
+    "subtest": "VC",
+    "difficulty": 1,
+    "relationship": "shape-by-hand",
+    "domain": "language",
+    "words": [
+      "mould",
+      "knead",
+      "sculpt"
+    ],
+    "answer": "model",
+    "distractors": [
+      "print",
+      "paint",
+      "weigh",
+      "stack"
+    ],
+    "explanation": "These involve shaping a soft or solid material by hand, as modelling does. Painting and printing add a surface only."
+  },
+  {
+    "id": "vc101-60",
+    "subtest": "VC",
+    "difficulty": 3,
+    "relationship": "change-repeatedly-unpredictably",
+    "domain": "language",
+    "words": [
+      "fluctuate",
+      "vacillate",
+      "oscillate"
+    ],
+    "answer": "waver",
+    "distractors": [
+      "increase",
+      "decline",
+      "stabilise",
+      "mutate"
+    ],
+    "explanation": "These mean to swing back and forth between states, as waver does. Increase and decline go one way only."
+  },
+  {
+    "id": "vc101-61",
+    "subtest": "VC",
+    "difficulty": 2,
+    "relationship": "make-beautiful",
+    "domain": "language",
+    "words": [
+      "adorn",
+      "embellish",
+      "decorate"
+    ],
+    "answer": "ornament",
+    "distractors": [
+      "clean",
+      "tidy",
+      "repair",
+      "conceal"
+    ],
+    "explanation": "All mean to add attractive features, like ornament. Cleaning and tidying add nothing."
+  },
+  {
+    "id": "vc101-62",
+    "subtest": "VC",
+    "difficulty": 1,
+    "relationship": "hold-tightly",
+    "domain": "language",
+    "words": [
+      "grip",
+      "clutch",
+      "grasp"
+    ],
+    "answer": "clench",
+    "distractors": [
+      "touch",
+      "carry",
+      "release",
+      "stroke"
+    ],
+    "explanation": "These mean to hold firmly, as clench does. Carrying and touching need not be tight."
+  },
+  {
+    "id": "vc101-63",
+    "subtest": "VC",
+    "difficulty": 2,
+    "relationship": "promise-solemnly",
+    "domain": "language",
+    "words": [
+      "vow",
+      "swear",
+      "pledge"
+    ],
+    "answer": "undertake",
+    "distractors": [
+      "boast",
+      "predict",
+      "propose",
+      "hope"
+    ],
+    "explanation": "All mean to commit oneself seriously to doing something, as undertake does. Proposing and hoping involve no promise."
+  },
+  {
+    "id": "vc101-64",
+    "subtest": "VC",
+    "difficulty": 3,
+    "relationship": "delay-leaving",
+    "domain": "language",
+    "words": [
+      "dally",
+      "dawdle",
+      "linger"
+    ],
+    "answer": "tarry",
+    "distractors": [
+      "hasten",
+      "roam",
+      "halt",
+      "stroll"
+    ],
+    "explanation": "All mean to delay or stay on when one should be moving along, as tarry does. Halting is simply stopping and a stroll is an unhurried walk, not a delay."
+  },
+  {
+    "id": "vc101-65",
+    "subtest": "VC",
+    "difficulty": 2,
+    "relationship": "mend-damaged-thing",
+    "domain": "language",
+    "words": [
+      "repair",
+      "patch",
+      "restore"
+    ],
+    "answer": "fix",
+    "distractors": [
+      "replace",
+      "discard",
+      "inspect",
+      "damage"
+    ],
+    "explanation": "These mean to put something damaged back into good order, as fix does. Replacing swaps it for another and inspecting only examines it."
+  },
+  {
+    "id": "vc101-66",
+    "subtest": "VC",
+    "difficulty": 1,
+    "relationship": "make-smaller",
+    "domain": "language",
+    "words": [
+      "shrink",
+      "diminish",
+      "dwindle"
+    ],
+    "answer": "lessen",
+    "distractors": [
+      "split",
+      "vanish",
+      "collapse",
+      "soften"
+    ],
+    "explanation": "All describe becoming smaller, like lessen. Vanish means to disappear completely and split means to divide."
+  },
+  {
+    "id": "vc101-67",
+    "subtest": "VC",
+    "difficulty": 2,
+    "relationship": "cry-noisily-or-weakly",
+    "domain": "language",
+    "words": [
+      "sob",
+      "weep",
+      "whimper"
+    ],
+    "answer": "snivel",
+    "distractors": [
+      "scream",
+      "sigh",
+      "moan",
+      "chortle"
+    ],
+    "explanation": "These involve crying with tears, as snivel does. A sigh or moan can express sorrow without crying."
+  },
+  {
+    "id": "vc101-68",
+    "subtest": "VC",
+    "difficulty": 3,
+    "relationship": "give-up-formally",
+    "domain": "language",
+    "words": [
+      "abdicate",
+      "renounce",
+      "relinquish"
+    ],
+    "answer": "forgo",
+    "distractors": [
+      "lose",
+      "expel",
+      "forget",
+      "retain"
+    ],
+    "explanation": "These mean to give something up by choice, as forgo does. Losing and forgetting are not deliberate."
+  },
+  {
+    "id": "vc101-69",
+    "subtest": "VC",
+    "difficulty": 1,
+    "relationship": "change-completely",
+    "domain": "language",
+    "words": [
+      "transform",
+      "convert",
+      "metamorphose"
+    ],
+    "answer": "revolutionise",
+    "distractors": [
+      "adjust",
+      "trim",
+      "preserve",
+      "move"
+    ],
+    "explanation": "All mean to change thoroughly into something different, like revolutionise. Adjust and trim are minor changes."
+  },
+  {
+    "id": "vc101-70",
+    "subtest": "VC",
+    "difficulty": 2,
+    "relationship": "wet-thoroughly",
+    "domain": "language",
+    "words": [
+      "soak",
+      "drench",
+      "saturate"
+    ],
+    "answer": "douse",
+    "distractors": [
+      "dampen",
+      "rinse",
+      "drain",
+      "sprinkle"
+    ],
+    "explanation": "All mean to make something very wet, like douse. Dampen and sprinkle wet only slightly."
+  },
+  {
+    "id": "vc101-71",
+    "subtest": "VC",
+    "difficulty": 2,
+    "relationship": "move-quickly-small-steps",
+    "domain": "language",
+    "words": [
+      "scurry",
+      "scuttle",
+      "scamper"
+    ],
+    "answer": "skitter",
+    "distractors": [
+      "gallop",
+      "bound",
+      "dart",
+      "waddle"
+    ],
+    "explanation": "These mean to run with short, quick steps, as does skitter. Gallop and bound use long strides, a dart is one sudden rush and a waddle is slow."
+  },
+  {
+    "id": "vc101-72",
+    "subtest": "VC",
+    "difficulty": 3,
+    "relationship": "gather-gradually",
+    "domain": "language",
+    "words": [
+      "amass",
+      "accumulate",
+      "accrue"
+    ],
+    "answer": "hoard",
+    "distractors": [
+      "scatter",
+      "seize",
+      "purchase",
+      "count"
+    ],
+    "explanation": "All mean to build up a store over time, like hoard. Seize and purchase can happen all at once."
+  },
+  {
+    "id": "vc101-73",
+    "subtest": "VC",
+    "difficulty": 1,
+    "relationship": "go-up",
+    "domain": "language",
+    "words": [
+      "ascend",
+      "clamber",
+      "scale"
+    ],
+    "answer": "mount",
+    "distractors": [
+      "descend",
+      "hover",
+      "traverse",
+      "plunge"
+    ],
+    "explanation": "All mean to go up something, as does mount. Traverse means to cross and hover means to stay at one height."
+  },
+  {
+    "id": "vc101-74",
+    "subtest": "VC",
+    "difficulty": 2,
+    "relationship": "boast-about-oneself",
+    "domain": "language",
+    "words": [
+      "brag",
+      "crow",
+      "gloat"
+    ],
+    "answer": "swank",
+    "distractors": [
+      "praise",
+      "cheer",
+      "exaggerate",
+      "rejoice"
+    ],
+    "explanation": "All mean to show off or exult over one's own success, like swank. Praise is for others and one may exaggerate or rejoice without boasting."
+  },
+  {
+    "id": "vc101-75",
+    "subtest": "VC",
+    "difficulty": 1,
+    "relationship": "speak-with-broken-flow",
+    "domain": "language",
+    "words": [
+      "stammer",
+      "stutter",
+      "falter"
+    ],
+    "answer": "stumble",
+    "distractors": [
+      "shout",
+      "recite",
+      "mumble",
+      "drawl"
+    ],
+    "explanation": "Each means to speak with hesitations or breaks, as stumble does. Mumbling is unclear and drawling is slow, but both can flow smoothly."
+  },
+  {
+    "id": "vc101-76",
+    "subtest": "VC",
+    "difficulty": 3,
+    "relationship": "hint-indirectly",
+    "domain": "language",
+    "words": [
+      "imply",
+      "insinuate",
+      "intimate"
+    ],
+    "answer": "allude",
+    "distractors": [
+      "declare",
+      "infer",
+      "deny",
+      "specify"
+    ],
+    "explanation": "All mean to convey something without saying it outright, like allude. Infer is what the listener does, not the speaker."
+  },
+  {
+    "id": "vc101-77",
+    "subtest": "VC",
+    "difficulty": 2,
+    "relationship": "see-suddenly-notice",
+    "domain": "language",
+    "words": [
+      "spot",
+      "notice",
+      "detect"
+    ],
+    "answer": "discern",
+    "distractors": [
+      "search",
+      "stare",
+      "imagine",
+      "ignore"
+    ],
+    "explanation": "All mean to catch sight of or make out something, as discern does. Searching and staring do not mean anything has been noticed."
+  },
+  {
+    "id": "vc101-78",
+    "subtest": "VC",
+    "difficulty": 2,
+    "relationship": "join-materials-with-thread",
+    "domain": "language",
+    "words": [
+      "stitch",
+      "darn",
+      "embroider"
+    ],
+    "answer": "sew",
+    "distractors": [
+      "weld",
+      "glue",
+      "unpick",
+      "iron"
+    ],
+    "explanation": "All are kinds of needlework, working cloth with thread, like sew. Welding and gluing join without thread, and unpicking removes stitches."
+  },
+  {
+    "id": "vc101-79",
+    "subtest": "VC",
+    "difficulty": 1,
+    "relationship": "jump-playfully",
+    "domain": "language",
+    "words": [
+      "skip",
+      "frolic",
+      "gambol"
+    ],
+    "answer": "caper",
+    "distractors": [
+      "vault",
+      "plunge",
+      "stagger",
+      "hurdle"
+    ],
+    "explanation": "These are light-hearted, playful leaping movements, as is caper. Vault and hurdle are jumps made to clear something."
+  },
+  {
+    "id": "vc101-80",
+    "subtest": "VC",
+    "difficulty": 3,
+    "relationship": "encourage-to-act",
+    "domain": "language",
+    "words": [
+      "urge",
+      "exhort",
+      "goad"
+    ],
+    "answer": "spur",
+    "distractors": [
+      "deter",
+      "permit",
+      "advise",
+      "command"
+    ],
+    "explanation": "These push someone eagerly to act, as spur does. Advice and permission do not drive, and command orders."
+  },
+  {
+    "id": "vc101-81",
+    "subtest": "VC",
+    "difficulty": 2,
+    "relationship": "refuse-to-accept-claim",
+    "domain": "language",
+    "words": [
+      "deny",
+      "refute",
+      "rebut"
+    ],
+    "answer": "contradict",
+    "distractors": [
+      "refuse",
+      "doubt",
+      "ignore",
+      "concede"
+    ],
+    "explanation": "These all state that a claim is untrue, as does contradict. Refuse rejects a request, and doubt only questions."
+  },
+  {
+    "id": "vc101-82",
+    "subtest": "VC",
+    "difficulty": 1,
+    "relationship": "busy-oneself-casually",
+    "domain": "language",
+    "words": [
+      "dabble",
+      "potter",
+      "tinker"
+    ],
+    "answer": "fiddle",
+    "distractors": [
+      "toil",
+      "excel",
+      "rush",
+      "specialise"
+    ],
+    "explanation": "All mean to busy oneself in a casual way with no serious purpose, like fiddle. Toiling and specialising are serious efforts."
+  },
+  {
+    "id": "vc101-83",
+    "subtest": "VC",
+    "difficulty": 2,
+    "relationship": "change-slightly-to-improve",
+    "domain": "language",
+    "words": [
+      "tweak",
+      "refine",
+      "amend"
+    ],
+    "answer": "adjust",
+    "distractors": [
+      "overhaul",
+      "transform",
+      "spoil",
+      "duplicate"
+    ],
+    "explanation": "These are small changes to make something better, as adjust is. Overhaul and transform are sweeping changes."
+  },
+  {
+    "id": "vc101-84",
+    "subtest": "VC",
+    "difficulty": 3,
+    "relationship": "stop-from-happening",
+    "domain": "language",
+    "words": [
+      "thwart",
+      "foil",
+      "stymie"
+    ],
+    "answer": "frustrate",
+    "distractors": [
+      "postpone",
+      "oppose",
+      "criticise",
+      "hinder"
+    ],
+    "explanation": "All mean to prevent a plan from succeeding, like frustrate. Hinder only slows it and oppose may not succeed."
+  },
+  {
+    "id": "vc101-85",
+    "subtest": "VC",
+    "difficulty": 2,
+    "relationship": "summon-or-gather-people",
+    "domain": "language",
+    "words": [
+      "muster",
+      "rally",
+      "marshal"
+    ],
+    "answer": "mobilise",
+    "distractors": [
+      "dismiss",
+      "address",
+      "follow",
+      "count"
+    ],
+    "explanation": "All mean to bring people together ready for action, like mobilise. Addressing speaks to people already there and counting only numbers them."
+  },
+  {
+    "id": "vc101-86",
+    "subtest": "VC",
+    "difficulty": 1,
+    "relationship": "hit-lightly",
+    "domain": "language",
+    "words": [
+      "tap",
+      "pat",
+      "dab"
+    ],
+    "answer": "flick",
+    "distractors": [
+      "thump",
+      "wallop",
+      "kick",
+      "squeeze"
+    ],
+    "explanation": "All are brief, light touches or strikes, like flick. Thump and wallop are heavy and a squeeze is not a strike."
+  },
+  {
+    "id": "vc101-87",
+    "subtest": "VC",
+    "difficulty": 2,
+    "relationship": "turn-on-an-axis",
+    "domain": "language",
+    "words": [
+      "pivot",
+      "swivel",
+      "rotate"
+    ],
+    "answer": "twirl",
+    "distractors": [
+      "swerve",
+      "sway",
+      "veer",
+      "tilt"
+    ],
+    "explanation": "All mean to turn round on an axis or point, as does twirl. Swerve and veer change direction of travel, and sway and tilt do not go round."
+  },
+  {
+    "id": "vc101-88",
+    "subtest": "VC",
+    "difficulty": 3,
+    "relationship": "follow-and-watch",
+    "domain": "language",
+    "words": [
+      "monitor",
+      "track",
+      "shadow"
+    ],
+    "answer": "trail",
+    "distractors": [
+      "glimpse",
+      "spot",
+      "overlook",
+      "lead"
+    ],
+    "explanation": "These mean to follow or keep watch on something continuously, as trail does. Spotting and glimpsing happen in a moment, and leading goes in front."
+  },
+  {
+    "id": "vc101-89",
+    "subtest": "VC",
+    "difficulty": 1,
+    "relationship": "speak-very-quietly",
+    "domain": "language",
+    "words": [
+      "whisper",
+      "murmur",
+      "mumble"
+    ],
+    "answer": "mutter",
+    "distractors": [
+      "bellow",
+      "declare",
+      "chatter",
+      "holler"
+    ],
+    "explanation": "These are ways of speaking in a low voice, like mutter. Chatter is quick talk but not necessarily quiet."
+  },
+  {
+    "id": "vc101-90",
+    "subtest": "VC",
+    "difficulty": 2,
+    "relationship": "move-unsteadily",
+    "domain": "language",
+    "words": [
+      "stagger",
+      "totter",
+      "reel"
+    ],
+    "answer": "lurch",
+    "distractors": [
+      "stride",
+      "crawl",
+      "stoop",
+      "pivot"
+    ],
+    "explanation": "Each means to move as if about to lose balance, like lurch. Crawling and stooping are low movements but not unsteady ones."
+  }
 ]

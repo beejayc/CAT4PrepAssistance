@@ -6,9 +6,9 @@ const sitting = (id: number, mock: number, more: Partial<Sitting> = {}): Sitting
 });
 
 describe('mock list', () => {
-  it('offers five mocks, spread over weeks 1, 3, 5, 7 and 8', () => {
+  it('offers ten mocks, spread over weeks 1 to 10', () => {
     const list = mockList([], []);
-    expect(list.map((m) => [m.mock, m.week, m.state])).toEqual([1, 2, 3, 4, 5].map((n, i) => [n, [1, 3, 5, 7, 8][i], 'new']));
+    expect(list.map((m) => [m.mock, m.week, m.state])).toEqual([1, 2, 3, 4, 5, 6, 7, 8, 9, 10].map((n) => [n, n, 'new']));
   });
 
   it('marks a begun mock as unfinished and a finished one as done, with every sitting', () => {
@@ -19,7 +19,7 @@ describe('mock list', () => {
       { ...sitting(4, 3), type: 'practice' as const, mock: null },
     ];
     const list = mockList(attempts, [1, 2]);
-    expect(list.map((m) => m.state)).toEqual(['done', 'unfinished', 'new', 'new', 'new']);
+    expect(list.map((m) => m.state)).toEqual(['done', 'unfinished', 'new', 'new', 'new', 'new', 'new', 'new', 'new', 'new']);
     expect(list[0]!.sittings.map((x) => x.id)).toEqual([1, 2]);
     expect(list[1]!.unfinished).toBe(3);
   });

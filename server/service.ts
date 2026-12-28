@@ -1,7 +1,7 @@
 import { randomInt } from 'node:crypto';
 import { mkdirSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
-import { ALLOW_BACK_WITHIN_SUBTEST, EXAM, MOCK_COUNT, SUBTEST_CODES, getSubtest, type SubtestCode } from '../shared/exam';
+import { ALLOW_BACK_WITHIN_SUBTEST, EXAM, MOCK_COUNT, PRACTICE_PER_SUBTEST, SUBTEST_CODES, getSubtest, type SubtestCode } from '../shared/exam';
 import { createRandom } from '../shared/random';
 import type { Question } from '../shared/types';
 import { planToday, type Marked } from './daily';
@@ -41,7 +41,7 @@ interface Response {
 }
 
 const CODE_LETTERS = 'ABCDEFGHJKLMNPQRSTUVWXYZ23456789';
-const MAX_COUNT = { practice: 250, worksheet: 100 };
+const MAX_COUNT = { practice: PRACTICE_PER_SUBTEST, worksheet: 100 };
 
 const isSubtest = (v: unknown): v is SubtestCode => (SUBTEST_CODES as readonly unknown[]).includes(v);
 const isLevel = (v: unknown): v is 1 | 2 | 3 | 'mixed' => v === 1 || v === 2 || v === 3 || v === 'mixed';

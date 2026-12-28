@@ -1,1802 +1,1781 @@
 [
- {
-  "id": "va102-01",
-  "subtest": "VA",
-  "difficulty": 1,
-  "relationship": "degree-intensity",
-  "domain": "language",
-  "words": [
-   "warm",
-   "sweltering",
-   "cool"
-  ],
-  "answer": "frigid",
-  "distractors": [
-   "tepid",
-   "breezy",
-   "shade",
-   "refresh"
-  ],
-  "explanation": "Sweltering is an extreme form of warm; frigid is an extreme form of cool."
- },
- {
-  "id": "va102-02",
-  "subtest": "VA",
-  "difficulty": 2,
-  "relationship": "manner-of-action",
-  "domain": "language",
-  "words": [
-   "saunter",
-   "walk",
-   "guzzle"
-  ],
-  "answer": "drink",
-  "distractors": [
-   "thirst",
-   "chew",
-   "bottle",
-   "pour"
-  ],
-  "explanation": "To saunter is to walk in a leisurely way; to guzzle is to drink in a greedy way."
- },
- {
-  "id": "va102-03",
-  "subtest": "VA",
-  "difficulty": 3,
-  "relationship": "verb-effect",
-  "domain": "language",
-  "words": [
-   "alleviate",
-   "pain",
-   "allay"
-  ],
-  "answer": "suspicion",
-  "distractors": [
-   "proof",
-   "detective",
-   "accuse",
-   "clue"
-  ],
-  "explanation": "To alleviate is to lessen pain; to allay is to lessen suspicion."
- },
- {
-  "id": "va102-04",
-  "subtest": "VA",
-  "difficulty": 2,
-  "relationship": "degree-intensity",
-  "domain": "language",
-  "words": [
-   "dislike",
-   "abhor",
-   "admire"
-  ],
-  "answer": "revere",
-  "distractors": [
-   "envy",
-   "praise",
-   "imitate",
-   "respect"
-  ],
-  "explanation": "To abhor is to dislike intensely; to revere is to admire intensely."
- },
- {
-  "id": "va102-05",
-  "subtest": "VA",
-  "difficulty": 1,
-  "relationship": "manner-of-action",
-  "domain": "language",
-  "words": [
-   "whisper",
-   "speak",
-   "tiptoe"
-  ],
-  "answer": "walk",
-  "distractors": [
-   "toe",
-   "silent",
-   "kneel",
-   "ballet"
-  ],
-  "explanation": "To whisper is to speak very quietly; to tiptoe is to walk very quietly."
- },
- {
-  "id": "va102-06",
-  "subtest": "VA",
-  "difficulty": 2,
-  "relationship": "verb-effect",
-  "domain": "language",
-  "words": [
-   "commence",
-   "begin",
-   "terminate"
-  ],
-  "answer": "end",
-  "distractors": [
-   "pause",
-   "station",
-   "delay",
-   "dismiss"
-  ],
-  "explanation": "To commence means to begin; to terminate means to end."
- },
- {
-  "id": "va102-07",
-  "subtest": "VA",
-  "difficulty": 2,
-  "relationship": "degree-intensity",
-  "domain": "language",
-  "words": [
-   "damp",
-   "sodden",
-   "hungry"
-  ],
-  "answer": "ravenous",
-  "distractors": [
-   "peckish",
-   "famine",
-   "meal",
-   "appetite"
-  ],
-  "explanation": "Sodden means extremely damp; ravenous means extremely hungry."
- },
- {
-  "id": "va102-08",
-  "subtest": "VA",
-  "difficulty": 2,
-  "relationship": "manner-of-action",
-  "domain": "language",
-  "words": [
-   "scrawl",
-   "write",
-   "mumble"
-  ],
-  "answer": "speak",
-  "distractors": [
-   "mouth",
-   "chew",
-   "shy",
-   "hear"
-  ],
-  "explanation": "To scrawl is to write unclearly; to mumble is to speak unclearly."
- },
- {
-  "id": "va102-09",
-  "subtest": "VA",
-  "difficulty": 3,
-  "relationship": "verb-effect",
-  "domain": "language",
-  "words": [
-   "galvanise",
-   "action",
-   "kindle"
-  ],
-  "answer": "flame",
-  "distractors": [
-   "ash",
-   "extinguisher",
-   "smoke",
-   "bucket"
-  ],
-  "explanation": "To galvanise is to spur something into action; to kindle is to start a flame."
- },
- {
-  "id": "va102-10",
-  "subtest": "VA",
-  "difficulty": 1,
-  "relationship": "degree-intensity",
-  "domain": "language",
-  "words": [
-   "big",
-   "colossal",
-   "small"
-  ],
-  "answer": "minuscule",
-  "distractors": [
-   "modest",
-   "shrink",
-   "narrow",
-   "fraction"
-  ],
-  "explanation": "Colossal means extremely big; minuscule means extremely small."
- },
- {
-  "id": "va102-11",
-  "subtest": "VA",
-  "difficulty": 2,
-  "relationship": "manner-of-action",
-  "domain": "language",
-  "words": [
-   "trudge",
-   "walk",
-   "gobble"
-  ],
-  "answer": "eat",
-  "distractors": [
-   "turkey",
-   "food",
-   "digest",
-   "taste"
-  ],
-  "explanation": "To trudge is to walk heavily and wearily; to gobble is a hurried, greedy way to eat."
- },
- {
-  "id": "va102-12",
-  "subtest": "VA",
-  "difficulty": 2,
-  "relationship": "degree-intensity",
-  "domain": "language",
-  "words": [
-   "tired",
-   "exhausted",
-   "surprised"
-  ],
-  "answer": "astounded",
-  "distractors": [
-   "curious",
-   "startle",
-   "expecting",
-   "amusement"
-  ],
-  "explanation": "Exhausted means extremely tired; astounded means extremely surprised."
- },
- {
-  "id": "va102-13",
-  "subtest": "VA",
-  "difficulty": 3,
-  "relationship": "verb-effect",
-  "domain": "language",
-  "words": [
-   "expedite",
-   "speed",
-   "augment"
-  ],
-  "answer": "size",
-  "distractors": [
-   "colour",
-   "age",
-   "origin",
-   "name"
-  ],
-  "explanation": "To expedite something increases its speed; to augment something increases its size."
- },
- {
-  "id": "va102-14",
-  "subtest": "VA",
-  "difficulty": 1,
-  "relationship": "verb-effect",
-  "domain": "language",
-  "words": [
-   "shorten",
-   "length",
-   "lower"
-  ],
-  "answer": "height",
-  "distractors": [
-   "floor",
-   "ceiling",
-   "weight",
-   "ladder"
-  ],
-  "explanation": "Shortening something reduces its length; lowering something reduces its height."
- },
- {
-  "id": "va102-15",
-  "subtest": "VA",
-  "difficulty": 2,
-  "relationship": "degree-intensity",
-  "domain": "language",
-  "words": [
-   "breeze",
-   "gale",
-   "drizzle"
-  ],
-  "answer": "downpour",
-  "distractors": [
-   "mist",
-   "cloud",
-   "puddle",
-   "umbrella"
-  ],
-  "explanation": "A gale is a far stronger breeze; a downpour is far heavier rain than drizzle."
- },
- {
-  "id": "va102-16",
-  "subtest": "VA",
-  "difficulty": 1,
-  "relationship": "manner-of-action",
-  "domain": "language",
-  "words": [
-   "stroll",
-   "amble",
-   "sprint"
-  ],
-  "answer": "dash",
-  "distractors": [
-   "jog",
-   "athlete",
-   "finish",
-   "track"
-  ],
-  "explanation": "Stroll and amble both mean to walk slowly; sprint and dash both mean to run very fast."
- },
- {
-  "id": "va102-17",
-  "subtest": "VA",
-  "difficulty": 3,
-  "relationship": "verb-effect",
-  "domain": "language",
-  "words": [
-   "inaugurate",
-   "presidency",
-   "launch"
-  ],
-  "answer": "ship",
-  "distractors": [
-   "harbour",
-   "anchor",
-   "captain",
-   "voyage"
-  ],
-  "explanation": "To inaugurate is to formally begin a presidency; to launch is to set a new ship on its working life."
- },
- {
-  "id": "va102-18",
-  "subtest": "VA",
-  "difficulty": 2,
-  "relationship": "degree-intensity",
-  "domain": "language",
-  "words": [
-   "concern",
-   "dread",
-   "pleasure"
-  ],
-  "answer": "rapture",
-  "distractors": [
-   "comfort",
-   "smile",
-   "pastime",
-   "contentment"
-  ],
-  "explanation": "Dread is a far stronger form of concern; rapture is a far stronger form of pleasure."
- },
- {
-  "id": "va102-19",
-  "subtest": "VA",
-  "difficulty": 2,
-  "relationship": "manner-of-action",
-  "domain": "language",
-  "words": [
-   "scrutinise",
-   "look",
-   "ponder"
-  ],
-  "answer": "think",
-  "distractors": [
-   "decide",
-   "brain",
-   "pond",
-   "answer"
-  ],
-  "explanation": "To scrutinise is to look very carefully; to ponder is to think very carefully."
- },
- {
-  "id": "va102-20",
-  "subtest": "VA",
-  "difficulty": 2,
-  "relationship": "verb-effect",
-  "domain": "language",
-  "words": [
-   "sharpen",
-   "keenness",
-   "polish"
-  ],
-  "answer": "lustre",
-  "distractors": [
-   "cloth",
-   "wax",
-   "dullness",
-   "brush"
-  ],
-  "explanation": "Sharpening increases a blade's keenness; polishing increases a surface's lustre."
- },
- {
-  "id": "va102-21",
-  "subtest": "VA",
-  "difficulty": 2,
-  "relationship": "degree-intensity",
-  "domain": "language",
-  "words": [
-   "thrifty",
-   "miserly",
-   "confident"
-  ],
-  "answer": "arrogant",
-  "distractors": [
-   "timid",
-   "modest",
-   "hopeful",
-   "brave"
-  ],
-  "explanation": "Miserly is thrift taken to an excess; arrogant is confidence taken to an excess."
- },
- {
-  "id": "va102-22",
-  "subtest": "VA",
-  "difficulty": 3,
-  "relationship": "verb-effect",
-  "domain": "language",
-  "words": [
-   "quell",
-   "riot",
-   "quench"
-  ],
-  "answer": "thirst",
-  "distractors": [
-   "water",
-   "drink",
-   "drought",
-   "glass"
-  ],
-  "explanation": "To quell is to put an end to a riot; to quench is to put an end to thirst."
- },
- {
-  "id": "va102-23",
-  "subtest": "VA",
-  "difficulty": 1,
-  "relationship": "manner-of-action",
-  "domain": "language",
-  "words": [
-   "bellow",
-   "shout",
-   "sob"
-  ],
-  "answer": "cry",
-  "distractors": [
-   "tear",
-   "sorrow",
-   "sigh",
-   "comfort"
-  ],
-  "explanation": "To bellow is to shout in a deep, roaring way; to sob is to cry with noisy gasps."
- },
- {
-  "id": "va102-24",
-  "subtest": "VA",
-  "difficulty": 1,
-  "relationship": "degree-intensity",
-  "domain": "language",
-  "words": [
-   "like",
-   "adore",
-   "request"
-  ],
-  "answer": "implore",
-  "distractors": [
-   "refuse",
-   "reply",
-   "offer",
-   "question"
-  ],
-  "explanation": "To adore is to like very strongly; to implore is to request very earnestly."
- },
- {
-  "id": "va102-25",
-  "subtest": "VA",
-  "difficulty": 2,
-  "relationship": "verb-effect",
-  "domain": "language",
-  "words": [
-   "dilute",
-   "concentration",
-   "muffle"
-  ],
-  "answer": "volume",
-  "distractors": [
-   "drum",
-   "ear",
-   "blanket",
-   "speaker"
-  ],
-  "explanation": "To dilute is to reduce concentration; to muffle is to reduce volume."
- },
- {
-  "id": "va102-26",
-  "subtest": "VA",
-  "difficulty": 1,
-  "relationship": "degree-intensity",
-  "domain": "language",
-  "words": [
-   "glad",
-   "elated",
-   "angry"
-  ],
-  "answer": "incensed",
-  "distractors": [
-   "irritable",
-   "quarrel",
-   "calm",
-   "sulky"
-  ],
-  "explanation": "Elated means extremely glad; incensed means extremely angry."
- },
- {
-  "id": "va102-27",
-  "subtest": "VA",
-  "difficulty": 3,
-  "relationship": "manner-of-action",
-  "domain": "language",
-  "words": [
-   "pilfer",
-   "steal",
-   "dabble"
-  ],
-  "answer": "participate",
-  "distractors": [
-   "splash",
-   "master",
-   "abandon",
-   "observe"
-  ],
-  "explanation": "To pilfer is to steal in a small way; to dabble is to participate in a slight, casual way."
- },
- {
-  "id": "va102-28",
-  "subtest": "VA",
-  "difficulty": 2,
-  "relationship": "degree-intensity",
-  "domain": "language",
-  "words": [
-   "unusual",
-   "bizarre",
-   "bad"
-  ],
-  "answer": "atrocious",
-  "distractors": [
-   "mediocre",
-   "naughty",
-   "fault",
-   "improve"
-  ],
-  "explanation": "Bizarre means extremely unusual; atrocious means extremely bad."
- },
- {
-  "id": "va102-29",
-  "subtest": "VA",
-  "difficulty": 2,
-  "relationship": "verb-effect",
-  "domain": "language",
-  "words": [
-   "accelerate",
-   "speed",
-   "amplify"
-  ],
-  "answer": "sound",
-  "distractors": [
-   "silence",
-   "ear",
-   "microphone",
-   "echo"
-  ],
-  "explanation": "To accelerate is to increase speed; to amplify is to increase sound."
- },
- {
-  "id": "va102-30",
-  "subtest": "VA",
-  "difficulty": 1,
-  "relationship": "manner-of-action",
-  "domain": "language",
-  "words": [
-   "gallop",
-   "run",
-   "soar"
-  ],
-  "answer": "fly",
-  "distractors": [
-   "wing",
-   "bird",
-   "sky",
-   "perch"
-  ],
-  "explanation": "To gallop is to run very fast and freely; to soar is to fly high and freely."
- },
- {
-  "id": "va102-31",
-  "subtest": "VA",
-  "difficulty": 3,
-  "relationship": "degree-intensity",
-  "domain": "language",
-  "words": [
-   "frugal",
-   "parsimonious",
-   "cautious"
-  ],
-  "answer": "timorous",
-  "distractors": [
-   "reckless",
-   "careful",
-   "prudent",
-   "alert"
-  ],
-  "explanation": "Parsimonious is an excessive form of frugal; timorous is an excessive, fearful form of cautious."
- },
- {
-  "id": "va102-32",
-  "subtest": "VA",
-  "difficulty": 2,
-  "relationship": "verb-effect",
-  "domain": "language",
-  "words": [
-   "embark",
-   "journey",
-   "broach"
-  ],
-  "answer": "subject",
-  "distractors": [
-   "teacher",
-   "answer",
-   "textbook",
-   "examination"
-  ],
-  "explanation": "To embark on is to begin a journey; to broach is to begin discussion of a subject."
- },
- {
-  "id": "va102-33",
-  "subtest": "VA",
-  "difficulty": 2,
-  "relationship": "manner-of-action",
-  "domain": "language",
-  "words": [
-   "squander",
-   "spend",
-   "flaunt"
-  ],
-  "answer": "display",
-  "distractors": [
-   "hide",
-   "conceal",
-   "admire",
-   "own"
-  ],
-  "explanation": "To squander is to spend wastefully; to flaunt is to display showily."
- },
- {
-  "id": "va102-34",
-  "subtest": "VA",
-  "difficulty": 1,
-  "relationship": "degree-intensity",
-  "domain": "language",
-  "words": [
-   "hot",
-   "scalding",
-   "cold"
-  ],
-  "answer": "freezing",
-  "distractors": [
-   "chilly",
-   "winter",
-   "lukewarm",
-   "shiver"
-  ],
-  "explanation": "Scalding is hot enough to hurt; freezing is cold to an extreme."
- },
- {
-  "id": "va102-35",
-  "subtest": "VA",
-  "difficulty": 3,
-  "relationship": "verb-effect",
-  "domain": "language",
-  "words": [
-   "curtail",
-   "duration",
-   "abate"
-  ],
-  "answer": "intensity",
-  "distractors": [
-   "location",
-   "colour",
-   "origin",
-   "shape"
-  ],
-  "explanation": "To curtail is to cut down duration; to abate is to lessen in intensity."
- },
- {
-  "id": "va102-36",
-  "subtest": "VA",
-  "difficulty": 2,
-  "relationship": "degree-intensity",
-  "domain": "language",
-  "words": [
-   "scare",
-   "terrify",
-   "interest"
-  ],
-  "answer": "enthral",
-  "distractors": [
-   "bore",
-   "inform",
-   "notice",
-   "study"
-  ],
-  "explanation": "To terrify is to scare intensely; to enthral is to interest intensely."
- },
- {
-  "id": "va102-37",
-  "subtest": "VA",
-  "difficulty": 1,
-  "relationship": "manner-of-action",
-  "domain": "language",
-  "words": [
-   "nibble",
-   "eat",
-   "sip"
-  ],
-  "answer": "drink",
-  "distractors": [
-   "cup",
-   "pour",
-   "thirst",
-   "lip"
-  ],
-  "explanation": "To nibble is to eat in small bites; to sip is to drink in small mouthfuls."
- },
- {
-  "id": "va102-38",
-  "subtest": "VA",
-  "difficulty": 1,
-  "relationship": "verb-effect",
-  "domain": "language",
-  "words": [
-   "prune",
-   "shrub",
-   "trim"
-  ],
-  "answer": "hedge",
-  "distractors": [
-   "scissors",
-   "garden",
-   "neat",
-   "gardener"
-  ],
-  "explanation": "Pruning cuts back a shrub; trimming cuts back a hedge."
- },
- {
-  "id": "va102-39",
-  "subtest": "VA",
-  "difficulty": 3,
-  "relationship": "degree-intensity",
-  "domain": "language",
-  "words": [
-   "keen",
-   "obsessed",
-   "careful"
-  ],
-  "answer": "fastidious",
-  "distractors": [
-   "careless",
-   "anxious",
-   "gentle",
-   "slow"
-  ],
-  "explanation": "To be obsessed is to be keen to an excessive degree; to be fastidious is to be careful to an excessive degree."
- },
- {
-  "id": "va102-40",
-  "subtest": "VA",
-  "difficulty": 2,
-  "relationship": "manner-of-action",
-  "domain": "language",
-  "words": [
-   "plod",
-   "walk",
-   "drone"
-  ],
-  "answer": "speak",
-  "distractors": [
-   "bee",
-   "listen",
-   "aircraft",
-   "sleep"
-  ],
-  "explanation": "To plod is to walk in a slow, dull way; to drone is to speak in a dull, unchanging way."
- },
- {
-  "id": "va102-41",
-  "subtest": "VA",
-  "difficulty": 1,
-  "relationship": "verb-effect",
-  "domain": "language",
-  "words": [
-   "bolster",
-   "support",
-   "hinder"
-  ],
-  "answer": "obstruct",
-  "distractors": [
-   "assist",
-   "encourage",
-   "permit",
-   "hurry"
-  ],
-  "explanation": "To bolster something is to support it; to hinder something is to obstruct it."
- },
- {
-  "id": "va102-42",
-  "subtest": "VA",
-  "difficulty": 2,
-  "relationship": "degree-intensity",
-  "domain": "language",
-  "words": [
-   "tremor",
-   "earthquake",
-   "squall"
-  ],
-  "answer": "tempest",
-  "distractors": [
-   "breeze",
-   "thunder",
-   "sailor",
-   "forecast"
-  ],
-  "explanation": "A tremor is a much milder earthquake; a squall is a short burst, much milder than a tempest."
- },
- {
-  "id": "va102-43",
-  "subtest": "VA",
-  "difficulty": 3,
-  "relationship": "verb-effect",
-  "domain": "language",
-  "words": [
-   "ameliorate",
-   "condition",
-   "embellish"
-  ],
-  "answer": "story",
-  "distractors": [
-   "author",
-   "library",
-   "reader",
-   "bookmark"
-  ],
-  "explanation": "To ameliorate is to improve a condition; to embellish is to add details to a story to make it more attractive."
- },
- {
-  "id": "va102-44",
-  "subtest": "VA",
-  "difficulty": 2,
-  "relationship": "manner-of-action",
-  "domain": "language",
-  "words": [
-   "meander",
-   "flow",
-   "flicker"
-  ],
-  "answer": "shine",
-  "distractors": [
-   "candle",
-   "flame",
-   "wick",
-   "wax"
-  ],
-  "explanation": "To meander is to flow in a winding, irregular way; to flicker is to shine in an unsteady way."
- },
- {
-  "id": "va102-45",
-  "subtest": "VA",
-  "difficulty": 1,
-  "relationship": "degree-intensity",
-  "domain": "language",
-  "words": [
-   "pretty",
-   "gorgeous",
-   "clever"
-  ],
-  "answer": "brilliant",
-  "distractors": [
-   "foolish",
-   "studious",
-   "sensible",
-   "school"
-  ],
-  "explanation": "Gorgeous means extremely pretty; brilliant means extremely clever."
- },
- {
-  "id": "va102-46",
-  "subtest": "VA",
-  "difficulty": 2,
-  "relationship": "verb-effect",
-  "domain": "language",
-  "words": [
-   "adjourn",
-   "meeting",
-   "suspend"
-  ],
-  "answer": "service",
-  "distractors": [
-   "passenger",
-   "engineer",
-   "timetable",
-   "ticket"
-  ],
-  "explanation": "To adjourn is to halt a meeting for a time; to suspend can be to halt a service for a time."
- },
- {
-  "id": "va102-47",
-  "subtest": "VA",
-  "difficulty": 2,
-  "relationship": "manner-of-action",
-  "domain": "language",
-  "words": [
-   "stride",
-   "walk",
-   "gaze"
-  ],
-  "answer": "look",
-  "distractors": [
-   "leg",
-   "glass",
-   "eye",
-   "sleep"
-  ],
-  "explanation": "To stride is to walk with long, firm steps; to gaze is to look long and steadily."
- },
- {
-  "id": "va102-48",
-  "subtest": "VA",
-  "difficulty": 1,
-  "relationship": "verb-effect",
-  "domain": "language",
-  "words": [
-   "freeze",
-   "solid",
-   "boil"
-  ],
-  "answer": "vapour",
-  "distractors": [
-   "kettle",
-   "heat",
-   "pan",
-   "liquid"
-  ],
-  "explanation": "Freezing turns a liquid into a solid; boiling turns it into vapour."
- },
- {
-  "id": "va102-49",
-  "subtest": "VA",
-  "difficulty": 2,
-  "relationship": "degree-intensity",
-  "domain": "language",
-  "words": [
-   "criticise",
-   "lambast",
-   "praise"
-  ],
-  "answer": "extol",
-  "distractors": [
-   "thank",
-   "blame",
-   "approve",
-   "reward"
-  ],
-  "explanation": "To lambast is to criticise very harshly; to extol is to praise very highly."
- },
- {
-  "id": "va102-50",
-  "subtest": "VA",
-  "difficulty": 3,
-  "relationship": "manner-of-action",
-  "domain": "language",
-  "words": [
-   "enunciate",
-   "pronounce",
-   "ransack"
-  ],
-  "answer": "search",
-  "distractors": [
-   "tidy",
-   "hide",
-   "find",
-   "lose"
-  ],
-  "explanation": "To enunciate is to pronounce carefully and clearly; to ransack is to search roughly and messily."
- },
- {
-  "id": "va102-51",
-  "subtest": "VA",
-  "difficulty": 2,
-  "relationship": "verb-effect",
-  "domain": "language",
-  "words": [
-   "deplete",
-   "supply",
-   "erode"
-  ],
-  "answer": "cliff",
-  "distractors": [
-   "sea",
-   "wave",
-   "sand",
-   "harbour"
-  ],
-  "explanation": "To deplete is to wear down a supply; to erode is to wear away something such as a cliff."
- },
- {
-  "id": "va102-52",
-  "subtest": "VA",
-  "difficulty": 1,
-  "relationship": "degree-intensity",
-  "domain": "language",
-  "words": [
-   "dirty",
-   "filthy",
-   "wet"
-  ],
-  "answer": "drenched",
-  "distractors": [
-   "dry",
-   "moist",
-   "towel",
-   "water"
-  ],
-  "explanation": "Filthy means very dirty; drenched means very wet."
- },
- {
-  "id": "va102-53",
-  "subtest": "VA",
-  "difficulty": 2,
-  "relationship": "manner-of-action",
-  "domain": "language",
-  "words": [
-   "guffaw",
-   "laugh",
-   "wail"
-  ],
-  "answer": "cry",
-  "distractors": [
-   "joke",
-   "whimper",
-   "grief",
-   "tear"
-  ],
-  "explanation": "To guffaw is to laugh loudly; to wail is to cry loudly."
- },
- {
-  "id": "va102-54",
-  "subtest": "VA",
-  "difficulty": 3,
-  "relationship": "verb-effect",
-  "domain": "language",
-  "words": [
-   "instigate",
-   "rebellion",
-   "precipitate"
-  ],
-  "answer": "crisis",
-  "distractors": [
-   "solution",
-   "calm",
-   "remedy",
-   "truce"
-  ],
-  "explanation": "To instigate is to set off a rebellion; to precipitate is to bring on a crisis suddenly."
- },
- {
-  "id": "va102-55",
-  "subtest": "VA",
-  "difficulty": 1,
-  "relationship": "degree-intensity",
-  "domain": "language",
-  "words": [
-   "sad",
-   "despondent",
-   "happy"
-  ],
-  "answer": "jubilant",
-  "distractors": [
-   "content",
-   "cheer",
-   "sorrowful",
-   "laughter"
-  ],
-  "explanation": "Despondent is a deeper form of sad; jubilant is a stronger form of happy."
- },
- {
-  "id": "va102-56",
-  "subtest": "VA",
-  "difficulty": 1,
-  "relationship": "manner-of-action",
-  "domain": "language",
-  "words": [
-   "hurl",
-   "throw",
-   "slam"
-  ],
-  "answer": "close",
-  "distractors": [
-   "open",
-   "knock",
-   "door",
-   "hinge"
-  ],
-  "explanation": "To hurl is to throw with great force; to slam is to close with great force."
- },
- {
-  "id": "va102-57",
-  "subtest": "VA",
-  "difficulty": 2,
-  "relationship": "verb-effect",
-  "domain": "language",
-  "words": [
-   "soothe",
-   "irritation",
-   "dispel"
-  ],
-  "answer": "doubt",
-  "distractors": [
-   "certainty",
-   "fact",
-   "question",
-   "proof"
-  ],
-  "explanation": "To soothe takes away irritation; to dispel drives away doubt."
- },
- {
-  "id": "va102-58",
-  "subtest": "VA",
-  "difficulty": 3,
-  "relationship": "manner-of-action",
-  "domain": "language",
-  "words": [
-   "peruse",
-   "read",
-   "savour"
-  ],
-  "answer": "taste",
-  "distractors": [
-   "flavour",
-   "cook",
-   "swallow",
-   "spice"
-  ],
-  "explanation": "To peruse is to read with care; to savour is to taste slowly with full attention."
- },
- {
-  "id": "va102-59",
-  "subtest": "VA",
-  "difficulty": 1,
-  "relationship": "verb-effect",
-  "domain": "language",
-  "words": [
-   "weaken",
-   "strength",
-   "blunt"
-  ],
-  "answer": "sharpness",
-  "distractors": [
-   "knife",
-   "pencil",
-   "metal",
-   "stone"
-  ],
-  "explanation": "To weaken is to reduce strength; to blunt is to reduce sharpness."
- },
- {
-  "id": "va102-60",
-  "subtest": "VA",
-  "difficulty": 2,
-  "relationship": "degree-intensity",
-  "domain": "language",
-  "words": [
-   "hill",
-   "mountain",
-   "pond"
-  ],
-  "answer": "lake",
-  "distractors": [
-   "duck",
-   "river",
-   "fish",
-   "puddle"
-  ],
-  "explanation": "A mountain is a much larger hill; a lake is a much larger pond."
- },
- {
-  "id": "va102-61",
-  "subtest": "VA",
-  "difficulty": 2,
-  "relationship": "manner-of-action",
-  "domain": "language",
-  "words": [
-   "wade",
-   "walk",
-   "clamber"
-  ],
-  "answer": "climb",
-  "distractors": [
-   "ladder",
-   "fall",
-   "summit",
-   "rope"
-  ],
-  "explanation": "To wade is to walk with effort through water; to clamber is to climb awkwardly using hands and feet."
- },
- {
-  "id": "va102-62",
-  "subtest": "VA",
-  "difficulty": 3,
-  "relationship": "verb-effect",
-  "domain": "language",
-  "words": [
-   "stymie",
-   "progress",
-   "stifle"
-  ],
-  "answer": "yawn",
-  "distractors": [
-   "sleep",
-   "boredom",
-   "mouth",
-   "tiredness"
-  ],
-  "explanation": "To stymie is to stop progress; to stifle is to stop a yawn."
- },
- {
-  "id": "va102-63",
-  "subtest": "VA",
-  "difficulty": 1,
-  "relationship": "degree-intensity",
-  "domain": "language",
-  "words": [
-   "fire",
-   "inferno",
-   "flood"
-  ],
-  "answer": "deluge",
-  "distractors": [
-   "river",
-   "dam",
-   "mop",
-   "bank"
-  ],
-  "explanation": "An inferno is a huge, fierce fire; a deluge is a huge, violent flood."
- },
- {
-  "id": "va102-64",
-  "subtest": "VA",
-  "difficulty": 2,
-  "relationship": "verb-effect",
-  "domain": "language",
-  "words": [
-   "enrich",
-   "soil",
-   "fortify"
-  ],
-  "answer": "wall",
-  "distractors": [
-   "brick",
-   "mortar",
-   "ladder",
-   "paint"
-  ],
-  "explanation": "To enrich is to make soil more fertile; to fortify is to make a wall stronger."
- },
- {
-  "id": "va102-65",
-  "subtest": "VA",
-  "difficulty": 2,
-  "relationship": "manner-of-action",
-  "domain": "language",
-  "words": [
-   "prattle",
-   "talk",
-   "doodle"
-  ],
-  "answer": "draw",
-  "distractors": [
-   "pencil",
-   "paper",
-   "artist",
-   "sculpt"
-  ],
-  "explanation": "To prattle is to talk idly; to doodle is to draw idly."
- },
- {
-  "id": "va102-66",
-  "subtest": "VA",
-  "difficulty": 3,
-  "relationship": "degree-intensity",
-  "domain": "language",
-  "words": [
-   "disapprove",
-   "condemn",
-   "doubt"
-  ],
-  "answer": "disbelieve",
-  "distractors": [
-   "wonder",
-   "suspect",
-   "question",
-   "trust"
-  ],
-  "explanation": "To condemn is to disapprove completely; to disbelieve is to doubt completely."
- },
- {
-  "id": "va102-67",
-  "subtest": "VA",
-  "difficulty": 1,
-  "relationship": "verb-effect",
-  "domain": "language",
-  "words": [
-   "open",
-   "close",
-   "arrive"
-  ],
-  "answer": "depart",
-  "distractors": [
-   "travel",
-   "reach",
-   "station",
-   "enter"
-  ],
-  "explanation": "Open is reversed by close; arrive is reversed by depart."
- },
- {
-  "id": "va102-68",
-  "subtest": "VA",
-  "difficulty": 2,
-  "relationship": "manner-of-action",
-  "domain": "language",
-  "words": [
-   "snigger",
-   "laugh",
-   "smirk"
-  ],
-  "answer": "smile",
-  "distractors": [
-   "frown",
-   "mouth",
-   "joke",
-   "wink"
-  ],
-  "explanation": "To snigger is to laugh in a sly, mocking way; to smirk is to smile in a smug, mocking way."
- },
- {
-  "id": "va102-69",
-  "subtest": "VA",
-  "difficulty": 3,
-  "relationship": "verb-effect",
-  "domain": "language",
-  "words": [
-   "convene",
-   "assembly",
-   "muster"
-  ],
-  "answer": "troops",
-  "distractors": [
-   "battle",
-   "weapon",
-   "barracks",
-   "uniform"
-  ],
-  "explanation": "To convene is to call together an assembly; to muster is to call together troops."
- },
- {
-  "id": "va102-70",
-  "subtest": "VA",
-  "difficulty": 1,
-  "relationship": "degree-intensity",
-  "domain": "language",
-  "words": [
-   "tasty",
-   "delectable",
-   "smelly"
-  ],
-  "answer": "putrid",
-  "distractors": [
-   "fragrant",
-   "nose",
-   "odour",
-   "stale"
-  ],
-  "explanation": "Delectable means extremely tasty; putrid means extremely foul-smelling."
- },
- {
-  "id": "va102-71",
-  "subtest": "VA",
-  "difficulty": 2,
-  "relationship": "degree-intensity",
-  "domain": "language",
-  "words": [
-   "steep",
-   "precipitous",
-   "loud"
-  ],
-  "answer": "deafening",
-  "distractors": [
-   "hushed",
-   "noise",
-   "hearing",
-   "shrill"
-  ],
-  "explanation": "Precipitous means extremely steep; deafening means extremely loud."
- },
- {
-  "id": "va102-72",
-  "subtest": "VA",
-  "difficulty": 3,
-  "relationship": "manner-of-action",
-  "domain": "language",
-  "words": [
-   "cajole",
-   "persuade",
-   "browbeat"
-  ],
-  "answer": "coerce",
-  "distractors": [
-   "soothe",
-   "frown",
-   "refuse",
-   "apologise"
-  ],
-  "explanation": "To cajole is to persuade by flattery; to browbeat is to coerce by bullying."
- },
- {
-  "id": "va102-73",
-  "subtest": "VA",
-  "difficulty": 3,
-  "relationship": "degree-intensity",
-  "domain": "language",
-  "words": [
-   "sparse",
-   "barren",
-   "scarce"
-  ],
-  "answer": "absent",
-  "distractors": [
-   "plentiful",
-   "rare",
-   "limited",
-   "costly"
-  ],
-  "explanation": "Barren has nothing where sparse has little; absent means not there at all, where scarce means there is little."
- },
- {
-  "id": "va102-74",
-  "subtest": "VA",
-  "difficulty": 2,
-  "relationship": "manner-of-action",
-  "domain": "language",
-  "words": [
-   "loiter",
-   "wait",
-   "rummage"
-  ],
-  "answer": "search",
-  "distractors": [
-   "drawer",
-   "find",
-   "tidy",
-   "lose"
-  ],
-  "explanation": "To loiter is to wait around aimlessly; to rummage is to search by turning things over untidily."
- },
- {
-  "id": "va102-75",
-  "subtest": "VA",
-  "difficulty": 1,
-  "relationship": "degree-intensity",
-  "domain": "language",
-  "words": [
-   "nip",
-   "bite",
-   "tap"
-  ],
-  "answer": "pound",
-  "distractors": [
-   "touch",
-   "finger",
-   "sink",
-   "noise"
-  ],
-  "explanation": "A nip is a gentle bite; to tap is a gentle version of to pound."
- },
- {
-  "id": "va102-76",
-  "subtest": "VA",
-  "difficulty": 3,
-  "relationship": "verb-effect",
-  "domain": "language",
-  "words": [
-   "foment",
-   "unrest",
-   "foster"
-  ],
-  "answer": "goodwill",
-  "distractors": [
-   "neglect",
-   "orphan",
-   "parent",
-   "home"
-  ],
-  "explanation": "To foment is to stir up unrest; to foster is to encourage the growth of goodwill."
- },
- {
-  "id": "va102-77",
-  "subtest": "VA",
-  "difficulty": 2,
-  "relationship": "manner-of-action",
-  "domain": "language",
-  "words": [
-   "hoard",
-   "collect",
-   "gorge"
-  ],
-  "answer": "eat",
-  "distractors": [
-   "cook",
-   "starve",
-   "throat",
-   "valley"
-  ],
-  "explanation": "To hoard is to collect greedily and keep; to gorge is to eat greedily."
- },
- {
-  "id": "va102-78",
-  "subtest": "VA",
-  "difficulty": 1,
-  "relationship": "degree-intensity",
-  "domain": "language",
-  "words": [
-   "tug",
-   "wrench",
-   "push"
-  ],
-  "answer": "shove",
-  "distractors": [
-   "pull",
-   "lean",
-   "door",
-   "carry"
-  ],
-  "explanation": "A wrench is a violent tug; a shove is a rough push."
- },
- {
-  "id": "va102-79",
-  "subtest": "VA",
-  "difficulty": 3,
-  "relationship": "manner-of-action",
-  "domain": "language",
-  "words": [
-   "wheedle",
-   "ask",
-   "harangue"
-  ],
-  "answer": "lecture",
-  "distractors": [
-   "listen",
-   "audience",
-   "answer",
-   "whisper"
-  ],
-  "explanation": "To wheedle is to ask in a coaxing way; to harangue is to lecture in an aggressive way."
- },
- {
-  "id": "va102-80",
-  "subtest": "VA",
-  "difficulty": 2,
-  "relationship": "verb-effect",
-  "domain": "language",
-  "words": [
-   "initiate",
-   "project",
-   "ignite"
-  ],
-  "answer": "fuel",
-  "distractors": [
-   "tank",
-   "smoke",
-   "spanner",
-   "extinguisher"
-  ],
-  "explanation": "To initiate a project sets it going; to ignite fuel sets it burning."
- },
- {
-  "id": "va102-81",
-  "subtest": "VA",
-  "difficulty": 1,
-  "relationship": "degree-intensity",
-  "domain": "language",
-  "words": [
-   "request",
-   "demand",
-   "suggest"
-  ],
-  "answer": "insist",
-  "distractors": [
-   "wonder",
-   "hesitate",
-   "reply",
-   "listen"
-  ],
-  "explanation": "To demand is to request forcefully; to insist is to suggest or state something forcefully."
- },
- {
-  "id": "va102-82",
-  "subtest": "VA",
-  "difficulty": 2,
-  "relationship": "verb-effect",
-  "domain": "language",
-  "words": [
-   "assuage",
-   "guilt",
-   "mollify"
-  ],
-  "answer": "anger",
-  "distractors": [
-   "apology",
-   "insult",
-   "fist",
-   "peace"
-  ],
-  "explanation": "To assuage guilt is to ease it; to mollify anger is to ease it."
- },
- {
-  "id": "va102-83",
-  "subtest": "VA",
-  "difficulty": 3,
-  "relationship": "degree-intensity",
-  "domain": "language",
-  "words": [
-   "uneasy",
-   "petrified",
-   "amused"
-  ],
-  "answer": "hysterical",
-  "distractors": [
-   "serious",
-   "bored",
-   "comedian",
-   "smirking"
-  ],
-  "explanation": "Petrified is an extreme, uncontrolled stage beyond uneasy; hysterical is an extreme, uncontrolled stage beyond amused."
- },
- {
-  "id": "va102-84",
-  "subtest": "VA",
-  "difficulty": 2,
-  "relationship": "manner-of-action",
-  "domain": "language",
-  "words": [
-   "stammer",
-   "speak",
-   "totter"
-  ],
-  "answer": "walk",
-  "distractors": [
-   "fall",
-   "tower",
-   "balance",
-   "infant"
-  ],
-  "explanation": "To stammer is to speak unsteadily; to totter is to walk unsteadily."
- },
- {
-  "id": "va102-85",
-  "subtest": "VA",
-  "difficulty": 1,
-  "relationship": "verb-effect",
-  "domain": "language",
-  "words": [
-   "extinguish",
-   "fire",
-   "disperse"
-  ],
-  "answer": "crowd",
-  "distractors": [
-   "police",
-   "stadium",
-   "cheer",
-   "gather"
-  ],
-  "explanation": "Extinguishing puts an end to a fire; dispersing puts an end to a crowd by breaking it up."
- },
- {
-  "id": "va102-86",
-  "subtest": "VA",
-  "difficulty": 3,
-  "relationship": "verb-effect",
-  "domain": "language",
-  "words": [
-   "abridge",
-   "novel",
-   "truncate"
-  ],
-  "answer": "cone",
-  "distractors": [
-   "sphere",
-   "circle",
-   "geometry",
-   "volume"
-  ],
-  "explanation": "To abridge a novel is to shorten it; to truncate a cone is to cut off its top and so shorten it."
- },
- {
-  "id": "va102-87",
-  "subtest": "VA",
-  "difficulty": 2,
-  "relationship": "degree-intensity",
-  "domain": "language",
-  "words": [
-   "shiver",
-   "convulse",
-   "weep"
-  ],
-  "answer": "bawl",
-  "distractors": [
-   "tissue",
-   "sorrow",
-   "frown",
-   "sniff"
-  ],
-  "explanation": "To convulse is to shake violently, far more than to shiver; to bawl is to weep violently and noisily."
- },
- {
-  "id": "va102-88",
-  "subtest": "VA",
-  "difficulty": 2,
-  "relationship": "manner-of-action",
-  "domain": "language",
-  "words": [
-   "sketch",
-   "draw",
-   "skim"
-  ],
-  "answer": "read",
-  "distractors": [
-   "stone",
-   "milk",
-   "write",
-   "surface"
-  ],
-  "explanation": "To sketch is to draw quickly without detail; to skim is to read quickly without detail."
- },
- {
-  "id": "va102-89",
-  "subtest": "VA",
-  "difficulty": 2,
-  "relationship": "verb-effect",
-  "domain": "language",
-  "words": [
-   "hamper",
-   "movement",
-   "deaden"
-  ],
-  "answer": "sensation",
-  "distractors": [
-   "bandage",
-   "injury",
-   "doctor",
-   "needle"
-  ],
-  "explanation": "To hamper movement is to reduce its ease; to deaden sensation is to reduce its strength."
- },
- {
-  "id": "va102-90",
-  "subtest": "VA",
-  "difficulty": 1,
-  "relationship": "manner-of-action",
-  "domain": "language",
-  "words": [
-   "munch",
-   "chew",
-   "stomp"
-  ],
-  "answer": "tread",
-  "distractors": [
-   "shoe",
-   "floor",
-   "anger",
-   "leg"
-  ],
-  "explanation": "To munch is to chew noisily; to stomp is to tread noisily."
- }
+  {
+    "id": "va102-01",
+    "subtest": "VA",
+    "difficulty": 1,
+    "relationship": "degree-intensity",
+    "domain": "language",
+    "words": [
+      "warm",
+      "sweltering",
+      "cool"
+    ],
+    "answer": "frigid",
+    "distractors": [
+      "tepid",
+      "breezy",
+      "shade",
+      "refresh"
+    ],
+    "explanation": "Sweltering is an extreme form of warm; frigid is an extreme form of cool."
+  },
+  {
+    "id": "va102-02",
+    "subtest": "VA",
+    "difficulty": 2,
+    "relationship": "manner-of-action",
+    "domain": "language",
+    "words": [
+      "saunter",
+      "walk",
+      "guzzle"
+    ],
+    "answer": "drink",
+    "distractors": [
+      "thirst",
+      "chew",
+      "bottle",
+      "pour"
+    ],
+    "explanation": "To saunter is to walk in a leisurely way; to guzzle is to drink in a greedy way."
+  },
+  {
+    "id": "va102-03",
+    "subtest": "VA",
+    "difficulty": 3,
+    "relationship": "verb-reduces-state",
+    "words": [
+      "alleviate",
+      "pain",
+      "relieve"
+    ],
+    "answer": "stress",
+    "distractors": [
+      "worry-free",
+      "doctor",
+      "cause",
+      "symptom"
+    ],
+    "explanation": "To alleviate reduces pain, and to relieve reduces stress."
+  },
+  {
+    "id": "va102-04",
+    "subtest": "VA",
+    "difficulty": 2,
+    "relationship": "degree-of-intensity",
+    "words": [
+      "annoy",
+      "infuriate",
+      "please"
+    ],
+    "answer": "delight",
+    "distractors": [
+      "bore",
+      "thank",
+      "accept",
+      "greet"
+    ],
+    "explanation": "To infuriate is an extreme form of to annoy, and to delight is an extreme form of to please."
+  },
+  {
+    "id": "va102-05",
+    "subtest": "VA",
+    "difficulty": 1,
+    "relationship": "manner-of-action",
+    "domain": "language",
+    "words": [
+      "whisper",
+      "speak",
+      "tiptoe"
+    ],
+    "answer": "walk",
+    "distractors": [
+      "toe",
+      "silent",
+      "kneel",
+      "ballet"
+    ],
+    "explanation": "To whisper is to speak very quietly; to tiptoe is to walk very quietly."
+  },
+  {
+    "id": "va102-06",
+    "subtest": "VA",
+    "difficulty": 2,
+    "relationship": "verb-effect",
+    "domain": "language",
+    "words": [
+      "commence",
+      "begin",
+      "terminate"
+    ],
+    "answer": "end",
+    "distractors": [
+      "pause",
+      "station",
+      "delay",
+      "dismiss"
+    ],
+    "explanation": "To commence means to begin; to terminate means to end."
+  },
+  {
+    "id": "va102-07",
+    "subtest": "VA",
+    "difficulty": 2,
+    "relationship": "degree-intensity",
+    "domain": "language",
+    "words": [
+      "damp",
+      "sodden",
+      "hungry"
+    ],
+    "answer": "ravenous",
+    "distractors": [
+      "peckish",
+      "famine",
+      "meal",
+      "appetite"
+    ],
+    "explanation": "Sodden means extremely damp; ravenous means extremely hungry."
+  },
+  {
+    "id": "va102-08",
+    "subtest": "VA",
+    "difficulty": 2,
+    "relationship": "manner-of-action",
+    "domain": "language",
+    "words": [
+      "scrawl",
+      "write",
+      "mumble"
+    ],
+    "answer": "speak",
+    "distractors": [
+      "mouth",
+      "chew",
+      "shy",
+      "hear"
+    ],
+    "explanation": "To scrawl is to write unclearly; to mumble is to speak unclearly."
+  },
+  {
+    "id": "va102-09",
+    "subtest": "VA",
+    "difficulty": 3,
+    "relationship": "verb-effect",
+    "domain": "language",
+    "words": [
+      "galvanise",
+      "action",
+      "kindle"
+    ],
+    "answer": "flame",
+    "distractors": [
+      "ash",
+      "extinguisher",
+      "smoke",
+      "bucket"
+    ],
+    "explanation": "To galvanise is to spur something into action; to kindle is to start a flame."
+  },
+  {
+    "id": "va102-10",
+    "subtest": "VA",
+    "difficulty": 1,
+    "relationship": "degree-intensity",
+    "domain": "language",
+    "words": [
+      "big",
+      "colossal",
+      "small"
+    ],
+    "answer": "minuscule",
+    "distractors": [
+      "modest",
+      "shrink",
+      "narrow",
+      "fraction"
+    ],
+    "explanation": "Colossal means extremely big; minuscule means extremely small."
+  },
+  {
+    "id": "va102-11",
+    "subtest": "VA",
+    "difficulty": 2,
+    "relationship": "manner-of-action",
+    "domain": "language",
+    "words": [
+      "trudge",
+      "walk",
+      "gobble"
+    ],
+    "answer": "eat",
+    "distractors": [
+      "turkey",
+      "food",
+      "digest",
+      "taste"
+    ],
+    "explanation": "To trudge is to walk heavily and wearily; to gobble is a hurried, greedy way to eat."
+  },
+  {
+    "id": "va102-12",
+    "subtest": "VA",
+    "difficulty": 2,
+    "relationship": "degree-intensity",
+    "domain": "language",
+    "words": [
+      "tired",
+      "exhausted",
+      "surprised"
+    ],
+    "answer": "astounded",
+    "distractors": [
+      "curious",
+      "startle",
+      "expecting",
+      "amusement"
+    ],
+    "explanation": "Exhausted means extremely tired; astounded means extremely surprised."
+  },
+  {
+    "id": "va102-13",
+    "subtest": "VA",
+    "difficulty": 3,
+    "relationship": "verb-increases-property",
+    "words": [
+      "widen",
+      "breadth",
+      "lengthen"
+    ],
+    "answer": "duration",
+    "distractors": [
+      "colour",
+      "weight",
+      "origin",
+      "shape"
+    ],
+    "explanation": "To widen increases breadth, and to lengthen increases duration."
+  },
+  {
+    "id": "va102-14",
+    "subtest": "VA",
+    "difficulty": 1,
+    "relationship": "verb-effect",
+    "domain": "language",
+    "words": [
+      "shorten",
+      "length",
+      "lower"
+    ],
+    "answer": "height",
+    "distractors": [
+      "floor",
+      "ceiling",
+      "weight",
+      "ladder"
+    ],
+    "explanation": "Shortening something reduces its length; lowering something reduces its height."
+  },
+  {
+    "id": "va102-15",
+    "subtest": "VA",
+    "difficulty": 2,
+    "relationship": "degree-intensity",
+    "domain": "language",
+    "words": [
+      "breeze",
+      "gale",
+      "drizzle"
+    ],
+    "answer": "downpour",
+    "distractors": [
+      "mist",
+      "cloud",
+      "puddle",
+      "umbrella"
+    ],
+    "explanation": "A gale is a far stronger breeze; a downpour is far heavier rain than drizzle."
+  },
+  {
+    "id": "va102-16",
+    "subtest": "VA",
+    "difficulty": 1,
+    "relationship": "manner-of-action",
+    "domain": "language",
+    "words": [
+      "stroll",
+      "amble",
+      "sprint"
+    ],
+    "answer": "dash",
+    "distractors": [
+      "jog",
+      "athlete",
+      "finish",
+      "track"
+    ],
+    "explanation": "Stroll and amble both mean to walk slowly; sprint and dash both mean to run very fast."
+  },
+  {
+    "id": "va102-17",
+    "subtest": "VA",
+    "difficulty": 3,
+    "relationship": "start-formal-event",
+    "words": [
+      "open",
+      "ceremony",
+      "launch"
+    ],
+    "answer": "campaign",
+    "distractors": [
+      "harbour",
+      "anchor",
+      "victory",
+      "speech"
+    ],
+    "explanation": "You formally open a ceremony, and you formally launch a campaign."
+  },
+  {
+    "id": "va102-18",
+    "subtest": "VA",
+    "difficulty": 2,
+    "relationship": "degree-intensity",
+    "domain": "language",
+    "words": [
+      "concern",
+      "dread",
+      "pleasure"
+    ],
+    "answer": "rapture",
+    "distractors": [
+      "comfort",
+      "smile",
+      "pastime",
+      "contentment"
+    ],
+    "explanation": "Dread is a far stronger form of concern; rapture is a far stronger form of pleasure."
+  },
+  {
+    "id": "va102-19",
+    "subtest": "VA",
+    "difficulty": 2,
+    "relationship": "manner-of-action",
+    "domain": "language",
+    "words": [
+      "scrutinise",
+      "look",
+      "ponder"
+    ],
+    "answer": "think",
+    "distractors": [
+      "decide",
+      "brain",
+      "pond",
+      "answer"
+    ],
+    "explanation": "To scrutinise is to look very carefully; to ponder is to think very carefully."
+  },
+  {
+    "id": "va102-20",
+    "subtest": "VA",
+    "difficulty": 2,
+    "relationship": "verb-effect",
+    "domain": "language",
+    "words": [
+      "sharpen",
+      "keenness",
+      "polish"
+    ],
+    "answer": "lustre",
+    "distractors": [
+      "cloth",
+      "wax",
+      "dullness",
+      "brush"
+    ],
+    "explanation": "Sharpening increases a blade's keenness; polishing increases a surface's lustre."
+  },
+  {
+    "id": "va102-21",
+    "subtest": "VA",
+    "difficulty": 2,
+    "relationship": "moderate-to-excessive",
+    "words": [
+      "firm",
+      "stubborn",
+      "playful"
+    ],
+    "answer": "rowdy",
+    "distractors": [
+      "quiet",
+      "gentle",
+      "serious",
+      "polite"
+    ],
+    "explanation": "Stubborn is an excessive form of firm, and rowdy is an excessive form of playful."
+  },
+  {
+    "id": "va102-22",
+    "subtest": "VA",
+    "difficulty": 3,
+    "relationship": "verb-effect",
+    "domain": "language",
+    "words": [
+      "quell",
+      "riot",
+      "quench"
+    ],
+    "answer": "thirst",
+    "distractors": [
+      "water",
+      "drink",
+      "drought",
+      "glass"
+    ],
+    "explanation": "To quell is to put an end to a riot; to quench is to put an end to thirst."
+  },
+  {
+    "id": "va102-23",
+    "subtest": "VA",
+    "difficulty": 1,
+    "relationship": "manner-of-action",
+    "domain": "language",
+    "words": [
+      "bellow",
+      "shout",
+      "sob"
+    ],
+    "answer": "cry",
+    "distractors": [
+      "tear",
+      "sorrow",
+      "sigh",
+      "comfort"
+    ],
+    "explanation": "To bellow is to shout in a deep, roaring way; to sob is to cry with noisy gasps."
+  },
+  {
+    "id": "va102-24",
+    "subtest": "VA",
+    "difficulty": 1,
+    "relationship": "degree-intensity",
+    "domain": "language",
+    "words": [
+      "like",
+      "adore",
+      "request"
+    ],
+    "answer": "implore",
+    "distractors": [
+      "refuse",
+      "reply",
+      "offer",
+      "question"
+    ],
+    "explanation": "To adore is to like very strongly; to implore is to request very earnestly."
+  },
+  {
+    "id": "va102-25",
+    "subtest": "VA",
+    "difficulty": 2,
+    "relationship": "verb-effect",
+    "domain": "language",
+    "words": [
+      "dilute",
+      "concentration",
+      "muffle"
+    ],
+    "answer": "volume",
+    "distractors": [
+      "drum",
+      "ear",
+      "blanket",
+      "speaker"
+    ],
+    "explanation": "To dilute is to reduce concentration; to muffle is to reduce volume."
+  },
+  {
+    "id": "va102-26",
+    "subtest": "VA",
+    "difficulty": 1,
+    "relationship": "degree-intensity",
+    "domain": "language",
+    "words": [
+      "glad",
+      "elated",
+      "angry"
+    ],
+    "answer": "incensed",
+    "distractors": [
+      "irritable",
+      "quarrel",
+      "calm",
+      "sulky"
+    ],
+    "explanation": "Elated means extremely glad; incensed means extremely angry."
+  },
+  {
+    "id": "va102-27",
+    "subtest": "VA",
+    "difficulty": 3,
+    "relationship": "manner-of-action",
+    "words": [
+      "snatch",
+      "grab",
+      "glance"
+    ],
+    "answer": "look",
+    "distractors": [
+      "stare",
+      "blink",
+      "mirror",
+      "hide"
+    ],
+    "explanation": "To snatch is to grab quickly, and to glance is to look quickly."
+  },
+  {
+    "id": "va102-28",
+    "subtest": "VA",
+    "difficulty": 2,
+    "relationship": "degree-intensity",
+    "domain": "language",
+    "words": [
+      "unusual",
+      "bizarre",
+      "bad"
+    ],
+    "answer": "atrocious",
+    "distractors": [
+      "mediocre",
+      "naughty",
+      "fault",
+      "improve"
+    ],
+    "explanation": "Bizarre means extremely unusual; atrocious means extremely bad."
+  },
+  {
+    "id": "va102-29",
+    "subtest": "VA",
+    "difficulty": 2,
+    "relationship": "verb-effect",
+    "domain": "language",
+    "words": [
+      "accelerate",
+      "speed",
+      "amplify"
+    ],
+    "answer": "sound",
+    "distractors": [
+      "silence",
+      "ear",
+      "microphone",
+      "echo"
+    ],
+    "explanation": "To accelerate is to increase speed; to amplify is to increase sound."
+  },
+  {
+    "id": "va102-30",
+    "subtest": "VA",
+    "difficulty": 1,
+    "relationship": "manner-of-action",
+    "domain": "language",
+    "words": [
+      "gallop",
+      "run",
+      "soar"
+    ],
+    "answer": "fly",
+    "distractors": [
+      "wing",
+      "bird",
+      "sky",
+      "perch"
+    ],
+    "explanation": "To gallop is to run very fast and freely; to soar is to fly high and freely."
+  },
+  {
+    "id": "va102-31",
+    "subtest": "VA",
+    "difficulty": 3,
+    "relationship": "moderate-to-excessive",
+    "words": [
+      "brave",
+      "reckless",
+      "careful"
+    ],
+    "answer": "overcautious",
+    "distractors": [
+      "bold",
+      "alert",
+      "daring",
+      "clever"
+    ],
+    "explanation": "Reckless is taking bravery too far, and overcautious is taking carefulness too far."
+  },
+  {
+    "id": "va102-32",
+    "subtest": "VA",
+    "difficulty": 2,
+    "relationship": "begin-activity",
+    "words": [
+      "embark",
+      "journey",
+      "raise"
+    ],
+    "answer": "question",
+    "distractors": [
+      "teacher",
+      "answer",
+      "textbook",
+      "pencil"
+    ],
+    "explanation": "You embark on a journey to begin it, and you raise a question to bring it up."
+  },
+  {
+    "id": "va102-33",
+    "subtest": "VA",
+    "difficulty": 2,
+    "relationship": "manner-of-action",
+    "domain": "language",
+    "words": [
+      "squander",
+      "spend",
+      "flaunt"
+    ],
+    "answer": "display",
+    "distractors": [
+      "hide",
+      "conceal",
+      "admire",
+      "own"
+    ],
+    "explanation": "To squander is to spend wastefully; to flaunt is to display showily."
+  },
+  {
+    "id": "va102-34",
+    "subtest": "VA",
+    "difficulty": 1,
+    "relationship": "degree-intensity",
+    "domain": "language",
+    "words": [
+      "hot",
+      "scalding",
+      "cold"
+    ],
+    "answer": "freezing",
+    "distractors": [
+      "chilly",
+      "winter",
+      "lukewarm",
+      "shiver"
+    ],
+    "explanation": "Scalding is hot enough to hurt; freezing is cold to an extreme."
+  },
+  {
+    "id": "va102-35",
+    "subtest": "VA",
+    "difficulty": 3,
+    "relationship": "verb-reduces-property",
+    "words": [
+      "trim",
+      "length",
+      "dim"
+    ],
+    "answer": "brightness",
+    "distractors": [
+      "location",
+      "colour",
+      "origin",
+      "shape"
+    ],
+    "explanation": "To trim reduces length, and to dim reduces brightness."
+  },
+  {
+    "id": "va102-36",
+    "subtest": "VA",
+    "difficulty": 2,
+    "relationship": "degree-intensity",
+    "domain": "language",
+    "words": [
+      "scare",
+      "terrify",
+      "interest"
+    ],
+    "answer": "enthral",
+    "distractors": [
+      "bore",
+      "inform",
+      "notice",
+      "study"
+    ],
+    "explanation": "To terrify is to scare intensely; to enthral is to interest intensely."
+  },
+  {
+    "id": "va102-37",
+    "subtest": "VA",
+    "difficulty": 1,
+    "relationship": "manner-of-action",
+    "domain": "language",
+    "words": [
+      "nibble",
+      "eat",
+      "sip"
+    ],
+    "answer": "drink",
+    "distractors": [
+      "cup",
+      "pour",
+      "thirst",
+      "lip"
+    ],
+    "explanation": "To nibble is to eat in small bites; to sip is to drink in small mouthfuls."
+  },
+  {
+    "id": "va102-38",
+    "subtest": "VA",
+    "difficulty": 1,
+    "relationship": "verb-effect",
+    "domain": "language",
+    "words": [
+      "prune",
+      "shrub",
+      "trim"
+    ],
+    "answer": "hedge",
+    "distractors": [
+      "scissors",
+      "garden",
+      "neat",
+      "gardener"
+    ],
+    "explanation": "Pruning cuts back a shrub; trimming cuts back a hedge."
+  },
+  {
+    "id": "va102-39",
+    "subtest": "VA",
+    "difficulty": 3,
+    "relationship": "degree-of-intensity",
+    "words": [
+      "keen",
+      "obsessed",
+      "worried"
+    ],
+    "answer": "frantic",
+    "distractors": [
+      "calm",
+      "relaxed",
+      "gentle",
+      "slow"
+    ],
+    "explanation": "Obsessed is an extreme form of keen, and frantic is an extreme form of worried."
+  },
+  {
+    "id": "va102-40",
+    "subtest": "VA",
+    "difficulty": 2,
+    "relationship": "manner-of-action",
+    "domain": "language",
+    "words": [
+      "plod",
+      "walk",
+      "drone"
+    ],
+    "answer": "speak",
+    "distractors": [
+      "bee",
+      "listen",
+      "aircraft",
+      "sleep"
+    ],
+    "explanation": "To plod is to walk in a slow, dull way; to drone is to speak in a dull, unchanging way."
+  },
+  {
+    "id": "va102-41",
+    "subtest": "VA",
+    "difficulty": 1,
+    "relationship": "verb-effect",
+    "domain": "language",
+    "words": [
+      "bolster",
+      "support",
+      "hinder"
+    ],
+    "answer": "obstruct",
+    "distractors": [
+      "assist",
+      "encourage",
+      "permit",
+      "hurry"
+    ],
+    "explanation": "To bolster something is to support it; to hinder something is to obstruct it."
+  },
+  {
+    "id": "va102-42",
+    "subtest": "VA",
+    "difficulty": 2,
+    "relationship": "degree-intensity",
+    "domain": "language",
+    "words": [
+      "tremor",
+      "earthquake",
+      "squall"
+    ],
+    "answer": "tempest",
+    "distractors": [
+      "breeze",
+      "thunder",
+      "sailor",
+      "forecast"
+    ],
+    "explanation": "A tremor is a much milder earthquake; a squall is a short burst, much milder than a tempest."
+  },
+  {
+    "id": "va102-43",
+    "subtest": "VA",
+    "difficulty": 3,
+    "relationship": "verb-improves-object",
+    "words": [
+      "polish",
+      "silver",
+      "embellish"
+    ],
+    "answer": "story",
+    "distractors": [
+      "author",
+      "library",
+      "reader",
+      "bookmark"
+    ],
+    "explanation": "You polish silver to make it shine, and you embellish a story to make it more vivid."
+  },
+  {
+    "id": "va102-44",
+    "subtest": "VA",
+    "difficulty": 2,
+    "relationship": "manner-of-action",
+    "domain": "language",
+    "words": [
+      "meander",
+      "flow",
+      "flicker"
+    ],
+    "answer": "shine",
+    "distractors": [
+      "candle",
+      "flame",
+      "wick",
+      "wax"
+    ],
+    "explanation": "To meander is to flow in a winding, irregular way; to flicker is to shine in an unsteady way."
+  },
+  {
+    "id": "va102-45",
+    "subtest": "VA",
+    "difficulty": 1,
+    "relationship": "degree-intensity",
+    "domain": "language",
+    "words": [
+      "pretty",
+      "gorgeous",
+      "clever"
+    ],
+    "answer": "brilliant",
+    "distractors": [
+      "foolish",
+      "studious",
+      "sensible",
+      "school"
+    ],
+    "explanation": "Gorgeous means extremely pretty; brilliant means extremely clever."
+  },
+  {
+    "id": "va102-46",
+    "subtest": "VA",
+    "difficulty": 2,
+    "relationship": "verb-effect",
+    "domain": "language",
+    "words": [
+      "adjourn",
+      "meeting",
+      "suspend"
+    ],
+    "answer": "service",
+    "distractors": [
+      "passenger",
+      "engineer",
+      "timetable",
+      "ticket"
+    ],
+    "explanation": "To adjourn is to halt a meeting for a time; to suspend can be to halt a service for a time."
+  },
+  {
+    "id": "va102-47",
+    "subtest": "VA",
+    "difficulty": 2,
+    "relationship": "manner-of-action",
+    "domain": "language",
+    "words": [
+      "stride",
+      "walk",
+      "gaze"
+    ],
+    "answer": "look",
+    "distractors": [
+      "leg",
+      "glass",
+      "eye",
+      "sleep"
+    ],
+    "explanation": "To stride is to walk with long, firm steps; to gaze is to look long and steadily."
+  },
+  {
+    "id": "va102-48",
+    "subtest": "VA",
+    "difficulty": 1,
+    "relationship": "verb-effect",
+    "domain": "language",
+    "words": [
+      "freeze",
+      "solid",
+      "boil"
+    ],
+    "answer": "vapour",
+    "distractors": [
+      "kettle",
+      "heat",
+      "pan",
+      "liquid"
+    ],
+    "explanation": "Freezing turns a liquid into a solid; boiling turns it into vapour."
+  },
+  {
+    "id": "va102-49",
+    "subtest": "VA",
+    "difficulty": 2,
+    "relationship": "degree-of-intensity",
+    "words": [
+      "scold",
+      "berate",
+      "praise"
+    ],
+    "answer": "applaud",
+    "distractors": [
+      "blame",
+      "ignore",
+      "question",
+      "whisper"
+    ],
+    "explanation": "To berate is a stronger form of to scold, and to applaud is a stronger form of to praise."
+  },
+  {
+    "id": "va102-50",
+    "subtest": "VA",
+    "difficulty": 3,
+    "relationship": "manner-of-action",
+    "domain": "language",
+    "words": [
+      "enunciate",
+      "pronounce",
+      "ransack"
+    ],
+    "answer": "search",
+    "distractors": [
+      "tidy",
+      "hide",
+      "find",
+      "lose"
+    ],
+    "explanation": "To enunciate is to pronounce carefully and clearly; to ransack is to search roughly and messily."
+  },
+  {
+    "id": "va102-51",
+    "subtest": "VA",
+    "difficulty": 2,
+    "relationship": "verb-effect",
+    "domain": "language",
+    "words": [
+      "deplete",
+      "supply",
+      "erode"
+    ],
+    "answer": "cliff",
+    "distractors": [
+      "sea",
+      "wave",
+      "sand",
+      "harbour"
+    ],
+    "explanation": "To deplete is to wear down a supply; to erode is to wear away something such as a cliff."
+  },
+  {
+    "id": "va102-52",
+    "subtest": "VA",
+    "difficulty": 1,
+    "relationship": "degree-intensity",
+    "domain": "language",
+    "words": [
+      "dirty",
+      "filthy",
+      "wet"
+    ],
+    "answer": "drenched",
+    "distractors": [
+      "dry",
+      "moist",
+      "towel",
+      "water"
+    ],
+    "explanation": "Filthy means very dirty; drenched means very wet."
+  },
+  {
+    "id": "va102-53",
+    "subtest": "VA",
+    "difficulty": 2,
+    "relationship": "manner-of-action",
+    "domain": "language",
+    "words": [
+      "guffaw",
+      "laugh",
+      "wail"
+    ],
+    "answer": "cry",
+    "distractors": [
+      "joke",
+      "whimper",
+      "grief",
+      "tear"
+    ],
+    "explanation": "To guffaw is to laugh loudly; to wail is to cry loudly."
+  },
+  {
+    "id": "va102-54",
+    "subtest": "VA",
+    "difficulty": 3,
+    "relationship": "trigger-event",
+    "words": [
+      "spark",
+      "argument",
+      "trigger"
+    ],
+    "answer": "avalanche",
+    "distractors": [
+      "solution",
+      "calm",
+      "shelter",
+      "truce"
+    ],
+    "explanation": "To spark starts an argument, and to trigger starts an avalanche."
+  },
+  {
+    "id": "va102-55",
+    "subtest": "VA",
+    "difficulty": 1,
+    "relationship": "degree-intensity",
+    "domain": "language",
+    "words": [
+      "sad",
+      "despondent",
+      "happy"
+    ],
+    "answer": "jubilant",
+    "distractors": [
+      "content",
+      "cheer",
+      "sorrowful",
+      "laughter"
+    ],
+    "explanation": "Despondent is a deeper form of sad; jubilant is a stronger form of happy."
+  },
+  {
+    "id": "va102-56",
+    "subtest": "VA",
+    "difficulty": 1,
+    "relationship": "manner-of-action",
+    "domain": "language",
+    "words": [
+      "hurl",
+      "throw",
+      "slam"
+    ],
+    "answer": "close",
+    "distractors": [
+      "open",
+      "knock",
+      "door",
+      "hinge"
+    ],
+    "explanation": "To hurl is to throw with great force; to slam is to close with great force."
+  },
+  {
+    "id": "va102-57",
+    "subtest": "VA",
+    "difficulty": 2,
+    "relationship": "verb-effect",
+    "domain": "language",
+    "words": [
+      "soothe",
+      "irritation",
+      "dispel"
+    ],
+    "answer": "doubt",
+    "distractors": [
+      "certainty",
+      "fact",
+      "question",
+      "proof"
+    ],
+    "explanation": "To soothe takes away irritation; to dispel drives away doubt."
+  },
+  {
+    "id": "va102-58",
+    "subtest": "VA",
+    "difficulty": 3,
+    "relationship": "manner-of-action",
+    "domain": "language",
+    "words": [
+      "peruse",
+      "read",
+      "savour"
+    ],
+    "answer": "taste",
+    "distractors": [
+      "flavour",
+      "cook",
+      "swallow",
+      "spice"
+    ],
+    "explanation": "To peruse is to read with care; to savour is to taste slowly with full attention."
+  },
+  {
+    "id": "va102-59",
+    "subtest": "VA",
+    "difficulty": 1,
+    "relationship": "verb-effect",
+    "domain": "language",
+    "words": [
+      "weaken",
+      "strength",
+      "blunt"
+    ],
+    "answer": "sharpness",
+    "distractors": [
+      "knife",
+      "pencil",
+      "metal",
+      "stone"
+    ],
+    "explanation": "To weaken is to reduce strength; to blunt is to reduce sharpness."
+  },
+  {
+    "id": "va102-60",
+    "subtest": "VA",
+    "difficulty": 2,
+    "relationship": "degree-intensity",
+    "domain": "language",
+    "words": [
+      "hill",
+      "mountain",
+      "pond"
+    ],
+    "answer": "lake",
+    "distractors": [
+      "duck",
+      "river",
+      "fish",
+      "puddle"
+    ],
+    "explanation": "A mountain is a much larger hill; a lake is a much larger pond."
+  },
+  {
+    "id": "va102-61",
+    "subtest": "VA",
+    "difficulty": 2,
+    "relationship": "manner-of-action",
+    "domain": "language",
+    "words": [
+      "wade",
+      "walk",
+      "clamber"
+    ],
+    "answer": "climb",
+    "distractors": [
+      "ladder",
+      "fall",
+      "summit",
+      "rope"
+    ],
+    "explanation": "To wade is to walk with effort through water; to clamber is to climb awkwardly using hands and feet."
+  },
+  {
+    "id": "va102-62",
+    "subtest": "VA",
+    "difficulty": 3,
+    "relationship": "block-or-suppress",
+    "words": [
+      "block",
+      "progress",
+      "stifle"
+    ],
+    "answer": "yawn",
+    "distractors": [
+      "sleep",
+      "pillow",
+      "mouth",
+      "bedtime"
+    ],
+    "explanation": "To block halts progress, and to stifle suppresses a yawn."
+  },
+  {
+    "id": "va102-63",
+    "subtest": "VA",
+    "difficulty": 1,
+    "relationship": "degree-intensity",
+    "domain": "language",
+    "words": [
+      "fire",
+      "inferno",
+      "flood"
+    ],
+    "answer": "deluge",
+    "distractors": [
+      "river",
+      "dam",
+      "mop",
+      "bank"
+    ],
+    "explanation": "An inferno is a huge, fierce fire; a deluge is a huge, violent flood."
+  },
+  {
+    "id": "va102-64",
+    "subtest": "VA",
+    "difficulty": 2,
+    "relationship": "verb-effect",
+    "domain": "language",
+    "words": [
+      "enrich",
+      "soil",
+      "fortify"
+    ],
+    "answer": "wall",
+    "distractors": [
+      "brick",
+      "mortar",
+      "ladder",
+      "paint"
+    ],
+    "explanation": "To enrich is to make soil more fertile; to fortify is to make a wall stronger."
+  },
+  {
+    "id": "va102-65",
+    "subtest": "VA",
+    "difficulty": 2,
+    "relationship": "manner-of-action",
+    "domain": "language",
+    "words": [
+      "prattle",
+      "talk",
+      "doodle"
+    ],
+    "answer": "draw",
+    "distractors": [
+      "pencil",
+      "paper",
+      "artist",
+      "sculpt"
+    ],
+    "explanation": "To prattle is to talk idly; to doodle is to draw idly."
+  },
+  {
+    "id": "va102-66",
+    "subtest": "VA",
+    "difficulty": 3,
+    "relationship": "degree-intensity",
+    "domain": "language",
+    "words": [
+      "disapprove",
+      "condemn",
+      "doubt"
+    ],
+    "answer": "disbelieve",
+    "distractors": [
+      "wonder",
+      "suspect",
+      "question",
+      "trust"
+    ],
+    "explanation": "To condemn is to disapprove completely; to disbelieve is to doubt completely."
+  },
+  {
+    "id": "va102-67",
+    "subtest": "VA",
+    "difficulty": 1,
+    "relationship": "verb-effect",
+    "domain": "language",
+    "words": [
+      "open",
+      "close",
+      "arrive"
+    ],
+    "answer": "depart",
+    "distractors": [
+      "travel",
+      "reach",
+      "station",
+      "enter"
+    ],
+    "explanation": "Open is reversed by close; arrive is reversed by depart."
+  },
+  {
+    "id": "va102-68",
+    "subtest": "VA",
+    "difficulty": 2,
+    "relationship": "manner-of-action",
+    "domain": "language",
+    "words": [
+      "snigger",
+      "laugh",
+      "smirk"
+    ],
+    "answer": "smile",
+    "distractors": [
+      "frown",
+      "mouth",
+      "joke",
+      "wink"
+    ],
+    "explanation": "To snigger is to laugh in a sly, mocking way; to smirk is to smile in a smug, mocking way."
+  },
+  {
+    "id": "va102-69",
+    "subtest": "VA",
+    "difficulty": 3,
+    "relationship": "verb-effect",
+    "domain": "language",
+    "words": [
+      "convene",
+      "assembly",
+      "muster"
+    ],
+    "answer": "troops",
+    "distractors": [
+      "battle",
+      "weapon",
+      "barracks",
+      "uniform"
+    ],
+    "explanation": "To convene is to call together an assembly; to muster is to call together troops."
+  },
+  {
+    "id": "va102-70",
+    "subtest": "VA",
+    "difficulty": 1,
+    "relationship": "degree-intensity",
+    "domain": "language",
+    "words": [
+      "tasty",
+      "delectable",
+      "smelly"
+    ],
+    "answer": "putrid",
+    "distractors": [
+      "fragrant",
+      "nose",
+      "odour",
+      "stale"
+    ],
+    "explanation": "Delectable means extremely tasty; putrid means extremely foul-smelling."
+  },
+  {
+    "id": "va102-71",
+    "subtest": "VA",
+    "difficulty": 2,
+    "relationship": "degree-of-intensity",
+    "words": [
+      "steep",
+      "sheer",
+      "loud"
+    ],
+    "answer": "deafening",
+    "distractors": [
+      "hushed",
+      "noise",
+      "hearing",
+      "shrill"
+    ],
+    "explanation": "Sheer is an extreme form of steep, and deafening is an extreme form of loud."
+  },
+  {
+    "id": "va102-72",
+    "subtest": "VA",
+    "difficulty": 3,
+    "relationship": "manner-of-persuading",
+    "words": [
+      "coax",
+      "persuade",
+      "bully"
+    ],
+    "answer": "intimidate",
+    "distractors": [
+      "soothe",
+      "frown",
+      "refuse",
+      "apologise"
+    ],
+    "explanation": "To coax is to persuade gently, and to bully is to intimidate harshly."
+  },
+  {
+    "id": "va102-73",
+    "subtest": "VA",
+    "difficulty": 3,
+    "relationship": "degree-intensity",
+    "domain": "language",
+    "words": [
+      "sparse",
+      "barren",
+      "scarce"
+    ],
+    "answer": "absent",
+    "distractors": [
+      "plentiful",
+      "rare",
+      "limited",
+      "costly"
+    ],
+    "explanation": "Barren has nothing where sparse has little; absent means not there at all, where scarce means there is little."
+  },
+  {
+    "id": "va102-74",
+    "subtest": "VA",
+    "difficulty": 2,
+    "relationship": "manner-of-action",
+    "domain": "language",
+    "words": [
+      "loiter",
+      "wait",
+      "rummage"
+    ],
+    "answer": "search",
+    "distractors": [
+      "drawer",
+      "find",
+      "tidy",
+      "lose"
+    ],
+    "explanation": "To loiter is to wait around aimlessly; to rummage is to search by turning things over untidily."
+  },
+  {
+    "id": "va102-75",
+    "subtest": "VA",
+    "difficulty": 1,
+    "relationship": "mild-to-strong-action",
+    "words": [
+      "pat",
+      "slap",
+      "tap"
+    ],
+    "answer": "hammer",
+    "distractors": [
+      "nail",
+      "finger",
+      "sink",
+      "noise"
+    ],
+    "explanation": "A slap is a much harder version of a pat, and hammering is a much harder version of tapping."
+  },
+  {
+    "id": "va102-76",
+    "subtest": "VA",
+    "difficulty": 3,
+    "relationship": "encourage-state",
+    "words": [
+      "stir",
+      "unrest",
+      "foster"
+    ],
+    "answer": "goodwill",
+    "distractors": [
+      "neglect",
+      "orphan",
+      "parent",
+      "home"
+    ],
+    "explanation": "To stir encourages unrest, and to foster encourages goodwill."
+  },
+  {
+    "id": "va102-77",
+    "subtest": "VA",
+    "difficulty": 2,
+    "relationship": "manner-of-action",
+    "domain": "language",
+    "words": [
+      "hoard",
+      "collect",
+      "gorge"
+    ],
+    "answer": "eat",
+    "distractors": [
+      "cook",
+      "starve",
+      "throat",
+      "valley"
+    ],
+    "explanation": "To hoard is to collect greedily and keep; to gorge is to eat greedily."
+  },
+  {
+    "id": "va102-78",
+    "subtest": "VA",
+    "difficulty": 1,
+    "relationship": "degree-intensity",
+    "domain": "language",
+    "words": [
+      "tug",
+      "wrench",
+      "push"
+    ],
+    "answer": "shove",
+    "distractors": [
+      "pull",
+      "lean",
+      "door",
+      "carry"
+    ],
+    "explanation": "A wrench is a violent tug; a shove is a rough push."
+  },
+  {
+    "id": "va102-79",
+    "subtest": "VA",
+    "difficulty": 3,
+    "relationship": "manner-of-speaking",
+    "words": [
+      "plead",
+      "ask",
+      "rant"
+    ],
+    "answer": "complain",
+    "distractors": [
+      "listen",
+      "audience",
+      "answer",
+      "whisper"
+    ],
+    "explanation": "To plead is to ask urgently, and to rant is to complain angrily and at length."
+  },
+  {
+    "id": "va102-80",
+    "subtest": "VA",
+    "difficulty": 2,
+    "relationship": "verb-effect",
+    "domain": "language",
+    "words": [
+      "initiate",
+      "project",
+      "ignite"
+    ],
+    "answer": "fuel",
+    "distractors": [
+      "tank",
+      "smoke",
+      "spanner",
+      "extinguisher"
+    ],
+    "explanation": "To initiate a project sets it going; to ignite fuel sets it burning."
+  },
+  {
+    "id": "va102-81",
+    "subtest": "VA",
+    "difficulty": 1,
+    "relationship": "degree-intensity",
+    "domain": "language",
+    "words": [
+      "request",
+      "demand",
+      "suggest"
+    ],
+    "answer": "insist",
+    "distractors": [
+      "wonder",
+      "hesitate",
+      "reply",
+      "listen"
+    ],
+    "explanation": "To demand is to request forcefully; to insist is to suggest or state something forcefully."
+  },
+  {
+    "id": "va102-82",
+    "subtest": "VA",
+    "difficulty": 2,
+    "relationship": "soothe-emotion",
+    "words": [
+      "soothe",
+      "fear",
+      "calm"
+    ],
+    "answer": "anger",
+    "distractors": [
+      "apology",
+      "insult",
+      "fist",
+      "peace"
+    ],
+    "explanation": "To soothe settles fear, and to calm settles anger."
+  },
+  {
+    "id": "va102-83",
+    "subtest": "VA",
+    "difficulty": 3,
+    "relationship": "degree-intensity",
+    "domain": "language",
+    "words": [
+      "uneasy",
+      "petrified",
+      "amused"
+    ],
+    "answer": "hysterical",
+    "distractors": [
+      "serious",
+      "bored",
+      "comedian",
+      "smirking"
+    ],
+    "explanation": "Petrified is an extreme, uncontrolled stage beyond uneasy; hysterical is an extreme, uncontrolled stage beyond amused."
+  },
+  {
+    "id": "va102-84",
+    "subtest": "VA",
+    "difficulty": 2,
+    "relationship": "manner-of-action",
+    "domain": "language",
+    "words": [
+      "stammer",
+      "speak",
+      "totter"
+    ],
+    "answer": "walk",
+    "distractors": [
+      "fall",
+      "tower",
+      "balance",
+      "infant"
+    ],
+    "explanation": "To stammer is to speak unsteadily; to totter is to walk unsteadily."
+  },
+  {
+    "id": "va102-85",
+    "subtest": "VA",
+    "difficulty": 1,
+    "relationship": "verb-effect",
+    "domain": "language",
+    "words": [
+      "extinguish",
+      "fire",
+      "disperse"
+    ],
+    "answer": "crowd",
+    "distractors": [
+      "police",
+      "stadium",
+      "cheer",
+      "gather"
+    ],
+    "explanation": "Extinguishing puts an end to a fire; dispersing puts an end to a crowd by breaking it up."
+  },
+  {
+    "id": "va102-86",
+    "subtest": "VA",
+    "difficulty": 3,
+    "relationship": "shorten-object",
+    "words": [
+      "shorten",
+      "speech",
+      "crop"
+    ],
+    "answer": "photograph",
+    "distractors": [
+      "camera",
+      "frame",
+      "album",
+      "lens"
+    ],
+    "explanation": "You shorten a speech by cutting parts out, and you crop a photograph by cutting edges off."
+  },
+  {
+    "id": "va102-87",
+    "subtest": "VA",
+    "difficulty": 2,
+    "relationship": "degree-intensity",
+    "domain": "language",
+    "words": [
+      "shiver",
+      "convulse",
+      "weep"
+    ],
+    "answer": "bawl",
+    "distractors": [
+      "tissue",
+      "sorrow",
+      "frown",
+      "sniff"
+    ],
+    "explanation": "To convulse is to shake violently, far more than to shiver; to bawl is to weep violently and noisily."
+  },
+  {
+    "id": "va102-88",
+    "subtest": "VA",
+    "difficulty": 2,
+    "relationship": "manner-of-action",
+    "domain": "language",
+    "words": [
+      "sketch",
+      "draw",
+      "skim"
+    ],
+    "answer": "read",
+    "distractors": [
+      "stone",
+      "milk",
+      "write",
+      "surface"
+    ],
+    "explanation": "To sketch is to draw quickly without detail; to skim is to read quickly without detail."
+  },
+  {
+    "id": "va102-89",
+    "subtest": "VA",
+    "difficulty": 2,
+    "relationship": "verb-effect",
+    "domain": "language",
+    "words": [
+      "hamper",
+      "movement",
+      "deaden"
+    ],
+    "answer": "sensation",
+    "distractors": [
+      "bandage",
+      "injury",
+      "doctor",
+      "needle"
+    ],
+    "explanation": "To hamper movement is to reduce its ease; to deaden sensation is to reduce its strength."
+  },
+  {
+    "id": "va102-90",
+    "subtest": "VA",
+    "difficulty": 1,
+    "relationship": "manner-of-action",
+    "domain": "language",
+    "words": [
+      "munch",
+      "chew",
+      "stomp"
+    ],
+    "answer": "tread",
+    "distractors": [
+      "shoe",
+      "floor",
+      "anger",
+      "leg"
+    ],
+    "explanation": "To munch is to chew noisily; to stomp is to tread noisily."
+  }
 ]

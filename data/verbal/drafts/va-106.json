@@ -1,0 +1,1484 @@
+[
+  {
+    "id": "va106-01",
+    "subtest": "VA",
+    "difficulty": 1,
+    "relationship": "habitat",
+    "words": [
+      "squirrel",
+      "drey",
+      "rabbit"
+    ],
+    "answer": "burrow",
+    "distractors": [
+      "carrot",
+      "meadow",
+      "tail",
+      "clover"
+    ],
+    "explanation": "A squirrel lives in a drey, and a rabbit lives in a burrow."
+  },
+  {
+    "id": "va106-02",
+    "subtest": "VA",
+    "difficulty": 1,
+    "relationship": "habitat",
+    "words": [
+      "bird",
+      "nest",
+      "spider"
+    ],
+    "answer": "web",
+    "distractors": [
+      "silk",
+      "insect",
+      "leg",
+      "corner"
+    ],
+    "explanation": "A bird builds and lives in a nest, and a spider spins and lives on a web."
+  },
+  {
+    "id": "va106-03",
+    "subtest": "VA",
+    "difficulty": 1,
+    "relationship": "clothing-and-body-part",
+    "words": [
+      "scarf",
+      "neck",
+      "belt"
+    ],
+    "answer": "waist",
+    "distractors": [
+      "buckle",
+      "leather",
+      "trousers",
+      "pocket"
+    ],
+    "explanation": "A scarf is worn around the neck, and a belt is worn around the waist."
+  },
+  {
+    "id": "va106-04",
+    "subtest": "VA",
+    "difficulty": 1,
+    "relationship": "clothing-and-body-part",
+    "words": [
+      "helmet",
+      "head",
+      "shinpad"
+    ],
+    "answer": "shin",
+    "distractors": [
+      "football",
+      "boot",
+      "goal",
+      "sock"
+    ],
+    "explanation": "A helmet protects the head, and a shinpad protects the shin."
+  },
+  {
+    "id": "va106-05",
+    "subtest": "VA",
+    "difficulty": 1,
+    "relationship": "animal-and-sound",
+    "words": [
+      "wolf",
+      "howl",
+      "snake"
+    ],
+    "answer": "hiss",
+    "distractors": [
+      "fang",
+      "scale",
+      "coil",
+      "grass"
+    ],
+    "explanation": "A wolf makes a howling sound, and a snake makes a hissing sound."
+  },
+  {
+    "id": "va106-06",
+    "subtest": "VA",
+    "difficulty": 1,
+    "relationship": "animal-and-sound",
+    "words": [
+      "donkey",
+      "bray",
+      "duck"
+    ],
+    "answer": "quack",
+    "distractors": [
+      "pond",
+      "beak",
+      "feather",
+      "swim"
+    ],
+    "explanation": "A donkey brays, and a duck quacks."
+  },
+  {
+    "id": "va106-07",
+    "subtest": "VA",
+    "difficulty": 1,
+    "relationship": "animal-and-movement",
+    "words": [
+      "kangaroo",
+      "hop",
+      "penguin"
+    ],
+    "answer": "waddle",
+    "distractors": [
+      "ice",
+      "flipper",
+      "fish",
+      "colony"
+    ],
+    "explanation": "A kangaroo moves by hopping, and a penguin moves on land by waddling."
+  },
+  {
+    "id": "va106-08",
+    "subtest": "VA",
+    "difficulty": 1,
+    "relationship": "material-and-product",
+    "words": [
+      "cotton",
+      "shirt",
+      "rubber"
+    ],
+    "answer": "tyre",
+    "distractors": [
+      "road",
+      "wheel",
+      "engine",
+      "garage"
+    ],
+    "explanation": "A shirt is commonly made from cotton, and a tyre is made from rubber."
+  },
+  {
+    "id": "va106-09",
+    "subtest": "VA",
+    "difficulty": 1,
+    "relationship": "container-and-contents",
+    "words": [
+      "kettle",
+      "water",
+      "teapot"
+    ],
+    "answer": "tea",
+    "distractors": [
+      "cup",
+      "saucer",
+      "milk",
+      "sugar"
+    ],
+    "explanation": "A kettle holds water to boil, and a teapot holds tea to pour."
+  },
+  {
+    "id": "va106-10",
+    "subtest": "VA",
+    "difficulty": 1,
+    "relationship": "container-and-contents",
+    "words": [
+      "wallet",
+      "banknotes",
+      "quiver"
+    ],
+    "answer": "arrows",
+    "distractors": [
+      "bow",
+      "target",
+      "archer",
+      "feather"
+    ],
+    "explanation": "A wallet holds banknotes, and a quiver holds arrows."
+  },
+  {
+    "id": "va106-11",
+    "subtest": "VA",
+    "difficulty": 1,
+    "relationship": "sport-and-equipment",
+    "words": [
+      "tennis",
+      "racket",
+      "cricket"
+    ],
+    "answer": "bat",
+    "distractors": [
+      "pitch",
+      "umpire",
+      "wicket",
+      "helmet"
+    ],
+    "explanation": "Tennis is played by striking the ball with a racket, and cricket is played by striking the ball with a bat."
+  },
+  {
+    "id": "va106-12",
+    "subtest": "VA",
+    "difficulty": 1,
+    "relationship": "sport-and-venue",
+    "words": [
+      "football",
+      "pitch",
+      "swimming"
+    ],
+    "answer": "pool",
+    "distractors": [
+      "goggles",
+      "lane",
+      "towel",
+      "splash"
+    ],
+    "explanation": "Football is played on a pitch, and swimming takes place in a pool."
+  },
+  {
+    "id": "va106-13",
+    "subtest": "VA",
+    "difficulty": 1,
+    "relationship": "room-and-purpose",
+    "words": [
+      "kitchen",
+      "cooking",
+      "bedroom"
+    ],
+    "answer": "sleeping",
+    "distractors": [
+      "pillow",
+      "blanket",
+      "wardrobe",
+      "lamp"
+    ],
+    "explanation": "A kitchen is used for cooking, and a bedroom is used for sleeping."
+  },
+  {
+    "id": "va106-14",
+    "subtest": "VA",
+    "difficulty": 1,
+    "relationship": "vehicle-and-path",
+    "words": [
+      "train",
+      "railway",
+      "barge"
+    ],
+    "answer": "canal",
+    "distractors": [
+      "harbour",
+      "anchor",
+      "deck",
+      "sailor"
+    ],
+    "explanation": "A train travels along a railway, and a barge travels along a canal."
+  },
+  {
+    "id": "va106-15",
+    "subtest": "VA",
+    "difficulty": 1,
+    "relationship": "part-of-plant",
+    "words": [
+      "petal",
+      "flower",
+      "needle"
+    ],
+    "answer": "pine",
+    "distractors": [
+      "thread",
+      "forest",
+      "autumn",
+      "bark"
+    ],
+    "explanation": "A petal grows on a flower, and a needle grows on a pine."
+  },
+  {
+    "id": "va106-16",
+    "subtest": "VA",
+    "difficulty": 1,
+    "relationship": "body-part-and-sense",
+    "words": [
+      "nose",
+      "smell",
+      "tongue"
+    ],
+    "answer": "taste",
+    "distractors": [
+      "mouth",
+      "tooth",
+      "chew",
+      "swallow"
+    ],
+    "explanation": "The nose is the organ of smell, and the tongue is the organ of taste."
+  },
+  {
+    "id": "va106-17",
+    "subtest": "VA",
+    "difficulty": 1,
+    "relationship": "tool-and-fastener",
+    "words": [
+      "screwdriver",
+      "screw",
+      "spanner"
+    ],
+    "answer": "nut",
+    "distractors": [
+      "metal",
+      "toolbox",
+      "handle",
+      "garage"
+    ],
+    "explanation": "A screwdriver turns a screw, and a spanner turns a nut."
+  },
+  {
+    "id": "va106-18",
+    "subtest": "VA",
+    "difficulty": 1,
+    "relationship": "fruit-and-part",
+    "words": [
+      "peach",
+      "stone",
+      "apple"
+    ],
+    "answer": "core",
+    "distractors": [
+      "orchard",
+      "pie",
+      "tree",
+      "juice"
+    ],
+    "explanation": "A peach has a stone in the middle, and an apple has a core in the middle."
+  },
+  {
+    "id": "va106-19",
+    "subtest": "VA",
+    "difficulty": 1,
+    "relationship": "weather-and-clothing",
+    "words": [
+      "rain",
+      "raincoat",
+      "sunshine"
+    ],
+    "answer": "sunhat",
+    "distractors": [
+      "beach",
+      "cloud",
+      "summer",
+      "breeze"
+    ],
+    "explanation": "You wear a raincoat in the rain, and a sunhat in the sunshine."
+  },
+  {
+    "id": "va106-20",
+    "subtest": "VA",
+    "difficulty": 1,
+    "relationship": "animal-and-covering",
+    "words": [
+      "bird",
+      "feathers",
+      "fish"
+    ],
+    "answer": "scales",
+    "distractors": [
+      "fins",
+      "gills",
+      "ocean",
+      "tail"
+    ],
+    "explanation": "A bird is covered in feathers, and a fish is covered in scales."
+  },
+  {
+    "id": "va106-21",
+    "subtest": "VA",
+    "difficulty": 1,
+    "relationship": "musical-instrument-family",
+    "words": [
+      "violin",
+      "strings",
+      "flute"
+    ],
+    "answer": "woodwind",
+    "distractors": [
+      "orchestra",
+      "melody",
+      "concert",
+      "note"
+    ],
+    "explanation": "A violin belongs to the strings family, and a flute belongs to the woodwind family."
+  },
+  {
+    "id": "va106-22",
+    "subtest": "VA",
+    "difficulty": 1,
+    "relationship": "meal-and-time",
+    "words": [
+      "breakfast",
+      "morning",
+      "supper"
+    ],
+    "answer": "evening",
+    "distractors": [
+      "plate",
+      "table",
+      "hunger",
+      "kitchen"
+    ],
+    "explanation": "Breakfast is eaten in the morning, and supper is eaten in the evening."
+  },
+  {
+    "id": "va106-23",
+    "subtest": "VA",
+    "difficulty": 1,
+    "relationship": "vehicle-and-controller",
+    "words": [
+      "aeroplane",
+      "pilot",
+      "train"
+    ],
+    "answer": "driver",
+    "distractors": [
+      "station",
+      "ticket",
+      "carriage",
+      "platform"
+    ],
+    "explanation": "A pilot operates an aeroplane, and a driver operates a train."
+  },
+  {
+    "id": "va106-24",
+    "subtest": "VA",
+    "difficulty": 2,
+    "relationship": "geography-pair",
+    "words": [
+      "river",
+      "estuary",
+      "glacier"
+    ],
+    "answer": "moraine",
+    "distractors": [
+      "summit",
+      "snowfall",
+      "avalanche",
+      "icicle"
+    ],
+    "explanation": "An estuary forms where a river ends, and a moraine forms where a glacier deposits rock at its edge."
+  },
+  {
+    "id": "va106-25",
+    "subtest": "VA",
+    "difficulty": 2,
+    "relationship": "geography-pair",
+    "words": [
+      "volcano",
+      "lava",
+      "geyser"
+    ],
+    "answer": "steam",
+    "distractors": [
+      "rock",
+      "crater",
+      "mountain",
+      "ash"
+    ],
+    "explanation": "A volcano erupts lava, and a geyser erupts steam."
+  },
+  {
+    "id": "va106-26",
+    "subtest": "VA",
+    "difficulty": 2,
+    "relationship": "habitat",
+    "words": [
+      "beaver",
+      "lodge",
+      "badger"
+    ],
+    "answer": "sett",
+    "distractors": [
+      "stripe",
+      "woodland",
+      "claw",
+      "night"
+    ],
+    "explanation": "A beaver lives in a lodge, and a badger lives in a sett."
+  },
+  {
+    "id": "va106-27",
+    "subtest": "VA",
+    "difficulty": 2,
+    "relationship": "habitat",
+    "words": [
+      "bee",
+      "hive",
+      "ant"
+    ],
+    "answer": "nest",
+    "distractors": [
+      "colony",
+      "leaf",
+      "soil",
+      "queen"
+    ],
+    "explanation": "Bees live in a hive, and ants live in a nest."
+  },
+  {
+    "id": "va106-28",
+    "subtest": "VA",
+    "difficulty": 2,
+    "relationship": "material-source",
+    "words": [
+      "linen",
+      "flax",
+      "silk"
+    ],
+    "answer": "silkworm",
+    "distractors": [
+      "moth",
+      "loom",
+      "scarf",
+      "fabric"
+    ],
+    "explanation": "Linen is made from flax, and silk is produced by the silkworm."
+  },
+  {
+    "id": "va106-29",
+    "subtest": "VA",
+    "difficulty": 2,
+    "relationship": "material-source",
+    "words": [
+      "paper",
+      "wood pulp",
+      "glass"
+    ],
+    "answer": "sand",
+    "distractors": [
+      "window",
+      "bottle",
+      "mirror",
+      "kiln"
+    ],
+    "explanation": "Paper is made from wood pulp, and glass is made from sand."
+  },
+  {
+    "id": "va106-30",
+    "subtest": "VA",
+    "difficulty": 2,
+    "relationship": "food-and-source",
+    "words": [
+      "butter",
+      "cream",
+      "cider"
+    ],
+    "answer": "apples",
+    "distractors": [
+      "orchard",
+      "barrel",
+      "juice",
+      "vinegar"
+    ],
+    "explanation": "Butter is made from cream, and cider is made from apples."
+  },
+  {
+    "id": "va106-31",
+    "subtest": "VA",
+    "difficulty": 2,
+    "relationship": "food-and-source",
+    "words": [
+      "raisin",
+      "grape",
+      "prune"
+    ],
+    "answer": "plum",
+    "distractors": [
+      "orchard",
+      "jam",
+      "stone",
+      "basket"
+    ],
+    "explanation": "A raisin is a dried grape, and a prune is a dried plum."
+  },
+  {
+    "id": "va106-32",
+    "subtest": "VA",
+    "difficulty": 2,
+    "relationship": "part-of-building",
+    "words": [
+      "cellar",
+      "bottom",
+      "attic"
+    ],
+    "answer": "top",
+    "distractors": [
+      "stairs",
+      "roof",
+      "box",
+      "window"
+    ],
+    "explanation": "A cellar is at the bottom of a house, and an attic is at the top."
+  },
+  {
+    "id": "va106-33",
+    "subtest": "VA",
+    "difficulty": 2,
+    "relationship": "part-of-ship",
+    "words": [
+      "stern",
+      "back",
+      "port"
+    ],
+    "answer": "left",
+    "distractors": [
+      "harbour",
+      "sail",
+      "anchor",
+      "compass"
+    ],
+    "explanation": "Stern refers to the back of a ship, and port refers to the left side."
+  },
+  {
+    "id": "va106-34",
+    "subtest": "VA",
+    "difficulty": 2,
+    "relationship": "navigation",
+    "words": [
+      "latitude",
+      "equator",
+      "longitude"
+    ],
+    "answer": "prime meridian",
+    "distractors": [
+      "compass",
+      "globe",
+      "tropics",
+      "pole"
+    ],
+    "explanation": "Latitude is measured from the equator, and longitude is measured from the prime meridian."
+  },
+  {
+    "id": "va106-35",
+    "subtest": "VA",
+    "difficulty": 2,
+    "relationship": "astronomy",
+    "words": [
+      "Earth",
+      "orbit",
+      "moon"
+    ],
+    "answer": "satellite",
+    "distractors": [
+      "crater",
+      "tide",
+      "eclipse",
+      "night"
+    ],
+    "explanation": "Earth moves in an orbit around the Sun, and the moon is a natural satellite of Earth."
+  },
+  {
+    "id": "va106-36",
+    "subtest": "VA",
+    "difficulty": 2,
+    "relationship": "science-process",
+    "words": [
+      "liquid",
+      "evaporation",
+      "solid"
+    ],
+    "answer": "melting",
+    "distractors": [
+      "ice",
+      "heat",
+      "beaker",
+      "crystal"
+    ],
+    "explanation": "Evaporation turns a liquid into a gas, and melting turns a solid into a liquid."
+  },
+  {
+    "id": "va106-37",
+    "subtest": "VA",
+    "difficulty": 2,
+    "relationship": "science-organ",
+    "words": [
+      "heart",
+      "circulation",
+      "lungs"
+    ],
+    "answer": "respiration",
+    "distractors": [
+      "ribs",
+      "chest",
+      "oxygen",
+      "throat"
+    ],
+    "explanation": "The heart drives circulation, and the lungs carry out respiration."
+  },
+  {
+    "id": "va106-38",
+    "subtest": "VA",
+    "difficulty": 2,
+    "relationship": "science-part",
+    "words": [
+      "root",
+      "absorbs",
+      "leaf"
+    ],
+    "answer": "photosynthesises",
+    "distractors": [
+      "stem",
+      "petal",
+      "chlorophyll",
+      "soil"
+    ],
+    "explanation": "A root absorbs water and minerals, and a leaf photosynthesises food."
+  },
+  {
+    "id": "va106-39",
+    "subtest": "VA",
+    "difficulty": 2,
+    "relationship": "container-and-contents",
+    "words": [
+      "silo",
+      "grain",
+      "reservoir"
+    ],
+    "answer": "freshwater",
+    "distractors": [
+      "dam",
+      "pipe",
+      "valley",
+      "rain"
+    ],
+    "explanation": "A silo stores grain, and a reservoir stores freshwater."
+  },
+  {
+    "id": "va106-40",
+    "subtest": "VA",
+    "difficulty": 2,
+    "relationship": "container-and-contents",
+    "words": [
+      "sheath",
+      "dagger",
+      "holster"
+    ],
+    "answer": "pistol",
+    "distractors": [
+      "belt",
+      "leather",
+      "buckle",
+      "trigger"
+    ],
+    "explanation": "A sheath holds a dagger, and a holster holds a pistol."
+  },
+  {
+    "id": "va106-41",
+    "subtest": "VA",
+    "difficulty": 2,
+    "relationship": "book-part",
+    "words": [
+      "glossary",
+      "definitions",
+      "bibliography"
+    ],
+    "answer": "sources",
+    "distractors": [
+      "author",
+      "chapter",
+      "library",
+      "footnote"
+    ],
+    "explanation": "A glossary lists definitions, and a bibliography lists sources."
+  },
+  {
+    "id": "va106-42",
+    "subtest": "VA",
+    "difficulty": 2,
+    "relationship": "literature-genre",
+    "words": [
+      "biography",
+      "real life",
+      "fable"
+    ],
+    "answer": "moral",
+    "distractors": [
+      "animal",
+      "story",
+      "author",
+      "ending"
+    ],
+    "explanation": "A biography recounts a real life, and a fable teaches a moral."
+  },
+  {
+    "id": "va106-43",
+    "subtest": "VA",
+    "difficulty": 2,
+    "relationship": "music-term",
+    "words": [
+      "crescendo",
+      "louder",
+      "diminuendo"
+    ],
+    "answer": "softer",
+    "distractors": [
+      "faster",
+      "slower",
+      "higher",
+      "tempo"
+    ],
+    "explanation": "Crescendo means getting louder, and diminuendo means getting softer."
+  },
+  {
+    "id": "va106-44",
+    "subtest": "VA",
+    "difficulty": 2,
+    "relationship": "music-term",
+    "words": [
+      "allegro",
+      "fast",
+      "adagio"
+    ],
+    "answer": "slow",
+    "distractors": [
+      "loud",
+      "quiet",
+      "sharp",
+      "flat"
+    ],
+    "explanation": "Allegro means playing fast, and adagio means playing slow."
+  },
+  {
+    "id": "va106-45",
+    "subtest": "VA",
+    "difficulty": 2,
+    "relationship": "sport-scoring",
+    "words": [
+      "rugby",
+      "try",
+      "basketball"
+    ],
+    "answer": "basket",
+    "distractors": [
+      "court",
+      "hoop",
+      "dribble",
+      "referee"
+    ],
+    "explanation": "In rugby a main score is a try, and in basketball a main score is a basket."
+  },
+  {
+    "id": "va106-46",
+    "subtest": "VA",
+    "difficulty": 2,
+    "relationship": "sport-venue",
+    "words": [
+      "boxing",
+      "ring",
+      "ice hockey"
+    ],
+    "answer": "rink",
+    "distractors": [
+      "puck",
+      "stick",
+      "skates",
+      "goal"
+    ],
+    "explanation": "Boxing takes place in a ring, and ice hockey takes place on a rink."
+  },
+  {
+    "id": "va106-47",
+    "subtest": "VA",
+    "difficulty": 2,
+    "relationship": "art-medium",
+    "words": [
+      "watercolour",
+      "brush",
+      "charcoal"
+    ],
+    "answer": "stick",
+    "distractors": [
+      "paper",
+      "sketch",
+      "easel",
+      "frame"
+    ],
+    "explanation": "Watercolour is applied with a brush, and charcoal is drawn with a stick."
+  },
+  {
+    "id": "va106-48",
+    "subtest": "VA",
+    "difficulty": 2,
+    "relationship": "geometry-pair",
+    "words": [
+      "circle",
+      "circumference",
+      "polygon"
+    ],
+    "answer": "perimeter",
+    "distractors": [
+      "area",
+      "angle",
+      "vertex",
+      "diagonal"
+    ],
+    "explanation": "The distance around a circle is its circumference, and the distance around a polygon is its perimeter."
+  },
+  {
+    "id": "va106-49",
+    "subtest": "VA",
+    "difficulty": 2,
+    "relationship": "geometry-pair",
+    "words": [
+      "square",
+      "cube",
+      "circle"
+    ],
+    "answer": "sphere",
+    "distractors": [
+      "cylinder",
+      "cone",
+      "oval",
+      "radius"
+    ],
+    "explanation": "A cube is the three-dimensional counterpart of a square, and a sphere is the three-dimensional counterpart of a circle."
+  },
+  {
+    "id": "va106-50",
+    "subtest": "VA",
+    "difficulty": 2,
+    "relationship": "measurement-unit",
+    "words": [
+      "mass",
+      "kilogram",
+      "volume"
+    ],
+    "answer": "litre",
+    "distractors": [
+      "beaker",
+      "liquid",
+      "metre",
+      "scale"
+    ],
+    "explanation": "Mass is measured in kilograms, and volume is measured in litres."
+  },
+  {
+    "id": "va106-51",
+    "subtest": "VA",
+    "difficulty": 2,
+    "relationship": "measurement-unit",
+    "words": [
+      "temperature",
+      "celsius",
+      "angle"
+    ],
+    "answer": "degree",
+    "distractors": [
+      "protractor",
+      "triangle",
+      "compass",
+      "arc"
+    ],
+    "explanation": "Temperature is measured in degrees celsius, and an angle is measured in degrees."
+  },
+  {
+    "id": "va106-52",
+    "subtest": "VA",
+    "difficulty": 2,
+    "relationship": "clothing-and-craft",
+    "words": [
+      "knit",
+      "jumper",
+      "weave"
+    ],
+    "answer": "tapestry",
+    "distractors": [
+      "loom",
+      "thread",
+      "needle",
+      "pattern"
+    ],
+    "explanation": "You knit a jumper, and you weave a tapestry."
+  },
+  {
+    "id": "va106-53",
+    "subtest": "VA",
+    "difficulty": 2,
+    "relationship": "animal-defence",
+    "words": [
+      "skunk",
+      "spray",
+      "porcupine"
+    ],
+    "answer": "quills",
+    "distractors": [
+      "fur",
+      "burrow",
+      "forest",
+      "claws"
+    ],
+    "explanation": "A skunk defends itself with spray, and a porcupine defends itself with quills."
+  },
+  {
+    "id": "va106-54",
+    "subtest": "VA",
+    "difficulty": 2,
+    "relationship": "animal-behaviour",
+    "words": [
+      "bear",
+      "hibernation",
+      "swallow"
+    ],
+    "answer": "migration",
+    "distractors": [
+      "feather",
+      "nest",
+      "summer",
+      "cliff"
+    ],
+    "explanation": "A bear survives winter through hibernation, and a swallow survives winter through migration."
+  },
+  {
+    "id": "va106-55",
+    "subtest": "VA",
+    "difficulty": 2,
+    "relationship": "plant-category",
+    "words": [
+      "oak",
+      "deciduous",
+      "pine"
+    ],
+    "answer": "evergreen",
+    "distractors": [
+      "cone",
+      "needle",
+      "forest",
+      "timber"
+    ],
+    "explanation": "An oak is a deciduous tree, and a pine is an evergreen tree."
+  },
+  {
+    "id": "va106-56",
+    "subtest": "VA",
+    "difficulty": 2,
+    "relationship": "punctuation",
+    "words": [
+      "question mark",
+      "enquiry",
+      "exclamation mark"
+    ],
+    "answer": "emphasis",
+    "distractors": [
+      "sentence",
+      "comma",
+      "letter",
+      "speech"
+    ],
+    "explanation": "A question mark signals an enquiry, and an exclamation mark signals emphasis."
+  },
+  {
+    "id": "va106-57",
+    "subtest": "VA",
+    "difficulty": 3,
+    "relationship": "geography-feature",
+    "words": [
+      "archipelago",
+      "islands",
+      "range"
+    ],
+    "answer": "mountains",
+    "distractors": [
+      "summit",
+      "valley",
+      "glacier",
+      "ridge"
+    ],
+    "explanation": "An archipelago is a chain of islands, and a range is a chain of mountains."
+  },
+  {
+    "id": "va106-58",
+    "subtest": "VA",
+    "difficulty": 3,
+    "relationship": "geography-feature",
+    "words": [
+      "tributary",
+      "river",
+      "branch"
+    ],
+    "answer": "tree",
+    "distractors": [
+      "leaf",
+      "forest",
+      "trunk",
+      "root"
+    ],
+    "explanation": "A tributary feeds into a larger river, just as a branch extends from a tree."
+  },
+  {
+    "id": "va106-59",
+    "subtest": "VA",
+    "difficulty": 3,
+    "relationship": "science-pair",
+    "words": [
+      "herbivore",
+      "plants",
+      "carnivore"
+    ],
+    "answer": "meat",
+    "distractors": [
+      "predator",
+      "teeth",
+      "prey",
+      "jungle"
+    ],
+    "explanation": "A herbivore eats plants, and a carnivore eats meat."
+  },
+  {
+    "id": "va106-60",
+    "subtest": "VA",
+    "difficulty": 3,
+    "relationship": "science-pair",
+    "words": [
+      "conductor",
+      "allows",
+      "insulator"
+    ],
+    "answer": "blocks",
+    "distractors": [
+      "wire",
+      "circuit",
+      "plastic",
+      "metal"
+    ],
+    "explanation": "A conductor allows electricity or heat to pass, and an insulator blocks it."
+  },
+  {
+    "id": "va106-61",
+    "subtest": "VA",
+    "difficulty": 3,
+    "relationship": "science-pair",
+    "words": [
+      "solution",
+      "dissolved",
+      "suspension"
+    ],
+    "answer": "floating",
+    "distractors": [
+      "beaker",
+      "liquid",
+      "filter",
+      "powder"
+    ],
+    "explanation": "In a solution particles are dissolved, whereas in a suspension solid particles remain floating in the liquid."
+  },
+  {
+    "id": "va106-62",
+    "subtest": "VA",
+    "difficulty": 3,
+    "relationship": "science-pair",
+    "words": [
+      "artery",
+      "away from heart",
+      "vein"
+    ],
+    "answer": "towards heart",
+    "distractors": [
+      "blood",
+      "pulse",
+      "oxygen",
+      "valve"
+    ],
+    "explanation": "An artery carries blood away from the heart, and a vein carries blood towards the heart."
+  },
+  {
+    "id": "va106-63",
+    "subtest": "VA",
+    "difficulty": 3,
+    "relationship": "science-pair",
+    "words": [
+      "producer",
+      "plant",
+      "decomposer"
+    ],
+    "answer": "fungus",
+    "distractors": [
+      "soil",
+      "predator",
+      "sunlight",
+      "forest"
+    ],
+    "explanation": "In a food web, a plant is a producer and a fungus is a decomposer."
+  },
+  {
+    "id": "va106-64",
+    "subtest": "VA",
+    "difficulty": 3,
+    "relationship": "literature-device",
+    "words": [
+      "simile",
+      "comparison",
+      "onomatopoeia"
+    ],
+    "answer": "sound",
+    "distractors": [
+      "rhyme",
+      "poem",
+      "rhythm",
+      "stanza"
+    ],
+    "explanation": "A simile creates a comparison, and onomatopoeia imitates a sound."
+  },
+  {
+    "id": "va106-65",
+    "subtest": "VA",
+    "difficulty": 3,
+    "relationship": "literature-role",
+    "words": [
+      "protagonist",
+      "hero",
+      "antagonist"
+    ],
+    "answer": "opponent",
+    "distractors": [
+      "author",
+      "narrator",
+      "reader",
+      "chapter"
+    ],
+    "explanation": "The protagonist is the main hero of a story, and the antagonist is the main opponent."
+  },
+  {
+    "id": "va106-66",
+    "subtest": "VA",
+    "difficulty": 3,
+    "relationship": "grammar-pair",
+    "words": [
+      "noun",
+      "names",
+      "adjective"
+    ],
+    "answer": "describes",
+    "distractors": [
+      "sentence",
+      "verb",
+      "letter",
+      "clause"
+    ],
+    "explanation": "A noun names a person, place or thing, and an adjective describes a noun."
+  },
+  {
+    "id": "va106-67",
+    "subtest": "VA",
+    "difficulty": 3,
+    "relationship": "grammar-pair",
+    "words": [
+      "prefix",
+      "beginning",
+      "suffix"
+    ],
+    "answer": "ending",
+    "distractors": [
+      "root",
+      "word",
+      "vowel",
+      "syllable"
+    ],
+    "explanation": "A prefix is added to the beginning of a word, and a suffix is added to the ending."
+  },
+  {
+    "id": "va106-68",
+    "subtest": "VA",
+    "difficulty": 3,
+    "relationship": "government-pair",
+    "words": [
+      "monarchy",
+      "king",
+      "republic"
+    ],
+    "answer": "president",
+    "distractors": [
+      "parliament",
+      "crown",
+      "election",
+      "law"
+    ],
+    "explanation": "A monarchy is headed by a king or queen, and a republic is headed by a president."
+  },
+  {
+    "id": "va106-69",
+    "subtest": "VA",
+    "difficulty": 3,
+    "relationship": "law-pair",
+    "words": [
+      "prosecution",
+      "accuses",
+      "defence"
+    ],
+    "answer": "protects",
+    "distractors": [
+      "judge",
+      "jury",
+      "courtroom",
+      "witness"
+    ],
+    "explanation": "In court, the prosecution accuses the defendant, and the defence protects them."
+  },
+  {
+    "id": "va106-70",
+    "subtest": "VA",
+    "difficulty": 3,
+    "relationship": "architecture-pair",
+    "words": [
+      "pillar",
+      "supports",
+      "arch"
+    ],
+    "answer": "spans",
+    "distractors": [
+      "bridge",
+      "stone",
+      "wall",
+      "ceiling"
+    ],
+    "explanation": "A pillar supports weight vertically, and an arch spans an open space."
+  },
+  {
+    "id": "va106-71",
+    "subtest": "VA",
+    "difficulty": 3,
+    "relationship": "map-pair",
+    "words": [
+      "contour line",
+      "elevation",
+      "isobar"
+    ],
+    "answer": "air pressure",
+    "distractors": [
+      "weather",
+      "rainfall",
+      "wind",
+      "climate"
+    ],
+    "explanation": "A contour line joins points of equal elevation, and an isobar joins points of equal air pressure."
+  },
+  {
+    "id": "va106-72",
+    "subtest": "VA",
+    "difficulty": 3,
+    "relationship": "astronomy-pair",
+    "words": [
+      "solar eclipse",
+      "moon blocks sun",
+      "lunar eclipse"
+    ],
+    "answer": "earth blocks sun",
+    "distractors": [
+      "shadow",
+      "orbit",
+      "night",
+      "tide"
+    ],
+    "explanation": "In a solar eclipse the moon blocks the sun, and in a lunar eclipse the earth blocks the sun from reaching the moon."
+  },
+  {
+    "id": "va106-73",
+    "subtest": "VA",
+    "difficulty": 3,
+    "relationship": "history-source",
+    "words": [
+      "diary",
+      "primary source",
+      "textbook"
+    ],
+    "answer": "secondary source",
+    "distractors": [
+      "historian",
+      "library",
+      "museum",
+      "timeline"
+    ],
+    "explanation": "A diary is a primary source, and a textbook is a secondary source."
+  },
+  {
+    "id": "va106-74",
+    "subtest": "VA",
+    "difficulty": 3,
+    "relationship": "economics-pair",
+    "words": [
+      "import",
+      "bring in",
+      "export"
+    ],
+    "answer": "send out",
+    "distractors": [
+      "harbour",
+      "cargo",
+      "trade",
+      "tariff"
+    ],
+    "explanation": "To import is to bring goods in, and to export is to send goods out."
+  },
+  {
+    "id": "va106-75",
+    "subtest": "VA",
+    "difficulty": 3,
+    "relationship": "economics-pair",
+    "words": [
+      "inflation",
+      "rising prices",
+      "recession"
+    ],
+    "answer": "shrinking economy",
+    "distractors": [
+      "bank",
+      "currency",
+      "budget",
+      "tax"
+    ],
+    "explanation": "Inflation is a period of rising prices, and a recession is a period of a shrinking economy."
+  },
+  {
+    "id": "va106-76",
+    "subtest": "VA",
+    "difficulty": 3,
+    "relationship": "music-pair",
+    "words": [
+      "solo",
+      "one",
+      "duet"
+    ],
+    "answer": "two",
+    "distractors": [
+      "choir",
+      "quartet",
+      "trio",
+      "stage"
+    ],
+    "explanation": "A solo is performed by one musician, and a duet is performed by two."
+  },
+  {
+    "id": "va106-77",
+    "subtest": "VA",
+    "difficulty": 3,
+    "relationship": "art-pair",
+    "words": [
+      "portrait",
+      "person",
+      "landscape"
+    ],
+    "answer": "scenery",
+    "distractors": [
+      "canvas",
+      "brush",
+      "frame",
+      "gallery"
+    ],
+    "explanation": "A portrait depicts a person, and a landscape depicts scenery."
+  },
+  {
+    "id": "va106-78",
+    "subtest": "VA",
+    "difficulty": 3,
+    "relationship": "stage-pair",
+    "words": [
+      "monologue",
+      "one speaker",
+      "dialogue"
+    ],
+    "answer": "two speakers",
+    "distractors": [
+      "script",
+      "theatre",
+      "audience",
+      "curtain"
+    ],
+    "explanation": "A monologue is spoken by one speaker, and a dialogue is spoken between two speakers."
+  }
+]

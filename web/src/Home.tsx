@@ -13,7 +13,7 @@ export function Home() {
   const { running, continue: left } = state ?? {};
   return (
     <>
-      <h1>CAT4 Level F Prep</h1>
+      <h1>CAT4 Level E Prep</h1>
       {running && (
         <p className="notice">
           Mock {running.mock}: the clock is running on {getSubtest(running.subtest).name}.{' '}

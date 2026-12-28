@@ -1,0 +1,1402 @@
+[
+  {
+    "id": "vc107-01",
+    "subtest": "VC",
+    "difficulty": 1,
+    "relationship": "very-fast",
+    "domain": "language",
+    "words": [
+      "swift",
+      "rapid",
+      "speedy"
+    ],
+    "answer": "brisk",
+    "distractors": [
+      "steady",
+      "heavy",
+      "quiet",
+      "careful"
+    ],
+    "explanation": "All describe moving or happening quickly, as brisk does. Steady, heavy, quiet and careful do not mean fast."
+  },
+  {
+    "id": "vc107-02",
+    "subtest": "VC",
+    "difficulty": 1,
+    "relationship": "very-old",
+    "domain": "language",
+    "words": [
+      "ancient",
+      "aged",
+      "elderly"
+    ],
+    "answer": "antique",
+    "distractors": [
+      "modern",
+      "fresh",
+      "recent",
+      "youthful"
+    ],
+    "explanation": "All describe something very old, as antique does. Modern, fresh, recent and youthful mean new or young."
+  },
+  {
+    "id": "vc107-03",
+    "subtest": "VC",
+    "difficulty": 1,
+    "relationship": "brave",
+    "domain": "language",
+    "words": [
+      "bold",
+      "daring",
+      "fearless"
+    ],
+    "answer": "courageous",
+    "distractors": [
+      "reckless",
+      "noisy",
+      "stubborn",
+      "proud"
+    ],
+    "explanation": "All describe showing bravery, as courageous does. Reckless means careless of danger, and stubborn, noisy and proud are different traits."
+  },
+  {
+    "id": "vc107-04",
+    "subtest": "VC",
+    "difficulty": 1,
+    "relationship": "bright-and-shining",
+    "domain": "language",
+    "words": [
+      "gleaming",
+      "glowing",
+      "sparkling"
+    ],
+    "answer": "shimmering",
+    "distractors": [
+      "shadowy",
+      "dusty",
+      "misty",
+      "wooden"
+    ],
+    "explanation": "All describe giving off or reflecting bright light, as shimmering does. Shadowy and misty reduce light, and dusty and wooden are not about brightness."
+  },
+  {
+    "id": "vc107-05",
+    "subtest": "VC",
+    "difficulty": 1,
+    "relationship": "very-cold",
+    "domain": "language",
+    "words": [
+      "icy",
+      "frosty",
+      "freezing"
+    ],
+    "answer": "chilly",
+    "distractors": [
+      "humid",
+      "stuffy",
+      "tepid",
+      "mild"
+    ],
+    "explanation": "All describe low temperatures, as chilly does. Humid, stuffy, tepid and mild are warm or damp."
+  },
+  {
+    "id": "vc107-06",
+    "subtest": "VC",
+    "difficulty": 1,
+    "relationship": "very-hot",
+    "domain": "language",
+    "words": [
+      "boiling",
+      "scorching",
+      "sweltering"
+    ],
+    "answer": "blistering",
+    "distractors": [
+      "breezy",
+      "lukewarm",
+      "cool",
+      "damp"
+    ],
+    "explanation": "All describe intense heat, as blistering does. Lukewarm is only slightly warm, and breezy, cool and damp are not hot."
+  },
+  {
+    "id": "vc107-07",
+    "subtest": "VC",
+    "difficulty": 1,
+    "relationship": "very-loud",
+    "domain": "language",
+    "words": [
+      "deafening",
+      "thunderous",
+      "booming"
+    ],
+    "answer": "earsplitting",
+    "distractors": [
+      "hushed",
+      "melodic",
+      "distant",
+      "gentle"
+    ],
+    "explanation": "All describe extremely loud noise, as earsplitting does. Hushed and gentle are quiet, and melodic and distant need not be loud."
+  },
+  {
+    "id": "vc107-08",
+    "subtest": "VC",
+    "difficulty": 1,
+    "relationship": "very-quiet",
+    "domain": "language",
+    "words": [
+      "silent",
+      "hushed",
+      "muted"
+    ],
+    "answer": "inaudible",
+    "distractors": [
+      "shrill",
+      "harsh",
+      "lively",
+      "rhythmic"
+    ],
+    "explanation": "All describe very little or no sound, as inaudible does. Shrill and harsh are unpleasant sounds, and lively and rhythmic are not quiet."
+  },
+  {
+    "id": "vc107-09",
+    "subtest": "VC",
+    "difficulty": 1,
+    "relationship": "break-apart",
+    "domain": "language",
+    "words": [
+      "smash",
+      "shatter",
+      "fracture"
+    ],
+    "answer": "crack",
+    "distractors": [
+      "mend",
+      "glue",
+      "polish",
+      "bend"
+    ],
+    "explanation": "All mean to break or split a solid object, as crack does. Bending changes shape without breaking, and mending and gluing join pieces."
+  },
+  {
+    "id": "vc107-10",
+    "subtest": "VC",
+    "difficulty": 1,
+    "relationship": "join-together",
+    "domain": "language",
+    "words": [
+      "connect",
+      "link",
+      "attach"
+    ],
+    "answer": "fasten",
+    "distractors": [
+      "divide",
+      "scatter",
+      "remove",
+      "loosen"
+    ],
+    "explanation": "All mean to join or fix things together, as fasten does. The others separate or undo."
+  },
+  {
+    "id": "vc107-11",
+    "subtest": "VC",
+    "difficulty": 1,
+    "relationship": "protect-from-harm",
+    "domain": "language",
+    "words": [
+      "guard",
+      "shield",
+      "defend"
+    ],
+    "answer": "shelter",
+    "distractors": [
+      "attack",
+      "abandon",
+      "expose",
+      "challenge"
+    ],
+    "explanation": "All mean to keep someone or something safe from harm, as shelter does. Attacking, abandoning and exposing put something at risk."
+  },
+  {
+    "id": "vc107-12",
+    "subtest": "VC",
+    "difficulty": 1,
+    "relationship": "help-someone",
+    "domain": "language",
+    "words": [
+      "assist",
+      "aid",
+      "support"
+    ],
+    "answer": "back",
+    "distractors": [
+      "hinder",
+      "block",
+      "oppose",
+      "ignore"
+    ],
+    "explanation": "All mean to help or stand behind someone, as back does. Hindering, blocking and opposing make things harder."
+  },
+  {
+    "id": "vc107-13",
+    "subtest": "VC",
+    "difficulty": 1,
+    "relationship": "give-an-order",
+    "domain": "language",
+    "words": [
+      "command",
+      "instruct",
+      "direct"
+    ],
+    "answer": "order",
+    "distractors": [
+      "request",
+      "beg",
+      "suggest",
+      "wonder"
+    ],
+    "explanation": "All mean to tell someone with authority what to do, as order does. Requesting, begging and suggesting do not carry authority."
+  },
+  {
+    "id": "vc107-14",
+    "subtest": "VC",
+    "difficulty": 1,
+    "relationship": "ask-a-question",
+    "domain": "language",
+    "words": [
+      "enquire",
+      "question",
+      "query"
+    ],
+    "answer": "quiz",
+    "distractors": [
+      "answer",
+      "declare",
+      "boast",
+      "explain"
+    ],
+    "explanation": "All mean to ask questions in order to find out something, as quiz does. Answering, declaring and explaining give information instead."
+  },
+  {
+    "id": "vc107-15",
+    "subtest": "VC",
+    "difficulty": 1,
+    "relationship": "make-clean",
+    "domain": "language",
+    "words": [
+      "wash",
+      "scrub",
+      "rinse"
+    ],
+    "answer": "scour",
+    "distractors": [
+      "stain",
+      "smudge",
+      "clutter",
+      "paint"
+    ],
+    "explanation": "All mean to clean something thoroughly, as scour does. Staining and smudging make things dirty."
+  },
+  {
+    "id": "vc107-16",
+    "subtest": "VC",
+    "difficulty": 1,
+    "relationship": "start-something",
+    "domain": "language",
+    "words": [
+      "begin",
+      "launch",
+      "commence"
+    ],
+    "answer": "initiate",
+    "distractors": [
+      "finish",
+      "pause",
+      "cancel",
+      "repeat"
+    ],
+    "explanation": "All mean to start something going, as initiate does. Finishing and cancelling end it, and pausing stops it for a while."
+  },
+  {
+    "id": "vc107-17",
+    "subtest": "VC",
+    "difficulty": 1,
+    "relationship": "end-something",
+    "domain": "language",
+    "words": [
+      "finish",
+      "conclude",
+      "complete"
+    ],
+    "answer": "terminate",
+    "distractors": [
+      "begin",
+      "extend",
+      "delay",
+      "plan"
+    ],
+    "explanation": "All mean to bring something to an end, as terminate does. Extending makes it longer and delaying only puts it off."
+  },
+  {
+    "id": "vc107-18",
+    "subtest": "VC",
+    "difficulty": 1,
+    "relationship": "medical-workers",
+    "domain": "work",
+    "words": [
+      "doctor",
+      "nurse",
+      "surgeon"
+    ],
+    "answer": "paramedic",
+    "distractors": [
+      "lawyer",
+      "architect",
+      "librarian",
+      "plumber"
+    ],
+    "explanation": "All are healthcare professionals who treat patients, as a paramedic is. The others work outside medicine."
+  },
+  {
+    "id": "vc107-19",
+    "subtest": "VC",
+    "difficulty": 1,
+    "relationship": "family-relatives",
+    "domain": "groups",
+    "words": [
+      "uncle",
+      "aunt",
+      "cousin"
+    ],
+    "answer": "nephew",
+    "distractors": [
+      "neighbour",
+      "colleague",
+      "classmate",
+      "stranger"
+    ],
+    "explanation": "All are members of an extended family, as a nephew is. Neighbours, colleagues, classmates and strangers are not relatives."
+  },
+  {
+    "id": "vc107-20",
+    "subtest": "VC",
+    "difficulty": 1,
+    "relationship": "royalty-titles",
+    "domain": "groups",
+    "words": [
+      "king",
+      "queen",
+      "prince"
+    ],
+    "answer": "duchess",
+    "distractors": [
+      "mayor",
+      "judge",
+      "captain",
+      "teacher"
+    ],
+    "explanation": "All are hereditary royal or noble titles, as duchess is. Mayors, judges, captains and teachers hold appointed or elected jobs."
+  },
+  {
+    "id": "vc107-21",
+    "subtest": "VC",
+    "difficulty": 1,
+    "relationship": "ways-of-laughing",
+    "domain": "language",
+    "words": [
+      "snicker",
+      "chuckle",
+      "cackle"
+    ],
+    "answer": "guffaw",
+    "distractors": [
+      "sigh",
+      "groan",
+      "yawn",
+      "whimper"
+    ],
+    "explanation": "All are ways of laughing, as guffaw is. Sighing, groaning, yawning and whimpering express tiredness or sadness."
+  },
+  {
+    "id": "vc107-22",
+    "subtest": "VC",
+    "difficulty": 2,
+    "relationship": "very-clear-speech-or-writing",
+    "domain": "language",
+    "words": [
+      "clear",
+      "lucid",
+      "plain"
+    ],
+    "answer": "explicit",
+    "distractors": [
+      "vague",
+      "lengthy",
+      "polite",
+      "dramatic"
+    ],
+    "explanation": "All mean easy to understand with no confusion, as explicit does. Vague is unclear, and lengthy, polite and dramatic need not be clear."
+  },
+  {
+    "id": "vc107-23",
+    "subtest": "VC",
+    "difficulty": 2,
+    "relationship": "unclear-meaning",
+    "domain": "language",
+    "words": [
+      "vague",
+      "ambiguous",
+      "hazy"
+    ],
+    "answer": "unclear",
+    "distractors": [
+      "false",
+      "brief",
+      "boring",
+      "secret"
+    ],
+    "explanation": "All describe something that is not sharply defined or easy to make out, as unclear does. Something brief or secret can still be completely clear."
+  },
+  {
+    "id": "vc107-24",
+    "subtest": "VC",
+    "difficulty": 2,
+    "relationship": "hard-to-break",
+    "domain": "language",
+    "words": [
+      "sturdy",
+      "robust",
+      "resilient"
+    ],
+    "answer": "durable",
+    "distractors": [
+      "heavy",
+      "shiny",
+      "expensive",
+      "modern"
+    ],
+    "explanation": "All describe something strong and able to withstand wear or pressure, as durable does. Heavy, shiny and expensive things can still be fragile."
+  },
+  {
+    "id": "vc107-25",
+    "subtest": "VC",
+    "difficulty": 2,
+    "relationship": "easy-to-break",
+    "domain": "language",
+    "words": [
+      "fragile",
+      "brittle",
+      "delicate"
+    ],
+    "answer": "flimsy",
+    "distractors": [
+      "lightweight",
+      "tiny",
+      "cheap",
+      "smooth"
+    ],
+    "explanation": "All describe something easily broken or damaged, as flimsy does. Lightweight, tiny and smooth objects can still be very strong."
+  },
+  {
+    "id": "vc107-26",
+    "subtest": "VC",
+    "difficulty": 2,
+    "relationship": "willing-to-bend",
+    "domain": "language",
+    "words": [
+      "flexible",
+      "pliable",
+      "bendy"
+    ],
+    "answer": "supple",
+    "distractors": [
+      "soft",
+      "hollow",
+      "slippery",
+      "thin"
+    ],
+    "explanation": "All describe something that bends easily without snapping, as supple does. Soft, hollow, slippery and thin do not necessarily mean flexible."
+  },
+  {
+    "id": "vc107-27",
+    "subtest": "VC",
+    "difficulty": 2,
+    "relationship": "unwilling-to-bend",
+    "domain": "language",
+    "words": [
+      "rigid",
+      "stiff",
+      "inflexible"
+    ],
+    "answer": "unyielding",
+    "distractors": [
+      "rough",
+      "heavy",
+      "blunt",
+      "cold"
+    ],
+    "explanation": "All describe something that refuses to bend or give way, as unyielding does. Rough, heavy, blunt and cold are different physical qualities."
+  },
+  {
+    "id": "vc107-28",
+    "subtest": "VC",
+    "difficulty": 2,
+    "relationship": "real-and-genuine",
+    "domain": "language",
+    "words": [
+      "genuine",
+      "authentic",
+      "real"
+    ],
+    "answer": "legitimate",
+    "distractors": [
+      "ancient",
+      "valuable",
+      "rare",
+      "popular"
+    ],
+    "explanation": "All mean true and not fake, as legitimate does. Rare, ancient and popular things can still be copied or forged."
+  },
+  {
+    "id": "vc107-29",
+    "subtest": "VC",
+    "difficulty": 2,
+    "relationship": "fake-not-real",
+    "domain": "language",
+    "words": [
+      "counterfeit",
+      "forged",
+      "bogus"
+    ],
+    "answer": "imitation",
+    "distractors": [
+      "damaged",
+      "outdated",
+      "borrowed",
+      "hidden"
+    ],
+    "explanation": "All describe something made to pass as genuine when it is not, as imitation does. Damaged, outdated and borrowed items can still be genuine."
+  },
+  {
+    "id": "vc107-30",
+    "subtest": "VC",
+    "difficulty": 2,
+    "relationship": "needed-essential",
+    "domain": "language",
+    "words": [
+      "vital",
+      "essential",
+      "crucial"
+    ],
+    "answer": "indispensable",
+    "distractors": [
+      "helpful",
+      "common",
+      "popular",
+      "urgent"
+    ],
+    "explanation": "All mean absolutely necessary, as indispensable does. Helpful and popular things can be done without, and urgent means needing quick action."
+  },
+  {
+    "id": "vc107-31",
+    "subtest": "VC",
+    "difficulty": 2,
+    "relationship": "not-important",
+    "domain": "language",
+    "words": [
+      "trivial",
+      "minor",
+      "petty"
+    ],
+    "answer": "insignificant",
+    "distractors": [
+      "brief",
+      "quiet",
+      "scarce",
+      "unusual"
+    ],
+    "explanation": "All mean of very little importance, as insignificant does. Brief, quiet and unusual things can still be very important."
+  },
+  {
+    "id": "vc107-32",
+    "subtest": "VC",
+    "difficulty": 2,
+    "relationship": "likely-to-happen-soon",
+    "domain": "language",
+    "words": [
+      "imminent",
+      "impending",
+      "approaching"
+    ],
+    "answer": "looming",
+    "distractors": [
+      "distant",
+      "possible",
+      "uncertain",
+      "annual"
+    ],
+    "explanation": "All describe an event about to happen very soon, as looming does. Possible and uncertain events may never happen, and distant ones are far off."
+  },
+  {
+    "id": "vc107-33",
+    "subtest": "VC",
+    "difficulty": 2,
+    "relationship": "happening-by-chance",
+    "domain": "language",
+    "words": [
+      "random",
+      "accidental",
+      "unplanned"
+    ],
+    "answer": "fortuitous",
+    "distractors": [
+      "frequent",
+      "unusual",
+      "sudden",
+      "secret"
+    ],
+    "explanation": "All describe something occurring by chance rather than design, as fortuitous does. Frequent, sudden and secret events can be carefully planned."
+  },
+  {
+    "id": "vc107-34",
+    "subtest": "VC",
+    "difficulty": 2,
+    "relationship": "done-on-purpose",
+    "domain": "language",
+    "words": [
+      "deliberate",
+      "intentional",
+      "planned"
+    ],
+    "answer": "calculated",
+    "distractors": [
+      "careful",
+      "quick",
+      "repeated",
+      "obvious"
+    ],
+    "explanation": "All describe actions done on purpose rather than by accident, as calculated does. Quick, repeated and obvious things can still happen accidentally."
+  },
+  {
+    "id": "vc107-35",
+    "subtest": "VC",
+    "difficulty": 2,
+    "relationship": "full-of-danger",
+    "domain": "language",
+    "words": [
+      "perilous",
+      "hazardous",
+      "risky"
+    ],
+    "answer": "treacherous",
+    "distractors": [
+      "frightening",
+      "exciting",
+      "unfamiliar",
+      "difficult"
+    ],
+    "explanation": "All describe something full of hidden or serious danger, as treacherous does. Something difficult or unfamiliar need not be dangerous."
+  },
+  {
+    "id": "vc107-36",
+    "subtest": "VC",
+    "difficulty": 2,
+    "relationship": "safe-from-harm",
+    "domain": "language",
+    "words": [
+      "harmless",
+      "safe",
+      "innocuous"
+    ],
+    "answer": "benign",
+    "distractors": [
+      "gentle",
+      "tiny",
+      "silent",
+      "familiar"
+    ],
+    "explanation": "All describe something that causes no harm, as benign does. Tiny, silent and familiar things can still be dangerous."
+  },
+  {
+    "id": "vc107-37",
+    "subtest": "VC",
+    "difficulty": 2,
+    "relationship": "make-calm-or-less-intense",
+    "domain": "language",
+    "words": [
+      "subside",
+      "abate",
+      "die down"
+    ],
+    "answer": "slacken",
+    "distractors": [
+      "erupt",
+      "persist",
+      "linger",
+      "repeat"
+    ],
+    "explanation": "All mean to grow less intense or strong, as slacken does. Persisting and lingering mean continuing, and erupting means bursting out."
+  },
+  {
+    "id": "vc107-38",
+    "subtest": "VC",
+    "difficulty": 2,
+    "relationship": "make-more-intense",
+    "domain": "language",
+    "words": [
+      "intensify",
+      "escalate",
+      "heighten"
+    ],
+    "answer": "mount",
+    "distractors": [
+      "steady",
+      "pause",
+      "divide",
+      "replace"
+    ],
+    "explanation": "All mean to grow stronger or more serious, as mount does. Steadying keeps things level and pausing stops them."
+  },
+  {
+    "id": "vc107-39",
+    "subtest": "VC",
+    "difficulty": 2,
+    "relationship": "prove-true",
+    "domain": "language",
+    "words": [
+      "confirm",
+      "verify",
+      "corroborate"
+    ],
+    "answer": "substantiate",
+    "distractors": [
+      "claim",
+      "guess",
+      "suspect",
+      "argue"
+    ],
+    "explanation": "All mean to show with evidence that something is true, as substantiate does. Claiming, guessing and suspecting offer no proof."
+  },
+  {
+    "id": "vc107-40",
+    "subtest": "VC",
+    "difficulty": 2,
+    "relationship": "think-deeply",
+    "domain": "language",
+    "words": [
+      "ponder",
+      "contemplate",
+      "reflect"
+    ],
+    "answer": "muse",
+    "distractors": [
+      "decide",
+      "announce",
+      "forget",
+      "glance"
+    ],
+    "explanation": "All mean to think quietly and deeply about something, as muse does. Deciding ends the thinking, and announcing speaks out loud."
+  },
+  {
+    "id": "vc107-41",
+    "subtest": "VC",
+    "difficulty": 2,
+    "relationship": "guess-without-full-proof",
+    "domain": "language",
+    "words": [
+      "speculate",
+      "surmise",
+      "conjecture"
+    ],
+    "answer": "hypothesise",
+    "distractors": [
+      "prove",
+      "measure",
+      "witness",
+      "record"
+    ],
+    "explanation": "All mean to form a theory or guess without complete proof, as hypothesise does. Proving, measuring and witnessing rely on direct evidence."
+  },
+  {
+    "id": "vc107-42",
+    "subtest": "VC",
+    "difficulty": 2,
+    "relationship": "hide-from-view",
+    "domain": "language",
+    "words": [
+      "conceal",
+      "shroud",
+      "cloak"
+    ],
+    "answer": "disguise",
+    "distractors": [
+      "display",
+      "reveal",
+      "polish",
+      "inspect"
+    ],
+    "explanation": "All mean to keep something hidden or hard to recognise, as disguise does. Displaying and revealing bring it into view."
+  },
+  {
+    "id": "vc107-43",
+    "subtest": "VC",
+    "difficulty": 2,
+    "relationship": "stop-from-happening",
+    "domain": "language",
+    "words": [
+      "prevent",
+      "thwart",
+      "block"
+    ],
+    "answer": "avert",
+    "distractors": [
+      "delay",
+      "ignore",
+      "report",
+      "permit"
+    ],
+    "explanation": "All mean to stop something unwanted from happening, as avert does. Delaying only puts it off and permitting allows it."
+  },
+  {
+    "id": "vc107-44",
+    "subtest": "VC",
+    "difficulty": 2,
+    "relationship": "give-way-to-pressure",
+    "domain": "language",
+    "words": [
+      "yield",
+      "surrender",
+      "submit"
+    ],
+    "answer": "capitulate",
+    "distractors": [
+      "resist",
+      "protest",
+      "retreat",
+      "hesitate"
+    ],
+    "explanation": "All mean to give in to someone else's control or demand, as capitulate does. Resisting and protesting oppose it, and hesitating only pauses."
+  },
+  {
+    "id": "vc107-45",
+    "subtest": "VC",
+    "difficulty": 2,
+    "relationship": "short-journey-or-trip",
+    "domain": "everyday",
+    "words": [
+      "excursion",
+      "outing",
+      "jaunt"
+    ],
+    "answer": "day trip",
+    "distractors": [
+      "migration",
+      "emigration",
+      "commute",
+      "voyage"
+    ],
+    "explanation": "All are short journeys made for pleasure, as a day trip is. A commute is for work, migration is moving home and a voyage is a long sea journey."
+  },
+  {
+    "id": "vc107-46",
+    "subtest": "VC",
+    "difficulty": 2,
+    "relationship": "long-difficult-journey",
+    "domain": "everyday",
+    "words": [
+      "expedition",
+      "odyssey",
+      "trek"
+    ],
+    "answer": "pilgrimage",
+    "distractors": [
+      "stroll",
+      "errand",
+      "commute",
+      "detour"
+    ],
+    "explanation": "All are long, purposeful journeys, as a pilgrimage is. Strolls, errands and commutes are short everyday trips."
+  },
+  {
+    "id": "vc107-47",
+    "subtest": "VC",
+    "difficulty": 2,
+    "relationship": "people-who-travel",
+    "domain": "groups",
+    "words": [
+      "explorer",
+      "voyager",
+      "wayfarer"
+    ],
+    "answer": "wanderer",
+    "distractors": [
+      "resident",
+      "settler",
+      "tenant",
+      "host"
+    ],
+    "explanation": "All are people who travel from place to place, as a wanderer does. Residents, settlers, tenants and hosts stay in one place."
+  },
+  {
+    "id": "vc107-48",
+    "subtest": "VC",
+    "difficulty": 2,
+    "relationship": "written-lists",
+    "domain": "communication",
+    "words": [
+      "catalogue",
+      "inventory",
+      "directory"
+    ],
+    "answer": "index",
+    "distractors": [
+      "essay",
+      "speech",
+      "diary",
+      "novel"
+    ],
+    "explanation": "All are organised lists of items, names or topics for reference, as an index is. Essays, speeches, diaries and novels are continuous prose."
+  },
+  {
+    "id": "vc107-49",
+    "subtest": "VC",
+    "difficulty": 2,
+    "relationship": "types-of-law-or-rule",
+    "domain": "law",
+    "words": [
+      "statute",
+      "bylaw",
+      "regulation"
+    ],
+    "answer": "directive",
+    "distractors": [
+      "custom",
+      "habit",
+      "rumour",
+      "suggestion"
+    ],
+    "explanation": "All are formal written rules issued by an authority, as a directive is. Customs, habits and suggestions are informal."
+  },
+  {
+    "id": "vc107-50",
+    "subtest": "VC",
+    "difficulty": 2,
+    "relationship": "punishments",
+    "domain": "law",
+    "words": [
+      "fine",
+      "penalty",
+      "forfeit"
+    ],
+    "answer": "sanction",
+    "distractors": [
+      "reward",
+      "verdict",
+      "witness",
+      "alibi"
+    ],
+    "explanation": "All are punishments or costs imposed for breaking a rule, as a sanction is. A verdict is the decision itself, and an alibi is a defence."
+  },
+  {
+    "id": "vc107-51",
+    "subtest": "VC",
+    "difficulty": 2,
+    "relationship": "people-who-lead-countries",
+    "domain": "history",
+    "words": [
+      "monarch",
+      "president",
+      "chancellor"
+    ],
+    "answer": "emperor",
+    "distractors": [
+      "citizen",
+      "voter",
+      "ambassador",
+      "journalist"
+    ],
+    "explanation": "All are heads of state or government leading a country, as an emperor is. Citizens, voters, ambassadors and journalists do not rule the state."
+  },
+  {
+    "id": "vc107-52",
+    "subtest": "VC",
+    "difficulty": 2,
+    "relationship": "money-saved-or-invested",
+    "domain": "trade",
+    "words": [
+      "savings",
+      "reserve",
+      "fund"
+    ],
+    "answer": "nest egg",
+    "distractors": [
+      "debt",
+      "expense",
+      "bill",
+      "fine"
+    ],
+    "explanation": "All are sums of money kept aside for future use, as a nest egg is. Debts, expenses, bills and fines are money owed or spent."
+  },
+  {
+    "id": "vc107-53",
+    "subtest": "VC",
+    "difficulty": 3,
+    "relationship": "persuade-to-agree",
+    "domain": "language",
+    "words": [
+      "convince",
+      "persuade",
+      "sway"
+    ],
+    "answer": "win over",
+    "distractors": [
+      "order",
+      "force",
+      "refuse",
+      "ignore"
+    ],
+    "explanation": "All mean to bring someone round to your point of view by reasoning or appeal, as win over does. Ordering and forcing compel without convincing."
+  },
+  {
+    "id": "vc107-54",
+    "subtest": "VC",
+    "difficulty": 3,
+    "relationship": "cause-to-start",
+    "domain": "language",
+    "words": [
+      "trigger",
+      "spark",
+      "provoke"
+    ],
+    "answer": "instigate",
+    "distractors": [
+      "sustain",
+      "witness",
+      "predict",
+      "endure"
+    ],
+    "explanation": "All mean to set an event or reaction in motion, as instigate does. Sustaining keeps something going and predicting only forecasts it."
+  },
+  {
+    "id": "vc107-55",
+    "subtest": "VC",
+    "difficulty": 3,
+    "relationship": "last-for-a-long-time",
+    "domain": "language",
+    "words": [
+      "endure",
+      "persist",
+      "abide"
+    ],
+    "answer": "prevail",
+    "distractors": [
+      "vanish",
+      "falter",
+      "wither",
+      "cease"
+    ],
+    "explanation": "All mean to continue lasting or holding out over time, as prevail does. Vanishing, faltering, withering and ceasing mean failing or ending."
+  },
+  {
+    "id": "vc107-56",
+    "subtest": "VC",
+    "difficulty": 3,
+    "relationship": "copy-someone",
+    "domain": "language",
+    "words": [
+      "imitate",
+      "mimic",
+      "emulate"
+    ],
+    "answer": "ape",
+    "distractors": [
+      "invent",
+      "pioneer",
+      "originate",
+      "ignore"
+    ],
+    "explanation": "All mean to copy another's actions or style, as ape does. Inventing, pioneering and originating create something new."
+  },
+  {
+    "id": "vc107-57",
+    "subtest": "VC",
+    "difficulty": 3,
+    "relationship": "spread-information-widely",
+    "domain": "communication",
+    "words": [
+      "broadcast",
+      "circulate",
+      "disseminate"
+    ],
+    "answer": "publicise",
+    "distractors": [
+      "censor",
+      "whisper",
+      "archive",
+      "suppress"
+    ],
+    "explanation": "All mean to spread news or information widely to many people, as publicise does. Censoring and suppressing block information, and archiving stores it away."
+  },
+  {
+    "id": "vc107-58",
+    "subtest": "VC",
+    "difficulty": 3,
+    "relationship": "hold-back-feelings",
+    "domain": "language",
+    "words": [
+      "suppress",
+      "stifle",
+      "curb"
+    ],
+    "answer": "restrain",
+    "distractors": [
+      "vent",
+      "express",
+      "unleash",
+      "amplify"
+    ],
+    "explanation": "All mean to hold back an emotion or impulse, as restrain does. Venting, expressing and unleashing let it out."
+  },
+  {
+    "id": "vc107-59",
+    "subtest": "VC",
+    "difficulty": 3,
+    "relationship": "open-to-influence",
+    "domain": "language",
+    "words": [
+      "impressionable",
+      "susceptible",
+      "malleable"
+    ],
+    "answer": "pliable",
+    "distractors": [
+      "stubborn",
+      "defiant",
+      "resolute",
+      "rigid"
+    ],
+    "explanation": "All describe being easily shaped or influenced by others, as pliable does. Stubborn, defiant, resolute and rigid describe resisting influence."
+  },
+  {
+    "id": "vc107-60",
+    "subtest": "VC",
+    "difficulty": 3,
+    "relationship": "calm-in-crisis",
+    "domain": "language",
+    "words": [
+      "stoic",
+      "level-headed",
+      "self-possessed"
+    ],
+    "answer": "composed",
+    "distractors": [
+      "frantic",
+      "reckless",
+      "apathetic",
+      "timid"
+    ],
+    "explanation": "All describe staying steady and self-controlled under pressure, as composed does. Frantic means panicked, and apathetic means not caring at all."
+  },
+  {
+    "id": "vc107-61",
+    "subtest": "VC",
+    "difficulty": 3,
+    "relationship": "lacking-originality",
+    "domain": "language",
+    "words": [
+      "derivative",
+      "unoriginal",
+      "formulaic"
+    ],
+    "answer": "imitative",
+    "distractors": [
+      "novel",
+      "quirky",
+      "complex",
+      "popular"
+    ],
+    "explanation": "All describe work that copies existing ideas rather than inventing new ones, as imitative does. Novel means new, and quirky or complex works can be original."
+  },
+  {
+    "id": "vc107-62",
+    "subtest": "VC",
+    "difficulty": 3,
+    "relationship": "brief-statement-of-belief",
+    "domain": "abstract",
+    "words": [
+      "creed",
+      "motto",
+      "principle"
+    ],
+    "answer": "tenet",
+    "distractors": [
+      "anecdote",
+      "rumour",
+      "riddle",
+      "footnote"
+    ],
+    "explanation": "All name a guiding belief or rule that people live or act by, as a tenet does. Anecdotes, rumours, riddles and footnotes are not guiding principles."
+  },
+  {
+    "id": "vc107-63",
+    "subtest": "VC",
+    "difficulty": 3,
+    "relationship": "result-or-consequence",
+    "domain": "abstract",
+    "words": [
+      "outcome",
+      "aftermath",
+      "repercussion"
+    ],
+    "answer": "consequence",
+    "distractors": [
+      "origin",
+      "motive",
+      "catalyst",
+      "prelude"
+    ],
+    "explanation": "All name what follows as a result of an action or event, as a consequence does. Origins, motives, catalysts and preludes come before."
+  },
+  {
+    "id": "vc107-64",
+    "subtest": "VC",
+    "difficulty": 3,
+    "relationship": "state-of-deadlock",
+    "domain": "abstract",
+    "words": [
+      "stalemate",
+      "deadlock",
+      "impasse"
+    ],
+    "answer": "standstill",
+    "distractors": [
+      "breakthrough",
+      "compromise",
+      "agreement",
+      "progress"
+    ],
+    "explanation": "All describe a situation where neither side can move forward, as a standstill does. Breakthroughs, compromises and progress resolve the block."
+  },
+  {
+    "id": "vc107-65",
+    "subtest": "VC",
+    "difficulty": 3,
+    "relationship": "wrong-or-unfair-act",
+    "domain": "law",
+    "words": [
+      "injustice",
+      "grievance",
+      "wrongdoing"
+    ],
+    "answer": "offence",
+    "distractors": [
+      "redress",
+      "apology",
+      "pardon",
+      "remedy"
+    ],
+    "explanation": "All name an unfair or wrongful act, as an offence does. Redress, apologies, pardons and remedies respond to a wrong after it happens."
+  },
+  {
+    "id": "vc107-66",
+    "subtest": "VC",
+    "difficulty": 3,
+    "relationship": "person-who-doubts",
+    "domain": "groups",
+    "words": [
+      "sceptic",
+      "cynic",
+      "doubter"
+    ],
+    "answer": "unbeliever",
+    "distractors": [
+      "devotee",
+      "enthusiast",
+      "optimist",
+      "follower"
+    ],
+    "explanation": "All name someone who questions or refuses to accept claims easily, as an unbeliever does. Devotees, enthusiasts and followers accept eagerly."
+  },
+  {
+    "id": "vc107-67",
+    "subtest": "VC",
+    "difficulty": 3,
+    "relationship": "person-who-backs-a-cause",
+    "domain": "groups",
+    "words": [
+      "advocate",
+      "champion",
+      "proponent"
+    ],
+    "answer": "supporter",
+    "distractors": [
+      "critic",
+      "opponent",
+      "bystander",
+      "rival"
+    ],
+    "explanation": "All name someone who actively argues for or backs a cause, as a supporter does. Critics, opponents and rivals argue against it, and bystanders stay out."
+  },
+  {
+    "id": "vc107-68",
+    "subtest": "VC",
+    "difficulty": 3,
+    "relationship": "secret-plan",
+    "domain": "abstract",
+    "words": [
+      "conspiracy",
+      "plot",
+      "scheme"
+    ],
+    "answer": "intrigue",
+    "distractors": [
+      "announcement",
+      "treaty",
+      "debate",
+      "ceremony"
+    ],
+    "explanation": "All are secret plans, often aimed at gaining an unfair advantage, as an intrigue is. Announcements, treaties, debates and ceremonies are open."
+  },
+  {
+    "id": "vc107-69",
+    "subtest": "VC",
+    "difficulty": 3,
+    "relationship": "outer-boundary",
+    "domain": "abstract",
+    "words": [
+      "perimeter",
+      "border",
+      "margin"
+    ],
+    "answer": "fringe",
+    "distractors": [
+      "core",
+      "centre",
+      "interior",
+      "hub"
+    ],
+    "explanation": "All name the outer edge of an area, as a fringe does. Cores, centres, interiors and hubs are in the middle."
+  },
+  {
+    "id": "vc107-70",
+    "subtest": "VC",
+    "difficulty": 3,
+    "relationship": "central-part",
+    "domain": "abstract",
+    "words": [
+      "core",
+      "nucleus",
+      "heart"
+    ],
+    "answer": "hub",
+    "distractors": [
+      "edge",
+      "rim",
+      "outline",
+      "border"
+    ],
+    "explanation": "All name the central, most important part of something, as a hub does. Edges, rims, outlines and borders are on the outside."
+  }
+]

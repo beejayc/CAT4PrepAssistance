@@ -13,7 +13,7 @@ export interface Sitting {
 }
 
 /** Suggested, not enforced. */
-const WEEKS = [1, 3, 5, 7, 8];
+const WEEKS = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10];
 
 export function mockList(attempts: Sitting[], begun: number[]) {
   return Array.from({ length: MOCK_COUNT }, (_, i) => {

@@ -1,47 +1,43 @@
 [
  {
   "ref": "q001",
-  "answer": "oversight",
+  "answer": "parallel",
   "alsoDefensible": []
  },
  {
   "ref": "q002",
-  "answer": "candela",
+  "answer": "forerunner",
   "alsoDefensible": []
  },
  {
   "ref": "q003",
-  "answer": "hamate",
+  "answer": "democracy",
   "alsoDefensible": []
  },
  {
   "ref": "q004",
-  "answer": "harvestman",
+  "answer": "spider",
   "alsoDefensible": []
  },
  {
   "ref": "q005",
-  "answer": "shawm",
-  "alsoDefensible": [
-   "clarinet"
-  ]
+  "answer": "mandolin",
+  "alsoDefensible": []
  },
  {
   "ref": "q006",
-  "answer": "covert",
+  "answer": "mittens",
   "alsoDefensible": []
  },
  {
   "ref": "q007",
-  "answer": "excoriate",
+  "answer": "reprove",
   "alsoDefensible": []
  },
  {
   "ref": "q008",
-  "answer": "unstinting",
-  "alsoDefensible": [
-   "magnanimous"
-  ]
+  "answer": "headland",
+  "alsoDefensible": []
  },
  {
   "ref": "q009",
@@ -50,81 +46,77 @@
  },
  {
   "ref": "q010",
-  "answer": "fledgling",
+  "answer": "rivet",
   "alsoDefensible": []
  },
  {
   "ref": "q011",
-  "answer": "pineal",
+  "answer": "chloroplast",
   "alsoDefensible": []
  },
  {
   "ref": "q012",
-  "answer": "gneiss",
+  "answer": "apostrophe",
   "alsoDefensible": []
  },
  {
   "ref": "q013",
-  "answer": "schooner",
+  "answer": "decry",
   "alsoDefensible": []
  },
  {
   "ref": "q014",
-  "answer": "triolet",
+  "answer": "windmill",
   "alsoDefensible": []
  },
  {
   "ref": "q015",
-  "answer": "synecdoche",
+  "answer": "gallery",
   "alsoDefensible": []
  },
  {
   "ref": "q016",
-  "answer": "evanescent",
+  "answer": "temporary",
   "alsoDefensible": []
  },
  {
   "ref": "q017",
-  "answer": "arsenic",
+  "answer": "hornet",
   "alsoDefensible": []
  },
  {
   "ref": "q018",
-  "answer": "aubergine",
-  "alsoDefensible": [
-   "fig"
-  ]
+  "answer": "stew",
+  "alsoDefensible": []
  },
  {
   "ref": "q019",
-  "answer": "palliate",
+  "answer": "alleviate",
   "alsoDefensible": []
  },
  {
   "ref": "q020",
-  "answer": "liverwort",
+  "answer": "viaduct",
   "alsoDefensible": []
  },
  {
   "ref": "q021",
-  "answer": "moraine",
-  "alsoDefensible": [
-   "fjord"
-  ]
+  "answer": "electrical",
+  "alsoDefensible": []
  },
  {
   "ref": "q022",
-  "answer": "nautilus",
+  "answer": "screw",
   "alsoDefensible": []
  },
  {
   "ref": "q023",
-  "answer": "ichthyology",
+  "answer": "rupee",
   "alsoDefensible": []
  },
  {
   "ref": "q024",
-  "answer": "grave",
+  "answer": "encumbrance",
   "alsoDefensible": []
  }
 ]

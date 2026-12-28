@@ -86,7 +86,7 @@
  },
  {
   "ref": "q018",
-  "answer": "versatility",
+  "answer": "shrewdness",
   "alsoDefensible": []
  },
  {
@@ -101,7 +101,7 @@
  },
  {
   "ref": "q021",
-  "answer": "eyas",
+  "answer": "daffodil",
   "alsoDefensible": []
  },
  {
@@ -126,10 +126,8 @@
  },
  {
   "ref": "q026",
-  "answer": "employment",
-  "alsoDefensible": [
-   "wealth"
-  ]
+  "answer": "treatment",
+  "alsoDefensible": []
  },
  {
   "ref": "q027",
@@ -139,9 +137,7 @@
  {
   "ref": "q028",
   "answer": "curiosity",
-  "alsoDefensible": [
-   "newness"
-  ]
+  "alsoDefensible": []
  },
  {
   "ref": "q029",
@@ -220,7 +216,7 @@
  },
  {
   "ref": "q044",
-  "answer": "politeness",
+  "answer": "tact",
   "alsoDefensible": []
  },
  {
@@ -250,10 +246,8 @@
  },
  {
   "ref": "q050",
-  "answer": "transience",
-  "alsoDefensible": [
-   "patience"
-  ]
+  "answer": "time",
+  "alsoDefensible": []
  },
  {
   "ref": "q051",
@@ -282,7 +276,7 @@
  },
  {
   "ref": "q056",
-  "answer": "compromise",
+  "answer": "agreement",
   "alsoDefensible": []
  },
  {
@@ -317,7 +311,7 @@
  },
  {
   "ref": "q063",
-  "answer": "culture",
+  "answer": "kindness",
   "alsoDefensible": []
  },
  {
@@ -343,9 +337,7 @@
  {
   "ref": "q068",
   "answer": "decay",
-  "alsoDefensible": [
-   "ruin"
-  ]
+  "alsoDefensible": []
  },
  {
   "ref": "q069",
@@ -374,12 +366,12 @@
  },
  {
   "ref": "q074",
-  "answer": "elver",
+  "answer": "cygnet",
   "alsoDefensible": []
  },
  {
   "ref": "q075",
-  "answer": "elucidation",
+  "answer": "explanation",
   "alsoDefensible": []
  },
  {
@@ -389,7 +381,7 @@
  },
  {
   "ref": "q077",
-  "answer": "endurance",
+  "answer": "stamina",
   "alsoDefensible": []
  },
  {
@@ -439,12 +431,12 @@
  },
  {
   "ref": "q087",
-  "answer": "tadpole",
+  "answer": "calf",
   "alsoDefensible": []
  },
  {
   "ref": "q088",
-  "answer": "food",
+  "answer": "water",
   "alsoDefensible": []
  },
  {

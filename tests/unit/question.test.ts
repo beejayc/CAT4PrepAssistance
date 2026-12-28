@@ -29,7 +29,7 @@ describe('validateQuestion', () => {
     ['a fractional answerIndex', { ...good, answerIndex: 1.5 }, /answerIndex/],
     ['an id from another subtest', { ...good, id: 'NA-0001' }, /id/],
     ['a missing explanation', { ...good, explanation: [] }, /explanation/],
-    ['an unknown pool', { ...good, pool: 'mock6' }, /pool/],
+    ['an unknown pool', { ...good, pool: 'mock11' }, /pool/],
     ['an unknown difficulty', { ...good, difficulty: 4 }, /difficulty/],
     ['an empty option', { ...good, options: [...good.options.slice(0, 4), text('')] }, /option/],
     ['a non-object', null, /object/],

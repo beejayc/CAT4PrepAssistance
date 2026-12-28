@@ -1,0 +1,352 @@
+[
+ {
+  "ref": "q001",
+  "answer": "cheese",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q002",
+  "answer": "map",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q003",
+  "answer": "camping stove",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q004",
+  "answer": "key",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q005",
+  "answer": "tributary",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q006",
+  "answer": "attic",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q007",
+  "answer": "percussion",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q008",
+  "answer": "biscuit",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q009",
+  "answer": "Atacama",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q010",
+  "answer": "New Zealand",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q011",
+  "answer": "postcard",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q012",
+  "answer": "Arctic",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q013",
+  "answer": "lock",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q014",
+  "answer": "barometer",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q015",
+  "answer": "cowshed",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q016",
+  "answer": "coat of arms",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q017",
+  "answer": "briefcase",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q018",
+  "answer": "rummy",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q019",
+  "answer": "pentathlon",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q020",
+  "answer": "drape",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q021",
+  "answer": "steeplechase",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q022",
+  "answer": "lighting technician",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q023",
+  "answer": "flyleaf",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q024",
+  "answer": "toast",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q025",
+  "answer": "clove",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q026",
+  "answer": "lay-by",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q027",
+  "answer": "belfry",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q028",
+  "answer": "register",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q029",
+  "answer": "Ottawa",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q030",
+  "answer": "atomic clock",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q031",
+  "answer": "page",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q032",
+  "answer": "Thames",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q033",
+  "answer": "fork",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q034",
+  "answer": "Antarctica",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q035",
+  "answer": "Rockies",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q036",
+  "answer": "teaspoon",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q037",
+  "answer": "pin",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q038",
+  "answer": "microwave",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q039",
+  "answer": "punt",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q040",
+  "answer": "herringbone",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q041",
+  "answer": "surrealism",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q042",
+  "answer": "parsley",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q043",
+  "answer": "catacomb",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q044",
+  "answer": "earthenware",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q045",
+  "answer": "monolith",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q046",
+  "answer": "earring",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q047",
+  "answer": "marker",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q048",
+  "answer": "steppe",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q049",
+  "answer": "lamp",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q050",
+  "answer": "ar\u00eate",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q051",
+  "answer": "level crossing",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q052",
+  "answer": "basketball",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q053",
+  "answer": "hull",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q054",
+  "answer": "cupola",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q055",
+  "answer": "chronometer",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q056",
+  "answer": "uneven bars",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q057",
+  "answer": "train",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q058",
+  "answer": "chain",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q059",
+  "answer": "ludo",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q060",
+  "answer": "west",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q061",
+  "answer": "bass",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q062",
+  "answer": "quay",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q063",
+  "answer": "halberd",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q064",
+  "answer": "target",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q065",
+  "answer": "snowboarding",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q066",
+  "answer": "Mayan",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q067",
+  "answer": "pillow",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q068",
+  "answer": "winter",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q069",
+  "answer": "trainer",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q070",
+  "answer": "pitta",
+  "alsoDefensible": []
+ }
+]

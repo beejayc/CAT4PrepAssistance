@@ -4,51 +4,51 @@
     "subtest": "VC",
     "difficulty": 1,
     "ruleTags": [
-      "metamorphic-rock",
-      "domain:science"
+      "punctuation-marks",
+      "domain:language"
     ],
     "seed": 289605,
     "stem": {
       "kind": "words",
-      "text": "slate · marble · quartzite"
+      "text": "comma · colon · semicolon"
     },
     "options": [
       {
         "kind": "text",
-        "text": "basalt"
+        "text": "vowel"
       },
       {
         "kind": "text",
-        "text": "limestone"
+        "text": "prefix"
       },
       {
         "kind": "text",
-        "text": "granite"
+        "text": "syllable"
       },
       {
         "kind": "text",
-        "text": "gneiss"
+        "text": "apostrophe"
       },
       {
         "kind": "text",
-        "text": "sandstone"
+        "text": "paragraph"
       }
     ],
     "answerIndex": 3,
     "explanation": [
       {
-        "text": "All are metamorphic rocks, changed by heat or pressure, as gneiss is. Granite and basalt are igneous, while limestone and sandstone are sedimentary."
+        "text": "All are punctuation marks used in writing, as is an apostrophe. The others are parts of words or text rather than punctuation."
       }
     ],
     "pool": "practice",
-    "signature": "70569c0d819e274a"
+    "signature": "acddeebcb6b56575"
   },
   {
     "id": "VC-0002",
     "subtest": "VC",
     "difficulty": 1,
     "ruleTags": [
-      "arachnid",
+      "arachnids",
       "domain:science"
     ],
     "seed": 289605,
@@ -63,7 +63,7 @@
       },
       {
         "kind": "text",
-        "text": "harvestman"
+        "text": "spider"
       },
       {
         "kind": "text",
@@ -81,360 +81,363 @@
     "answerIndex": 1,
     "explanation": [
       {
-        "text": "All are arachnids, and so is the eight-legged harvestman. Centipedes and millipedes are myriapods, a woodlouse is a crustacean and an earwig is an insect."
+        "text": "All are arachnids with eight legs, as is the spider. Centipedes and millipedes have many legs, a woodlouse is a crustacean and an earwig is an insect."
       }
     ],
     "pool": "practice",
-    "signature": "3adbf5fd86d49483"
+    "signature": "ab00551868714114"
   },
   {
     "id": "VC-0003",
     "subtest": "VC",
     "difficulty": 1,
     "ruleTags": [
-      "cephalopod",
+      "simple-machines",
       "domain:science"
     ],
     "seed": 289605,
     "stem": {
       "kind": "words",
-      "text": "squid · cuttlefish · octopus"
+      "text": "lever · pulley · wedge"
     },
     "options": [
       {
         "kind": "text",
-        "text": "limpet"
+        "text": "magnet"
       },
       {
         "kind": "text",
-        "text": "jellyfish"
+        "text": "thermometer"
       },
       {
         "kind": "text",
-        "text": "oyster"
+        "text": "battery"
       },
       {
         "kind": "text",
-        "text": "nautilus"
+        "text": "screw"
       },
       {
         "kind": "text",
-        "text": "sea slug"
+        "text": "bulb"
       }
     ],
     "answerIndex": 3,
     "explanation": [
       {
-        "text": "All are cephalopods, molluscs with arms around the head, like the nautilus. Oysters, limpets and sea slugs are other kinds of mollusc, and a jellyfish is not a mollusc."
+        "text": "All are classical simple machines that help apply or redirect force, as a screw is. Batteries, magnets, bulbs and thermometers are not simple machines."
       }
     ],
     "pool": "practice",
-    "signature": "f8ba6fdd35473f16"
+    "signature": "6bc58d7107fe55ad"
   },
   {
     "id": "VC-0008",
     "subtest": "VC",
     "difficulty": 2,
     "ruleTags": [
-      "hormone-gland",
+      "plant-cell-parts",
       "domain:science"
     ],
     "seed": 289605,
     "stem": {
       "kind": "words",
-      "text": "thyroid · pituitary · adrenal"
+      "text": "nucleus · cytoplasm · vacuole"
     },
     "options": [
       {
         "kind": "text",
-        "text": "sweat"
+        "text": "root"
       },
       {
         "kind": "text",
-        "text": "salivary"
+        "text": "petal"
       },
       {
         "kind": "text",
-        "text": "pineal"
+        "text": "chloroplast"
       },
       {
         "kind": "text",
-        "text": "lacrimal"
+        "text": "stem"
       },
       {
         "kind": "text",
-        "text": "sebaceous"
+        "text": "leaf"
       }
     ],
     "answerIndex": 2,
     "explanation": [
       {
-        "text": "All are glands that release hormones into the blood, as the pineal gland does. Salivary, tear (lacrimal), sweat and oil (sebaceous) glands release their substances through ducts or onto surfaces."
+        "text": "All are structures found inside a plant cell, as is a chloroplast. Petals, stems, roots and leaves are whole plant organs."
       }
     ],
     "pool": "practice",
-    "signature": "64dcf732dfc18b8f"
+    "signature": "3b0f411be7581497"
   },
   {
     "id": "VC-0009",
     "subtest": "VC",
     "difficulty": 2,
     "ruleTags": [
-      "fixed-verse-form"
+      "forms-of-energy",
+      "domain:science"
     ],
     "seed": 289605,
     "stem": {
       "kind": "words",
-      "text": "villanelle · sestina · rondeau"
+      "text": "kinetic · thermal · chemical"
     },
     "options": [
       {
         "kind": "text",
-        "text": "stanza"
+        "text": "friction"
       },
       {
         "kind": "text",
-        "text": "refrain"
+        "text": "electrical"
       },
       {
         "kind": "text",
-        "text": "triolet"
+        "text": "velocity"
       },
       {
         "kind": "text",
-        "text": "sonata"
+        "text": "density"
       },
       {
         "kind": "text",
-        "text": "rhyme"
+        "text": "mass"
       }
     ],
-    "answerIndex": 2,
+    "answerIndex": 1,
     "explanation": [
       {
-        "text": "All are poetic forms with fixed rules of structure, like the eight-line triolet. A stanza, refrain or rhyme is only a feature of a poem, and a sonata is a musical form."
+        "text": "All are forms of energy, as is electrical energy. Friction is a force, and mass, velocity and density are physical properties rather than forms of energy."
       }
     ],
     "pool": "practice",
-    "signature": "b6d8a3a25458d818"
+    "signature": "b0f2808066b2eed8"
   },
   {
     "id": "VC-0010",
     "subtest": "VC",
     "difficulty": 2,
     "ruleTags": [
-      "ease-without-curing"
+      "rotating-devices",
+      "domain:everyday"
     ],
     "seed": 289605,
     "stem": {
       "kind": "words",
-      "text": "mitigate · alleviate · assuage"
+      "text": "gyroscope · turbine · propeller"
     },
     "options": [
       {
         "kind": "text",
-        "text": "prevent"
+        "text": "pendulum"
       },
       {
         "kind": "text",
-        "text": "eradicate"
+        "text": "lever"
       },
       {
         "kind": "text",
-        "text": "palliate"
+        "text": "windmill"
       },
       {
         "kind": "text",
-        "text": "aggravate"
+        "text": "anvil"
       },
       {
         "kind": "text",
-        "text": "condone"
+        "text": "piston"
       }
     ],
     "answerIndex": 2,
     "explanation": [
       {
-        "text": "All mean to make something bad less severe, as palliate does. Eradicating or preventing removes the problem altogether, aggravating worsens it and condoning accepts it."
+        "text": "All work by spinning continuously around an axis, as a windmill does. A pendulum swings back and forth, a piston moves in a line and a lever pivots."
       }
     ],
     "pool": "practice",
-    "signature": "0c9e1e6da1e0c20b"
+    "signature": "c0dad6e58d544983"
   },
   {
     "id": "VC-0011",
     "subtest": "VC",
     "difficulty": 2,
     "ruleTags": [
-      "reproduces-by-spores",
-      "domain:science"
+      "ease-pain-or-trouble",
+      "domain:language"
     ],
     "seed": 289605,
     "stem": {
       "kind": "words",
-      "text": "fern · moss · horsetail"
+      "text": "ease · relieve · lessen"
     },
     "options": [
       {
         "kind": "text",
-        "text": "conifer"
+        "text": "ignore"
       },
       {
         "kind": "text",
-        "text": "cycad"
+        "text": "worsen"
       },
       {
         "kind": "text",
-        "text": "liverwort"
+        "text": "alleviate"
       },
       {
         "kind": "text",
-        "text": "orchid"
+        "text": "prevent"
       },
       {
         "kind": "text",
-        "text": "duckweed"
+        "text": "provoke"
       }
     ],
     "answerIndex": 2,
     "explanation": [
       {
-        "text": "All are plants that spread by spores and never produce seeds, like the liverwort. Cycads, conifers, orchids and duckweed are all seed plants."
+        "text": "All mean to make pain or difficulty less severe, as alleviate does. Preventing stops it happening at all, worsening increases it and provoking causes it."
       }
     ],
     "pool": "practice",
-    "signature": "2d2a524a393f6fb3"
+    "signature": "e01614e7ac8b8bd3"
   },
   {
     "id": "VC-0012",
     "subtest": "VC",
     "difficulty": 2,
     "ruleTags": [
-      "figure-of-speech"
+      "coastal-landforms",
+      "domain:geography"
     ],
     "seed": 289605,
     "stem": {
       "kind": "words",
-      "text": "hyperbole · oxymoron · litotes"
+      "text": "cliff · arch · stack"
     },
     "options": [
       {
         "kind": "text",
-        "text": "synecdoche"
+        "text": "glacier"
       },
       {
         "kind": "text",
-        "text": "synonym"
+        "text": "plateau"
       },
       {
         "kind": "text",
-        "text": "syntax"
+        "text": "oasis"
       },
       {
         "kind": "text",
-        "text": "syllable"
+        "text": "volcano"
       },
       {
         "kind": "text",
-        "text": "stanza"
+        "text": "headland"
       }
     ],
-    "answerIndex": 0,
+    "answerIndex": 4,
     "explanation": [
       {
-        "text": "All are figures of speech, as is synecdoche, where a part stands for the whole. The other options are language terms but not figures of speech."
+        "text": "All are coastal landforms shaped by the sea, as a headland is. Glaciers, volcanoes, plateaus and oases are inland features."
       }
     ],
     "pool": "practice",
-    "signature": "5be4b719c893512a"
+    "signature": "269663a0fc0cb83d"
   },
   {
-    "id": "VC-0015",
+    "id": "VC-0019",
     "subtest": "VC",
     "difficulty": 3,
     "ruleTags": [
-      "metalloid",
+      "venomous-animals",
       "domain:science"
     ],
     "seed": 289605,
     "stem": {
       "kind": "words",
-      "text": "boron · silicon · germanium"
+      "text": "cobra · scorpion · jellyfish"
     },
     "options": [
       {
         "kind": "text",
-        "text": "lead"
+        "text": "eagle"
       },
       {
         "kind": "text",
-        "text": "arsenic"
+        "text": "hornet"
       },
       {
         "kind": "text",
-        "text": "tin"
+        "text": "crocodile"
       },
       {
         "kind": "text",
-        "text": "phosphorus"
+        "text": "python"
       },
       {
         "kind": "text",
-        "text": "sulphur"
+        "text": "shark"
       }
     ],
     "answerIndex": 1,
     "explanation": [
       {
-        "text": "All are metalloids, elements with properties between those of metals and non-metals, as arsenic is. Phosphorus and sulphur are non-metals, and tin and lead are classed as metals."
+        "text": "All use venom to subdue prey or defend themselves, as a hornet does. Pythons, sharks, crocodiles and eagles are predators without venom."
       }
     ],
     "pool": "practice",
-    "signature": "dc780be6792d45ec"
+    "signature": "efee0713491d4c50"
   },
   {
-    "id": "VC-0016",
+    "id": "VC-0021",
     "subtest": "VC",
     "difficulty": 3,
     "ruleTags": [
-      "wrist-bone",
-      "domain:science"
+      "condemn-publicly",
+      "domain:language"
     ],
     "seed": 289605,
     "stem": {
       "kind": "words",
-      "text": "scaphoid · lunate · capitate"
+      "text": "denounce · condemn · censure"
     },
     "options": [
       {
         "kind": "text",
-        "text": "talus"
+        "text": "commend"
       },
       {
         "kind": "text",
-        "text": "cuboid"
+        "text": "overlook"
       },
       {
         "kind": "text",
-        "text": "calcaneus"
+        "text": "debate"
       },
       {
         "kind": "text",
-        "text": "hamate"
+        "text": "decry"
       },
       {
         "kind": "text",
-        "text": "sternum"
+        "text": "concede"
       }
     ],
     "answerIndex": 3,
     "explanation": [
       {
-        "text": "All are bones of the wrist, as the hamate is. The talus, cuboid and calcaneus are in the ankle and foot, and the sternum is the breastbone."
+        "text": "All mean to express strong public disapproval of something, as decry does. Commend praises, concede admits and overlook ignores."
       }
     ],
     "pool": "practice",
-    "signature": "2393d8b2708cdae7"
+    "signature": "5e08e60852967e29"
   },
   {
     "id": "VA-0001",
@@ -527,172 +530,129 @@
     "subtest": "VA",
     "difficulty": 1,
     "ruleTags": [
-      "specialist-subject"
+      "specialist-and-subject"
     ],
     "seed": 605521,
     "stem": {
       "kind": "words",
-      "text": "horologist → clock : cryptographer → ?"
+      "text": "botanist → plants : geologist → ?"
     },
     "options": [
       {
         "kind": "text",
-        "text": "code"
+        "text": "rocks"
       },
       {
         "kind": "text",
-        "text": "tomb"
+        "text": "fossils"
       },
       {
         "kind": "text",
-        "text": "spy"
+        "text": "maps"
       },
       {
         "kind": "text",
-        "text": "computer"
+        "text": "oceans"
       },
       {
         "kind": "text",
-        "text": "puzzle"
+        "text": "stars"
       }
     ],
     "answerIndex": 0,
     "explanation": [
       {
-        "text": "A horologist is an expert in clocks. A cryptographer is an expert in codes."
+        "text": "A botanist studies plants, and a geologist studies rocks."
       }
     ],
     "pool": "practice",
-    "signature": "81850e9a9a60b651"
+    "signature": "0e194fbac86464c4"
   },
   {
     "id": "VA-0009",
     "subtest": "VA",
     "difficulty": 2,
     "ruleTags": [
-      "maker-product"
+      "maker-and-product"
     ],
     "seed": 605521,
     "stem": {
       "kind": "words",
-      "text": "cooper → barrel : chandler → ?"
+      "text": "carpenter → cabinet : tailor → ?"
     },
     "options": [
       {
         "kind": "text",
-        "text": "wax"
+        "text": "fabric"
       },
       {
         "kind": "text",
-        "text": "chandelier"
+        "text": "scissors"
       },
       {
         "kind": "text",
-        "text": "candle"
+        "text": "jacket"
       },
       {
         "kind": "text",
-        "text": "wick"
+        "text": "needle"
       },
       {
         "kind": "text",
-        "text": "flame"
+        "text": "thread"
       }
     ],
     "answerIndex": 2,
     "explanation": [
       {
-        "text": "A cooper is a person who makes barrels. A chandler is a person who makes candles."
+        "text": "A carpenter makes a cabinet, and a tailor makes a jacket."
       }
     ],
     "pool": "practice",
-    "signature": "656880cdb9c649a8"
+    "signature": "de9ad2ba79477080"
   },
   {
     "id": "VA-0010",
     "subtest": "VA",
     "difficulty": 2,
     "ruleTags": [
-      "collector-object"
+      "worker-and-workplace"
     ],
     "seed": 605521,
     "stem": {
       "kind": "words",
-      "text": "philatelist → stamp : numismatist → ?"
+      "text": "librarian → library : curator → ?"
     },
     "options": [
       {
         "kind": "text",
-        "text": "coin"
+        "text": "museum"
       },
       {
         "kind": "text",
-        "text": "bank"
+        "text": "visitor"
       },
       {
         "kind": "text",
-        "text": "jewel"
+        "text": "sculpture"
       },
       {
         "kind": "text",
-        "text": "antique"
+        "text": "ticket"
       },
       {
         "kind": "text",
-        "text": "number"
+        "text": "painting"
       }
     ],
     "answerIndex": 0,
     "explanation": [
       {
-        "text": "A philatelist collects and studies stamps. A numismatist collects and studies coins."
+        "text": "A librarian works in and manages a library, and a curator works in and manages a museum."
       }
     ],
     "pool": "practice",
-    "signature": "cc072323ab23c918"
-  },
-  {
-    "id": "VA-0011",
-    "subtest": "VA",
-    "difficulty": 2,
-    "ruleTags": [
-      "producer-product"
-    ],
-    "seed": 605521,
-    "stem": {
-      "kind": "words",
-      "text": "tanner → leather : vintner → ?"
-    },
-    "options": [
-      {
-        "kind": "text",
-        "text": "cellar"
-      },
-      {
-        "kind": "text",
-        "text": "wine"
-      },
-      {
-        "kind": "text",
-        "text": "vineyard"
-      },
-      {
-        "kind": "text",
-        "text": "barrel"
-      },
-      {
-        "kind": "text",
-        "text": "grape"
-      }
-    ],
-    "answerIndex": 1,
-    "explanation": [
-      {
-        "text": "A tanner's trade produces leather. A vintner's trade produces wine."
-      }
-    ],
-    "pool": "practice",
-    "signature": "02302bee10ba3cb2"
+    "signature": "68c0bd740d68d963"
   },
   {
     "id": "VA-0012",
@@ -781,89 +741,132 @@
     "signature": "9c9fb91fabf1d6ce"
   },
   {
-    "id": "VA-0019",
+    "id": "VA-0014",
     "subtest": "VA",
-    "difficulty": 3,
+    "difficulty": 2,
     "ruleTags": [
-      "medicine-relieves"
+      "lacking-quality"
     ],
     "seed": 605521,
     "stem": {
       "kind": "words",
-      "text": "analgesic → pain : antipyretic → ?"
+      "text": "bland → flavour : dull → ?"
     },
     "options": [
       {
         "kind": "text",
-        "text": "thermometer"
+        "text": "interest"
       },
+      {
+        "kind": "text",
+        "text": "length"
+      },
+      {
+        "kind": "text",
+        "text": "silence"
+      },
+      {
+        "kind": "text",
+        "text": "colour"
+      },
+      {
+        "kind": "text",
+        "text": "boredom"
+      }
+    ],
+    "answerIndex": 0,
+    "explanation": [
+      {
+        "text": "Something bland lacks flavour, and something dull lacks interest."
+      }
+    ],
+    "pool": "practice",
+    "signature": "467e0863d790db0a"
+  },
+  {
+    "id": "VA-0019",
+    "subtest": "VA",
+    "difficulty": 3,
+    "ruleTags": [
+      "remedy-and-ailment"
+    ],
+    "seed": 605521,
+    "stem": {
+      "kind": "words",
+      "text": "antiseptic → infection : painkiller → ?"
+    },
+    "options": [
       {
         "kind": "text",
         "text": "fever"
       },
       {
         "kind": "text",
-        "text": "swelling"
+        "text": "ache"
       },
       {
         "kind": "text",
-        "text": "cough"
+        "text": "doctor"
       },
       {
         "kind": "text",
-        "text": "infection"
+        "text": "tablet"
+      },
+      {
+        "kind": "text",
+        "text": "bandage"
       }
     ],
     "answerIndex": 1,
     "explanation": [
       {
-        "text": "An analgesic is a medicine that relieves pain. An antipyretic is a medicine that reduces fever."
+        "text": "An antiseptic is used to prevent or treat infection, and a painkiller is used to relieve an ache."
       }
     ],
     "pool": "practice",
-    "signature": "78d4cc02d20e8886"
+    "signature": "b047cb8141dbba5e"
   },
   {
     "id": "VA-0020",
     "subtest": "VA",
     "difficulty": 3,
     "ruleTags": [
-      "craftsperson-works-on"
+      "craftsperson-and-product"
     ],
     "seed": 605521,
     "stem": {
       "kind": "words",
-      "text": "lapidary → gemstone : farrier → ?"
+      "text": "goldsmith → ring : cobbler → ?"
     },
     "options": [
       {
         "kind": "text",
-        "text": "anvil"
+        "text": "lace"
       },
       {
         "kind": "text",
-        "text": "hay"
+        "text": "polish"
       },
       {
         "kind": "text",
-        "text": "saddle"
+        "text": "leather"
       },
       {
         "kind": "text",
-        "text": "horseshoe"
+        "text": "boot"
       },
       {
         "kind": "text",
-        "text": "stable"
+        "text": "heel"
       }
     ],
     "answerIndex": 3,
     "explanation": [
       {
-        "text": "A lapidary's craft is shaping and setting gemstones. A farrier's craft is shaping and fitting horseshoes."
+        "text": "A goldsmith makes or repairs a ring, and a cobbler makes or repairs a boot."
       }
     ],
     "pool": "practice",
-    "signature": "e6b78b47e9f27080"
+    "signature": "ecdfe2a22a0ccbfe"
   }
 ]

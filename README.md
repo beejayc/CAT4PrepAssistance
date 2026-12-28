@@ -1,6 +1,6 @@
-# CAT4 Level F Prep
+# CAT4 Level E Prep
 
-An offline practice app for one student preparing for CAT4 Level F.
+An offline practice app for one student preparing for CAT4 Level E (Year 8 / US Grade 7, ages 11.5–13.5).
 
 **Status:** all the planned screens work (build plan Phases 0 to 8, plus fixes). The release checks (Phase 9) are still to do, including a full offline run on Windows.
 
@@ -15,7 +15,7 @@ An offline practice app for one student preparing for CAT4 Level F.
 | **Today's practice** | 30 questions, weighted towards weaker or neglected subtests, with some missed earlier |
 | **Section practice** | Choose subtest, difficulty and length; answers after each question or at the end |
 | **Lessons** | How each subtest works, common rules, a strategy and three worked examples |
-| **Mock exams** | Five full exams, timed or untimed, in three Parts that can be sat on different days; **Review test** afterwards |
+| **Mock exams** | Ten full exams, timed or untimed, in three Parts that can be sat on different days; **Review test** afterwards |
 | **Worksheets** | Print questions with answers on separate pages; reprint a sheet by its code |
 | **Progress** | Accuracy by week, pace, weak areas and mock history; save or load a progress file |
 
@@ -48,6 +48,8 @@ On the old one, open **Progress** and choose **Save progress file**. On the new 
 - Printed pages have a web address or date at the edges: turn off headers and footers in the print window.
 
 ## Question bank
+The bank holds 4,080 questions across 10 locked mocks and 300 practice questions per subtest (540 each for FC, FM, VC and VA; 480 each for NA, NS, FA and FR).
+
 ```
 npm run bank:generate   # data/questions/*.jsonl from the generators and validated verbal drafts
 npm run bank:build      # data/bank.db from those files

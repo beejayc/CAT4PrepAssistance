@@ -41,39 +41,39 @@
     "id": "va002-03",
     "subtest": "VA",
     "difficulty": 1,
-    "relationship": "specialist-subject",
+    "relationship": "specialist-and-subject",
     "words": [
-      "horologist",
-      "clock",
-      "cryptographer"
+      "botanist",
+      "plants",
+      "geologist"
     ],
-    "answer": "code",
+    "answer": "rocks",
     "distractors": [
-      "puzzle",
-      "spy",
-      "computer",
-      "tomb"
+      "stars",
+      "maps",
+      "oceans",
+      "fossils"
     ],
-    "explanation": "A horologist is an expert in clocks. A cryptographer is an expert in codes."
+    "explanation": "A botanist studies plants, and a geologist studies rocks."
   },
   {
     "id": "va002-04",
     "subtest": "VA",
     "difficulty": 1,
-    "relationship": "specialist-body-part",
+    "relationship": "doctor-and-focus",
     "words": [
-      "ophthalmologist",
-      "eye",
-      "dermatologist"
+      "dentist",
+      "teeth",
+      "optometrist"
     ],
-    "answer": "skin",
+    "answer": "eyes",
     "distractors": [
-      "rash",
-      "nerve",
-      "bone",
-      "blood"
+      "ears",
+      "bones",
+      "skin",
+      "lungs"
     ],
-    "explanation": "An ophthalmologist is a doctor who specialises in the eye. A dermatologist is one who specialises in the skin."
+    "explanation": "A dentist examines and cares for teeth, and an optometrist examines and cares for eyes."
   },
   {
     "id": "va002-05",
@@ -155,58 +155,58 @@
     "id": "va002-09",
     "subtest": "VA",
     "difficulty": 2,
-    "relationship": "maker-product",
+    "relationship": "maker-and-product",
     "words": [
-      "cooper",
-      "barrel",
-      "chandler"
+      "carpenter",
+      "cabinet",
+      "tailor"
     ],
-    "answer": "candle",
+    "answer": "jacket",
     "distractors": [
-      "wax",
-      "wick",
-      "flame",
-      "chandelier"
+      "fabric",
+      "needle",
+      "thread",
+      "scissors"
     ],
-    "explanation": "A cooper is a person who makes barrels. A chandler is a person who makes candles."
+    "explanation": "A carpenter makes a cabinet, and a tailor makes a jacket."
   },
   {
     "id": "va002-10",
     "subtest": "VA",
     "difficulty": 2,
-    "relationship": "collector-object",
+    "relationship": "worker-and-workplace",
     "words": [
-      "philatelist",
-      "stamp",
-      "numismatist"
+      "librarian",
+      "library",
+      "curator"
     ],
-    "answer": "coin",
+    "answer": "museum",
     "distractors": [
-      "number",
-      "antique",
-      "jewel",
-      "bank"
+      "painting",
+      "ticket",
+      "sculpture",
+      "visitor"
     ],
-    "explanation": "A philatelist collects and studies stamps. A numismatist collects and studies coins."
+    "explanation": "A librarian works in and manages a library, and a curator works in and manages a museum."
   },
   {
     "id": "va002-11",
     "subtest": "VA",
     "difficulty": 2,
-    "relationship": "producer-product",
+    "relationship": "worker-and-material",
     "words": [
-      "tanner",
-      "leather",
-      "vintner"
+      "baker",
+      "dough",
+      "sculptor"
     ],
-    "answer": "wine",
+    "answer": "marble",
     "distractors": [
-      "grape",
-      "vineyard",
-      "cellar",
-      "barrel"
+      "statue",
+      "chisel",
+      "gallery",
+      "plinth"
     ],
-    "explanation": "A tanner's trade produces leather. A vintner's trade produces wine."
+    "explanation": "A baker shapes dough, and a sculptor carves marble."
   },
   {
     "id": "va002-12",
@@ -250,20 +250,20 @@
     "id": "va002-14",
     "subtest": "VA",
     "difficulty": 2,
-    "relationship": "adjective-lacks",
+    "relationship": "lacking-quality",
     "words": [
-      "insipid",
+      "bland",
       "flavour",
-      "monotonous"
+      "dull"
     ],
-    "answer": "variety",
+    "answer": "interest",
     "distractors": [
       "boredom",
-      "repetition",
-      "sound",
+      "colour",
+      "silence",
       "length"
     ],
-    "explanation": "Something insipid lacks flavour. Something monotonous lacks variety."
+    "explanation": "Something bland lacks flavour, and something dull lacks interest."
   },
   {
     "id": "va002-15",
@@ -311,148 +311,148 @@
     "words": [
       "ream",
       "paper",
-      "skein"
+      "spool"
     ],
-    "answer": "yarn",
+    "answer": "thread",
     "distractors": [
-      "loom",
       "needle",
-      "sheep",
-      "fabric"
+      "cloth",
+      "seam",
+      "button"
     ],
-    "explanation": "A ream is a set quantity of paper. A skein is a coiled length of yarn."
+    "explanation": "A ream is a standard bundle of paper, and a spool is a wound reel of thread."
   },
   {
     "id": "va002-18",
     "subtest": "VA",
     "difficulty": 2,
-    "relationship": "verb-puts-into",
+    "relationship": "place-into",
     "words": [
-      "incarcerate",
-      "prison",
-      "inter"
+      "imprison",
+      "cell",
+      "bury"
     ],
     "answer": "grave",
     "distractors": [
       "funeral",
-      "mourner",
-      "ashes",
+      "spade",
+      "soil",
       "headstone"
     ],
-    "explanation": "To incarcerate someone is to put them in a prison. To inter someone is to put them in a grave."
+    "explanation": "To imprison someone is to put them in a cell, and to bury someone is to place them in a grave."
   },
   {
     "id": "va002-19",
     "subtest": "VA",
     "difficulty": 3,
-    "relationship": "medicine-relieves",
+    "relationship": "remedy-and-ailment",
     "words": [
-      "analgesic",
-      "pain",
-      "antipyretic"
-    ],
-    "answer": "fever",
-    "distractors": [
+      "antiseptic",
       "infection",
-      "thermometer",
-      "cough",
-      "swelling"
+      "painkiller"
     ],
-    "explanation": "An analgesic is a medicine that relieves pain. An antipyretic is a medicine that reduces fever."
+    "answer": "ache",
+    "distractors": [
+      "bandage",
+      "fever",
+      "tablet",
+      "doctor"
+    ],
+    "explanation": "An antiseptic is used to prevent or treat infection, and a painkiller is used to relieve an ache."
   },
   {
     "id": "va002-20",
     "subtest": "VA",
     "difficulty": 3,
-    "relationship": "craftsperson-works-on",
+    "relationship": "craftsperson-and-product",
     "words": [
-      "lapidary",
-      "gemstone",
-      "farrier"
+      "goldsmith",
+      "ring",
+      "cobbler"
     ],
-    "answer": "horseshoe",
+    "answer": "boot",
     "distractors": [
-      "saddle",
-      "stable",
-      "anvil",
-      "hay"
+      "leather",
+      "heel",
+      "lace",
+      "polish"
     ],
-    "explanation": "A lapidary's craft is shaping and setting gemstones. A farrier's craft is shaping and fitting horseshoes."
+    "explanation": "A goldsmith makes or repairs a ring, and a cobbler makes or repairs a boot."
   },
   {
     "id": "va002-21",
     "subtest": "VA",
     "difficulty": 3,
-    "relationship": "maker-product",
+    "relationship": "worker-and-product",
     "words": [
-      "fletcher",
-      "arrow",
-      "wainwright"
+      "plumber",
+      "pipework",
+      "electrician"
     ],
-    "answer": "wagon",
+    "answer": "wiring",
     "distractors": [
-      "horse",
-      "cargo",
-      "harness",
-      "road"
+      "bulb",
+      "switch",
+      "socket",
+      "current"
     ],
-    "explanation": "A fletcher makes arrows. A wainwright makes wagons."
+    "explanation": "A plumber installs and repairs pipework, and an electrician installs and repairs wiring."
   },
   {
     "id": "va002-22",
     "subtest": "VA",
     "difficulty": 3,
-    "relationship": "adult-young",
+    "relationship": "adult-and-young",
     "words": [
-      "swan",
-      "cygnet",
-      "hare"
+      "duck",
+      "duckling",
+      "fox"
     ],
-    "answer": "leveret",
+    "answer": "cub",
     "distractors": [
-      "form",
-      "warren",
-      "rabbit",
-      "cub"
+      "den",
+      "vixen",
+      "pack",
+      "tail"
     ],
-    "explanation": "A young swan is called a cygnet. A young hare is called a leveret."
+    "explanation": "A duckling is a young duck, and a cub is a young fox."
   },
   {
     "id": "va002-23",
     "subtest": "VA",
     "difficulty": 3,
-    "relationship": "quality-in-excess",
+    "relationship": "moderate-to-excessive",
     "words": [
-      "frugal",
-      "miserly",
-      "cautious"
+      "proud",
+      "boastful",
+      "careful"
     ],
-    "answer": "timid",
+    "answer": "fussy",
     "distractors": [
-      "careful",
-      "wary",
-      "prudent",
-      "reckless"
+      "tidy",
+      "reckless",
+      "neat",
+      "calm"
     ],
-    "explanation": "Being frugal to a fault is being miserly. Being cautious to a fault is being timid."
+    "explanation": "Being boastful is an excessive form of being proud, and being fussy is an excessive form of being careful."
   },
   {
     "id": "va002-24",
     "subtest": "VA",
     "difficulty": 3,
-    "relationship": "verb-relieves-feeling",
+    "relationship": "verb-reduces-state",
     "words": [
-      "quench",
-      "thirst",
-      "allay"
+      "calm",
+      "panic",
+      "ease"
     ],
-    "answer": "suspicion",
+    "answer": "tension",
     "distractors": [
-      "danger",
-      "courage",
-      "warning",
-      "ally"
+      "rope",
+      "comfort",
+      "relief",
+      "effort"
     ],
-    "explanation": "To quench a thirst is to satisfy it and so make it go away. To allay a suspicion is to calm it and so make it go away."
+    "explanation": "To calm reduces panic, and to ease reduces tension."
   }
 ]

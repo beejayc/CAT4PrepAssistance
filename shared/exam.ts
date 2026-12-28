@@ -11,7 +11,7 @@ export interface Subtest {
   minutes: number;
 }
 
-/** Level F structure in exam order. Sources: docs/exam-format.md. */
+/** Level E structure in exam order (Year 8 / US Grade 7, ages 11.5–13.5). Sources: docs/exam-format.md. */
 export const EXAM: readonly Subtest[] = [
   { code: 'FC', name: 'Figure Classification', battery: 'Non-Verbal', part: 1, questions: 24, minutes: 10 },
   { code: 'FM', name: 'Figure Matrices', battery: 'Non-Verbal', part: 1, questions: 24, minutes: 10 },
@@ -26,8 +26,8 @@ export const EXAM: readonly Subtest[] = [
 /** Unconfirmed for the real test, so it is kept as one switch. */
 export const ALLOW_BACK_WITHIN_SUBTEST = true;
 
-export const MOCK_COUNT = 5;
-export const PRACTICE_PER_SUBTEST = 250;
+export const MOCK_COUNT = 10;
+export const PRACTICE_PER_SUBTEST = 300;
 
 export function getSubtest(code: SubtestCode): Subtest {
   const subtest = EXAM.find((s) => s.code === code);

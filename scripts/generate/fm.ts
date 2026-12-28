@@ -37,7 +37,7 @@ const WORDS: Record<Property, string> = { shape: 'shape', fill: 'shading', count
 
 function values(r: Random, property: Property, pattern: Pattern, size: number, turning: boolean): ((row: number, column: number) => Cell[Property]) {
   if (pattern === 'turn') {
-    const step = r.pick([90, -90, 45]);
+    const step = r.pick([90, -90]);
     const starts = Array.from({ length: size }, () => r.pick([0, 90, 180, 270]));
     return (row, col) => (((starts[row]! + step * col) % 360) + 360) % 360;
   }
@@ -84,7 +84,7 @@ function make(tag: string, { size, changes }: Spec, r: Random) {
     shape: turning ? [...TURNING] : new Set(cells.map((c) => c.shape)).size > 1 ? [...new Set(cells.map((c) => c.shape))] : [...PLAIN],
     fill: [...FILLS],
     count: [1, 2, 3],
-    rotation: turning ? [90, 180, 270, 45].map((d) => (answer.rotation + d) % 360) : [0],
+    rotation: turning ? [90, 180, 270].map((d) => (answer.rotation + d) % 360) : [0],
     marker: answer.marker >= 0 ? [0, 1, 2, 3] : [-1],
   };
   const changed = Object.keys(changes) as Property[];
@@ -133,6 +133,8 @@ function addLines(tag: string, each: number, r: Random) {
     const lines = r.shuffle(SEGMENTS.map((_, i) => i));
     return [lines.slice(0, each), lines.slice(each, 2 * each)] as const;
   });
+  const rowKeys = rows.map(([a, b]) => `${[...a].sort().join(',')}|${[...b].sort().join(',')}`);
+  if (new Set(rowKeys).size < 3) return null;
   const cells = rows.flatMap(([a, b]) => [a, b, [...a, ...b]]);
   const answer = cells.pop()!;
   const [a, b] = rows[2]!;
@@ -156,21 +158,22 @@ function addLines(tag: string, each: number, r: Random) {
 /** The right-hand cell is the left-hand one reflected. */
 function reflection(tag: string, r: Random) {
   const [top, bottom] = r.shuffle(TURNING.filter((s) => s !== 'arrow'));
-  const fill = r.pick(['none', 'grey', 'black'] as const);
+  const fill = r.pick(FILLS);
   const rotation = r.pick([0, 90, 180, 270]);
+  const leftFlip = r.pick([false, true]);
   const shape = (name: string, flip: boolean, turn = rotation) =>
-    scene([el(name, 50, 50, 60, { fill, flip, rotation: flip ? (360 - turn) % 360 : turn })]);
+    scene([el(name, 50, 50, 60, { fill, flip, rotation: flip !== leftFlip ? (360 - turn) % 360 : turn })]);
   return {
     rule: tag,
-    stem: [shape(top!, false), shape(top!, true), shape(bottom!, false)],
+    stem: [shape(top!, leftFlip), shape(top!, !leftFlip), shape(bottom!, leftFlip)],
     columns: 2,
-    answer: shape(bottom!, true),
+    answer: shape(bottom!, !leftFlip),
     wrong: [
-      shape(bottom!, false),
-      shape(bottom!, false, (rotation + 180) % 360),
-      shape(bottom!, true, (rotation + 180) % 360),
-      shape(top!, true),
-      shape(bottom!, false, (rotation + 90) % 360),
+      shape(bottom!, leftFlip),
+      shape(bottom!, leftFlip, (rotation + 180) % 360),
+      shape(bottom!, !leftFlip, (rotation + 180) % 360),
+      shape(top!, !leftFlip),
+      shape(bottom!, leftFlip, (rotation + 90) % 360),
     ],
     explanation: [{ text: 'The right-hand square is a mirror image of the left-hand one.' }],
   };
@@ -184,7 +187,7 @@ const RULES: [string, 1 | 2 | 3, Spec][] = [
   ['latin-count-fill', 2, { size: 3, changes: { shape: 'byRow', count: 'latin', fill: 'byColumn' } }],
   ['turn-fill', 2, { size: 3, changes: { rotation: 'turn', fill: 'byColumn', shape: 'byRow' } }],
   ['dot-fill', 2, { size: 3, changes: { marker: 'step', shape: 'byRow', fill: 'byColumn' } }],
-  ['latin-all', 3, { size: 3, changes: { shape: 'latin', count: 'latin', fill: 'latin' } }],
+  ['latin-shape-count', 3, { size: 3, changes: { shape: 'latin', count: 'latin', fill: 'byColumn' } }],
   ['turn-dot-fill', 3, { size: 3, changes: { rotation: 'turn', marker: 'step', fill: 'byColumn' } }],
   ['latin-dot', 3, { size: 3, changes: { shape: 'latin', fill: 'latin', marker: 'step' } }],
 ];

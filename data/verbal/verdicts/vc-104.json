@@ -1,1 +1,458 @@
-[{"ref": "q001", "answer": "encyclopaedia", "alsoDefensible": []}, {"ref": "q002", "answer": "yell", "alsoDefensible": []}, {"ref": "q003", "answer": "biennium", "alsoDefensible": []}, {"ref": "q004", "answer": "entreaty", "alsoDefensible": []}, {"ref": "q005", "answer": "doggedness", "alsoDefensible": []}, {"ref": "q006", "answer": "gazette", "alsoDefensible": []}, {"ref": "q007", "answer": "flash", "alsoDefensible": []}, {"ref": "q008", "answer": "ensemble", "alsoDefensible": []}, {"ref": "q009", "answer": "prolix", "alsoDefensible": []}, {"ref": "q010", "answer": "personification", "alsoDefensible": []}, {"ref": "q011", "answer": "beginner", "alsoDefensible": []}, {"ref": "q012", "answer": "paucity", "alsoDefensible": []}, {"ref": "q013", "answer": "diary", "alsoDefensible": []}, {"ref": "q014", "answer": "stipend", "alsoDefensible": []}, {"ref": "q015", "answer": "decision", "alsoDefensible": []}, {"ref": "q016", "answer": "trader", "alsoDefensible": []}, {"ref": "q017", "answer": "overseer", "alsoDefensible": []}, {"ref": "q018", "answer": "duty", "alsoDefensible": []}, {"ref": "q019", "answer": "equanimity", "alsoDefensible": []}, {"ref": "q020", "answer": "emissary", "alsoDefensible": []}, {"ref": "q021", "answer": "memo", "alsoDefensible": []}, {"ref": "q022", "answer": "coda", "alsoDefensible": []}, {"ref": "q023", "answer": "personnel", "alsoDefensible": []}, {"ref": "q024", "answer": "bank draft", "alsoDefensible": []}, {"ref": "q025", "answer": "allude", "alsoDefensible": []}, {"ref": "q026", "answer": "compliment", "alsoDefensible": []}, {"ref": "q027", "answer": "covenant", "alsoDefensible": []}, {"ref": "q028", "answer": "viewers", "alsoDefensible": []}, {"ref": "q029", "answer": "dash", "alsoDefensible": ["full stop", "question mark", "exclamation mark"]}, {"ref": "q030", "answer": "adjudicator", "alsoDefensible": []}, {"ref": "q031", "answer": "sweet-talk", "alsoDefensible": []}, {"ref": "q032", "answer": "target", "alsoDefensible": []}, {"ref": "q033", "answer": "cryptogram", "alsoDefensible": ["alphabet"]}, {"ref": "q034", "answer": "sagacity", "alsoDefensible": []}, {"ref": "q035", "answer": "forthrightness", "alsoDefensible": []}, {"ref": "q036", "answer": "introduction", "alsoDefensible": []}, {"ref": "q037", "answer": "contravention", "alsoDefensible": []}, {"ref": "q038", "answer": "bitterness", "alsoDefensible": []}, {"ref": "q039", "answer": "deficit", "alsoDefensible": []}, {"ref": "q040", "answer": "dabbler", "alsoDefensible": []}, {"ref": "q041", "answer": "burglary", "alsoDefensible": []}, {"ref": "q042", "answer": "morality tale", "alsoDefensible": []}, {"ref": "q043", "answer": "aphorism", "alsoDefensible": []}, {"ref": "q044", "answer": "tittle-tattle", "alsoDefensible": []}, {"ref": "q045", "answer": "cook", "alsoDefensible": []}, {"ref": "q046", "answer": "affix", "alsoDefensible": []}, {"ref": "q047", "answer": "pandemonium", "alsoDefensible": []}, {"ref": "q048", "answer": "confederation", "alsoDefensible": []}, {"ref": "q049", "answer": "pithy", "alsoDefensible": []}, {"ref": "q050", "answer": "commiseration", "alsoDefensible": []}, {"ref": "q051", "answer": "rapture", "alsoDefensible": []}, {"ref": "q052", "answer": "promise", "alsoDefensible": []}, {"ref": "q053", "answer": "centenary", "alsoDefensible": []}, {"ref": "q054", "answer": "absolve", "alsoDefensible": []}, {"ref": "q055", "answer": "consultation", "alsoDefensible": []}, {"ref": "q056", "answer": "speech", "alsoDefensible": []}, {"ref": "q057", "answer": "step down", "alsoDefensible": []}, {"ref": "q058", "answer": "aeon", "alsoDefensible": []}, {"ref": "q059", "answer": "twilight", "alsoDefensible": []}, {"ref": "q060", "answer": "earlier", "alsoDefensible": []}, {"ref": "q061", "answer": "wealth", "alsoDefensible": []}, {"ref": "q062", "answer": "money box", "alsoDefensible": []}, {"ref": "q063", "answer": "reproach", "alsoDefensible": []}, {"ref": "q064", "answer": "authorise", "alsoDefensible": []}, {"ref": "q065", "answer": "lineage", "alsoDefensible": []}, {"ref": "q066", "answer": "inception", "alsoDefensible": []}, {"ref": "q067", "answer": "markdown", "alsoDefensible": []}, {"ref": "q068", "answer": "coach", "alsoDefensible": []}, {"ref": "q069", "answer": "printer", "alsoDefensible": []}, {"ref": "q070", "answer": "rescind", "alsoDefensible": []}, {"ref": "q071", "answer": "integrity", "alsoDefensible": []}, {"ref": "q072", "answer": "mumble", "alsoDefensible": []}, {"ref": "q073", "answer": "ordinance", "alsoDefensible": []}, {"ref": "q074", "answer": "arcade", "alsoDefensible": []}, {"ref": "q075", "answer": "tribunal", "alsoDefensible": []}, {"ref": "q076", "answer": "authorisation", "alsoDefensible": []}, {"ref": "q077", "answer": "essayist", "alsoDefensible": []}, {"ref": "q078", "answer": "annual", "alsoDefensible": []}, {"ref": "q079", "answer": "summary", "alsoDefensible": []}, {"ref": "q080", "answer": "premium", "alsoDefensible": []}, {"ref": "q081", "answer": "conjunction", "alsoDefensible": []}, {"ref": "q082", "answer": "ballad", "alsoDefensible": []}, {"ref": "q083", "answer": "blacksmith", "alsoDefensible": []}, {"ref": "q084", "answer": "endless", "alsoDefensible": []}, {"ref": "q085", "answer": "grant", "alsoDefensible": []}, {"ref": "q086", "answer": "charter", "alsoDefensible": []}, {"ref": "q087", "answer": "throng", "alsoDefensible": []}, {"ref": "q088", "answer": "alarm", "alsoDefensible": []}, {"ref": "q089", "answer": "ephemeral", "alsoDefensible": []}, {"ref": "q090", "answer": "helper", "alsoDefensible": []}]
+[
+ {
+  "ref": "q001",
+  "answer": "encyclopaedia",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q002",
+  "answer": "yell",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q003",
+  "answer": "biennium",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q004",
+  "answer": "entreaty",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q005",
+  "answer": "doggedness",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q006",
+  "answer": "gazette",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q007",
+  "answer": "flash",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q008",
+  "answer": "ensemble",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q009",
+  "answer": "rambling",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q010",
+  "answer": "personification",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q011",
+  "answer": "beginner",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q012",
+  "answer": "paucity",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q013",
+  "answer": "diary",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q014",
+  "answer": "stipend",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q015",
+  "answer": "decision",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q016",
+  "answer": "trader",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q017",
+  "answer": "overseer",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q018",
+  "answer": "duty",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q019",
+  "answer": "equanimity",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q020",
+  "answer": "emissary",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q021",
+  "answer": "memo",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q022",
+  "answer": "coda",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q023",
+  "answer": "personnel",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q024",
+  "answer": "bank draft",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q025",
+  "answer": "allude",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q026",
+  "answer": "compliment",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q027",
+  "answer": "covenant",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q028",
+  "answer": "viewers",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q029",
+  "answer": "dash",
+  "alsoDefensible": [
+   "full stop",
+   "question mark",
+   "exclamation mark"
+  ]
+ },
+ {
+  "ref": "q030",
+  "answer": "adjudicator",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q031",
+  "answer": "sweet-talk",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q032",
+  "answer": "target",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q033",
+  "answer": "cryptogram",
+  "alsoDefensible": [
+   "alphabet"
+  ]
+ },
+ {
+  "ref": "q034",
+  "answer": "insight",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q035",
+  "answer": "forthrightness",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q036",
+  "answer": "introduction",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q037",
+  "answer": "contravention",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q038",
+  "answer": "bitterness",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q039",
+  "answer": "deficit",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q040",
+  "answer": "dabbler",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q041",
+  "answer": "burglary",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q042",
+  "answer": "morality tale",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q043",
+  "answer": "aphorism",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q044",
+  "answer": "tittle-tattle",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q045",
+  "answer": "cook",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q046",
+  "answer": "affix",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q047",
+  "answer": "pandemonium",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q048",
+  "answer": "confederation",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q049",
+  "answer": "pithy",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q050",
+  "answer": "commiseration",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q051",
+  "answer": "rapture",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q052",
+  "answer": "promise",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q053",
+  "answer": "centenary",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q054",
+  "answer": "absolve",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q055",
+  "answer": "consultation",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q056",
+  "answer": "speech",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q057",
+  "answer": "step down",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q058",
+  "answer": "aeon",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q059",
+  "answer": "twilight",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q060",
+  "answer": "earlier",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q061",
+  "answer": "wealth",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q062",
+  "answer": "money box",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q063",
+  "answer": "reproach",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q064",
+  "answer": "authorise",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q065",
+  "answer": "lineage",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q066",
+  "answer": "inception",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q067",
+  "answer": "markdown",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q068",
+  "answer": "coach",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q069",
+  "answer": "printer",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q070",
+  "answer": "rescind",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q071",
+  "answer": "integrity",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q072",
+  "answer": "mumble",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q073",
+  "answer": "ordinance",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q074",
+  "answer": "arcade",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q075",
+  "answer": "tribunal",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q076",
+  "answer": "authorisation",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q077",
+  "answer": "essayist",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q078",
+  "answer": "annual",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q079",
+  "answer": "summary",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q080",
+  "answer": "premium",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q081",
+  "answer": "conjunction",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q082",
+  "answer": "ballad",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q083",
+  "answer": "blacksmith",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q084",
+  "answer": "endless",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q085",
+  "answer": "grant",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q086",
+  "answer": "charter",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q087",
+  "answer": "throng",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q088",
+  "answer": "alarm",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q089",
+  "answer": "ephemeral",
+  "alsoDefensible": []
+ },
+ {
+  "ref": "q090",
+  "answer": "helper",
+  "alsoDefensible": []
+ }
+]

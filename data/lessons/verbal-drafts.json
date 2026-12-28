@@ -22,20 +22,20 @@
   "id": "lesson-vc-2",
   "subtest": "VC",
   "difficulty": 2,
-  "relationship": "fixed-quantities",
+  "relationship": "places-where-boats-moor",
   "words": [
-   "dozen",
-   "pair",
-   "score"
+   "harbour",
+   "marina",
+   "dock"
   ],
-  "answer": "gross",
+  "answer": "port",
   "distractors": [
-   "half",
-   "number",
-   "several",
-   "many"
+   "lighthouse",
+   "island",
+   "beach",
+   "cliff"
   ],
-  "explanation": "A pair is 2, a dozen 12, a score 20 and a gross 144: each names an exact whole number. Half is a fraction, while several and many are not exact."
+  "explanation": "A harbour, marina, dock and port are all places where boats or ships moor and shelter. A lighthouse, island, beach and cliff are coastal features, not mooring places."
  },
  {
   "id": "lesson-vc-3",

@@ -1,3 +1,4 @@
+import { drawingKey } from '../../shared/geometry';
 import { createRandom, type Random } from '../../shared/random';
 import type { Fill, LineStyle, Question, Scene } from '../../shared/types';
 import { el, makeFigureQuestion, scene, type FigureRule } from './figure-common';
@@ -58,7 +59,10 @@ const dotsFromSides = (offset: number, words: string): Clause => ({
     const outer = f.outer === 'circle' ? r.pick(polygons) : f.outer;
     return { ...f, outer, dots: SIDES[outer] + offset };
   },
-  break: (f, r) => ({ ...f, dots: Math.max(1, f.dots + r.pick([1, -1])) }),
+  break: (f, r) => {
+    const delta = f.dots >= 7 ? -1 : f.dots <= 2 ? 1 : r.pick([1, -1]);
+    return { ...f, dots: f.dots + delta };
+  },
 });
 const oneFewerSide: Clause = {
   text: 'the small shape has one side fewer than the large one',
@@ -81,7 +85,6 @@ const RULES: [string, 1 | 2 | 3, Clause[]][] = [
   ['dots-and-fill', 3, [dotsFromSides(0, 'there are as many dots as the large shape has sides'), innerFill('black', 'black')]],
   ['dots-less-and-outer', 3, [dotsFromSides(-1, 'there is one dot fewer than the large shape has sides'), outerFill('hatched', 'striped')]],
   ['fewer-side-dashed', 3, [oneFewerSide, dashed]],
-  ['match-fill-dashed', 3, [innerMatches, innerFill('hatched', 'striped'), dashed]],
 ];
 
 const TURNING = ['arrow', 'ell', 'flag'] as const;
@@ -108,9 +111,11 @@ const sameTurn: FigureRule = {
   difficulty: 1,
   make: (r) => {
     const way = r.pick([0, 45, 90, 135, 180, 225, 270, 315]);
-    const stem = r.shuffle(['none', 'grey', 'black', 'hatched'] as const).slice(0, 3).map((f) => single('arrow', way, f));
+    const order = r.shuffle(['none', 'grey', 'black', 'hatched'] as const);
+    const stem = order.slice(0, 3).map((f) => single('arrow', way, f));
+    const answer = single('arrow', way, order[3]!);
     const wrong = Array.from({ length: 10 }, () => single('arrow', (way + r.pick([45, 90, 180, 270, 315])) % 360, fills(r)));
-    return drafted('same-turn', stem, single('arrow', way, fills(r)), wrong, 'the arrow points the same way');
+    return drafted('same-turn', stem, answer, wrong, 'the arrow points the same way');
   },
 };
 
@@ -133,9 +138,13 @@ const bigger: FigureRule = {
       const [a, b] = r.shuffle(PLAIN);
       return scene([el(a!, 27, 50, left, { fill: fills(r) }), el(b!, 73, 50, right, { fill: fills(r) })]);
     };
+    const stem = [pair(44, 24), pair(44, 24), pair(44, 24)];
+    const answer = pair(44, 24);
+    const stemKeys = stem.map(drawingKey);
+    if (new Set(stemKeys).size < 3 || stemKeys.includes(drawingKey(answer))) return null;
     // Always clearly swapped: equal sizes of different shapes would not look equal.
     const wrong = Array.from({ length: 8 }, () => pair(24, 44));
-    return drafted('larger-on-left', [pair(44, 24), pair(44, 24), pair(44, 24)], pair(44, 24), wrong, 'the shape on the left is larger than the one on the right');
+    return drafted('larger-on-left', stem, answer, wrong, 'the shape on the left is larger than the one on the right');
   },
 };
 
@@ -164,6 +173,9 @@ const CLAUSE_RULES: FigureRule[] = RULES.map(([tag, difficulty, clauses]) => ({
 
     const answer = obey(base());
     if (usesDots && answer.dots > 7) return null;
+    const stemScenes = stem.map(draw);
+    const answerScene = draw(answer);
+    if (stemScenes.map(drawingKey).includes(drawingKey(answerScene))) return null;
     // Each wrong option obeys all parts of the rule but one.
     const wrong = Array.from({ length: 12 }, (_, n) => {
       const skip = n % clauses.length;
@@ -171,9 +183,9 @@ const CLAUSE_RULES: FigureRule[] = RULES.map(([tag, difficulty, clauses]) => ({
     });
     return {
       rule: tag,
-      stem: stem.map(draw),
+      stem: stemScenes,
       columns: 3,
-      answer: draw(answer),
+      answer: answerScene,
       wrong: wrong.map(draw),
       explanation: [
         { text: `In all three figures, ${clauses.map((c) => c.text).join(' and ')}.` },

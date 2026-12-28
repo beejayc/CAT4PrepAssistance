@@ -23,22 +23,29 @@ const opposite = (s: Step): Step =>
 interface Spec {
   inputs: [number, number, number];
   steps: Step[];
-  /** Square or cube the number before the steps. */
-  power?: 2 | 3;
+  /** Square the number before the steps. */
+  power?: 2;
+  /** Square the number after the steps. */
+  powerAfter?: 2;
   /** Then add (1) or subtract (-1) the number itself. */
   own?: 1 | -1;
 }
 
-function draft(tag: string, { inputs, steps, power, own }: Spec) {
+function draft(tag: string, { inputs, steps, power, powerAfter, own }: Spec) {
   if (new Set(inputs).size !== 3) return null;
   const start = (x: number) => (power ? x ** power : x);
+  const finish = (v: number) => (powerAfter ? v ** powerAfter : v);
   const apply = (x: number, parts: Step[] = steps) =>
-    parts.reduce((v, s) => run(s, v), start(x)) + (own ?? 0) * x;
-  // Every stage must be a whole number, so that no working needs fractions.
-  const whole = (x: number) => steps.every((_, i) => Number.isInteger(steps.slice(0, i + 1).reduce((v, s) => run(s, v), start(x))));
+    finish(parts.reduce((v, s) => run(s, v), start(x))) + (own ?? 0) * x;
+  // Every stage must be a whole non-negative number, so that no working needs fractions or negatives.
+  const whole = (x: number) =>
+    steps.every((_, i) => {
+      const val = steps.slice(0, i + 1).reduce((v, s) => run(s, v), start(x));
+      return Number.isInteger(val) && val > 0;
+    });
   if (!inputs.every(whole)) return null;
   const results = inputs.map((x) => apply(x));
-  if (results.some((r) => r < 0 || r > 350)) return null;
+  if (results.some((r) => r < 0 || r > 200)) return null;
   const [a, c, e] = inputs;
   const [b, d, answer] = results as [number, number, number];
 
@@ -46,19 +53,24 @@ function draft(tag: string, { inputs, steps, power, own }: Spec) {
     let value = x;
     const lines: string[] = [];
     if (power) {
-      lines.push(`${Array(power).fill(x).join(' × ')} = ${start(x)}`);
+      lines.push(`${x} × ${x} = ${start(x)}`);
       value = start(x);
     }
     for (const step of steps) {
       lines.push(`${value} ${step.symbol} ${step.k} = ${run(step, value)}`);
       value = run(step, value);
     }
+    if (powerAfter) {
+      lines.push(`${value} × ${value} = ${finish(value)}`);
+      value = finish(value);
+    }
     if (own) lines.push(`${value} ${own > 0 ? '+' : '−'} ${x} = ${value + own * x}`);
     return lines.join(', then ');
   };
   const words = [
-    ...(power === 2 ? ['square the number'] : power === 3 ? ['cube the number'] : []),
+    ...(power === 2 ? ['square the number'] : []),
     ...steps.map((s) => s.words),
+    ...(powerAfter === 2 ? ['square the number'] : []),
     ...(own ? [own > 0 ? 'add the number you started with' : 'subtract the number you started with'] : []),
   ].join(', then ');
 
@@ -83,6 +95,7 @@ function draft(tag: string, { inputs, steps, power, own }: Spec) {
     ...(last ? [apply(e, [...steps.slice(0, -1), opposite(last)]), apply(e, steps.slice(0, -1))] : []),
     ...(steps.length === 2 ? [apply(e, [steps[1]!, steps[0]!]), answer + steps[1]!.k, answer - steps[1]!.k] : []),
     ...(power ? [start(e), start(e) - (own ?? 0) * e, answer + e, answer - e] : []),
+    ...(powerAfter && last ? [e * e + last.k, e * e - last.k, e * e] : []),
     d + (e - c),
   ];
 
@@ -112,7 +125,7 @@ const rule = (tag: string, difficulty: 1 | 2 | 3, spec: (r: Random) => Spec): Ru
   make: (r) => draft(tag, spec(r)),
 });
 
-/** Level follows the reference paper: no rule is a single operation. */
+/** CAT4 Level E (Year 8): no single-operation rules, no cubes, outputs ≤ 200. */
 export const NA_RULES: RuleMaker[] = [
   rule('multiply-then-add', 1, (r) => ({ inputs: three(r, 4, 16), steps: [times(r.int(2, 5)), add(r.int(1, 9))] })),
   rule('multiply-then-subtract', 1, (r) => ({
@@ -136,13 +149,13 @@ export const NA_RULES: RuleMaker[] = [
     inputs: three(r, 10, 26),
     steps: [subtract(r.int(2, 8)), times(r.int(3, 6))],
   })),
-  // Larger inputs, so that the pairs cannot also be read as a small multiply-and-subtract.
-  rule('square-then-add', 3, (r) => ({ inputs: three(r, 4, 14), steps: [add(r.int(1, 9))], power: 2 })),
-  rule('square-then-subtract', 3, (r) => ({ inputs: three(r, 4, 15), steps: [subtract(r.int(1, 9))], power: 2 })),
-  rule('square-plus-number', 3, (r) => ({ inputs: three(r, 4, 15), steps: [], power: 2, own: 1 })),
-  rule('square-minus-number', 3, (r) => ({ inputs: three(r, 4, 15), steps: [], power: 2, own: -1 })),
-  rule('cube-then-add', 3, (r) => ({ inputs: three(r, 2, 6), steps: [add(r.int(1, 5))], power: 3 })),
-  rule('cube-then-subtract', 3, (r) => ({ inputs: three(r, 2, 7), steps: [subtract(r.int(1, 5))], power: 3 })),
+  // Larger inputs (up to 12² = 144), so that the pairs cannot also be read as a small multiply-and-subtract.
+  rule('square-then-add', 3, (r) => ({ inputs: three(r, 4, 12), steps: [add(r.int(1, 9))], power: 2 })),
+  rule('square-then-subtract', 3, (r) => ({ inputs: three(r, 4, 12), steps: [subtract(r.int(1, 9))], power: 2 })),
+  rule('square-plus-number', 3, (r) => ({ inputs: three(r, 4, 12), steps: [], power: 2, own: 1 })),
+  rule('square-minus-number', 3, (r) => ({ inputs: three(r, 4, 12), steps: [], power: 2, own: -1 })),
+  rule('add-then-square', 3, (r) => ({ inputs: three(r, 3, 10), steps: [add(r.int(1, 4))], powerAfter: 2 })),
+  rule('subtract-then-square', 3, (r) => ({ inputs: three(r, 5, 14), steps: [subtract(r.int(1, 4))], powerAfter: 2 })),
 ];
 
 export function generateNA(seed: number, difficulty: 1 | 2 | 3): Question {

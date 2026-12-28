@@ -11,8 +11,25 @@ const STEPS: Point[] = [[1, 0], [0, 1], [1, 1], [1, -1], [1, 2], [2, 1], [2, -1]
 
 const inGrid = (p: Point, max: number) => p[0] >= 0 && p[0] <= max && p[1] >= 0 && p[1] <= max;
 const parallel = (a: Point, b: Point) => a[0] * b[1] - a[1] * b[0] === 0;
+const cross = (ax: number, ay: number, bx: number, by: number) => ax * by - ay * bx;
 
-/** A random path of `count` segments inside a 4 x 4 box; closed paths end where they began. */
+function segmentsCrossOrOverlap([a, b]: [Point, Point], [c, d]: [Point, Point]): boolean {
+  const [dx, dy] = [b[0] - a[0], b[1] - a[1]];
+  const d1 = cross(d[0] - c[0], d[1] - c[1], a[0] - c[0], a[1] - c[1]);
+  const d2 = cross(d[0] - c[0], d[1] - c[1], b[0] - c[0], b[1] - c[1]);
+  const d3 = cross(dx, dy, c[0] - a[0], c[1] - a[1]);
+  const d4 = cross(dx, dy, d[0] - a[0], d[1] - a[1]);
+  if (((d1 > 0 && d2 < 0) || (d1 < 0 && d2 > 0)) && ((d3 > 0 && d4 < 0) || (d3 < 0 && d4 > 0))) return true;
+  if (d3 === 0 && d4 === 0) {
+    const lenSq = dx * dx + dy * dy;
+    const t3 = ((c[0] - a[0]) * dx + (c[1] - a[1]) * dy) / lenSq;
+    const t4 = ((d[0] - a[0]) * dx + (d[1] - a[1]) * dy) / lenSq;
+    return Math.min(1, Math.max(t3, t4)) - Math.max(0, Math.min(t3, t4)) > 1e-6;
+  }
+  return false;
+}
+
+/** A random simple (non-self-intersecting) path of `count` segments inside a 4 x 4 box; closed paths end where they began. */
 function randomPath(r: Random, count: number, closed: boolean): Point[] | null {
   const points: Point[] = [[r.int(0, 4), r.int(0, 4)]];
   let previous: Point = [0, 0];
@@ -27,8 +44,15 @@ function randomPath(r: Random, count: number, closed: boolean): Point[] | null {
   }
   if (closed) {
     const last: Point = [points[0]![0] - points.at(-1)![0], points[0]![1] - points.at(-1)![1]];
-    if (parallel(last, previous)) return null;
+    const first: Point = [points[1]![0] - points[0]![0], points[1]![1] - points[0]![1]];
+    if (parallel(last, previous) || parallel(last, first)) return null;
     points.push(points[0]!);
+  }
+  const segs: [Point, Point][] = points.slice(1).map((p, i) => [points[i]!, p]);
+  for (let i = 0; i < segs.length; i++) {
+    for (let j = i + 1; j < segs.length; j++) {
+      if (segmentsCrossOrOverlap(segs[i]!, segs[j]!)) return null;
+    }
   }
   return points;
 }
@@ -72,6 +96,7 @@ function nearMisses(r: Random, shape: Point[]): Point[][] {
   const moved = shape.map(([x, y], i): Point => (i === corner ? [x + r.pick([1, -1]), y] : [x, y]));
   const closed = shape[0]![0] === shape.at(-1)![0] && shape[0]![1] === shape.at(-1)![1];
   if (closed && (corner === 0 || corner === shape.length - 1)) moved[0] = moved[shape.length - 1] = [shape[0]![0] + 1, shape[0]![1]];
+  const hasZeroSeg = (pts: Point[]) => pts.slice(1).some((p, i) => p[0] === pts[i]![0] && p[1] === pts[i]![1]);
   return r.shuffle([
     shape.map(([x, y]): Point => [size - x, y]),
     shape.map(([x, y]): Point => [x, size - y]),
@@ -79,7 +104,7 @@ function nearMisses(r: Random, shape: Point[]): Point[][] {
     moved,
     shape.slice(0, -1),
     shape.slice(1),
-  ]).map(trim).filter((p) => p.every((q) => inGrid(q, 6)));
+  ]).map(trim).filter((p) => p.every((q) => inGrid(q, 6)) && !hasZeroSeg(p));
 }
 
 function make(tag: string, segments: number, closed: boolean, extra: number, r: Random) {
@@ -124,10 +149,11 @@ function findPlaced(drawing: Scene, shape: Point[]) {
 const RULES: [string, 1 | 2 | 3, number, boolean, number][] = [
   ['open-three', 1, 3, false, 3],
   ['closed-four', 1, 4, true, 3],
-  ['open-four', 2, 4, false, 4],
-  ['closed-five', 2, 5, true, 4],
-  ['open-five', 3, 5, false, 5],
-  ['closed-six', 3, 6, true, 5],
+  ['open-four', 2, 4, false, 3],
+  ['closed-four-dense', 2, 4, true, 4],
+  ['closed-five', 2, 5, true, 3],
+  ['open-five', 3, 5, false, 4],
+  ['closed-five-dense', 3, 5, true, 4],
 ];
 
 export const FR_RULES: FigureRule[] = RULES.map(([tag, difficulty, segments, closed, extra]) => ({

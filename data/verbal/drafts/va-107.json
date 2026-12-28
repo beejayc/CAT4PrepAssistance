@@ -1,0 +1,1484 @@
+[
+  {
+    "id": "va107-01",
+    "subtest": "VA",
+    "difficulty": 1,
+    "relationship": "antonym",
+    "words": [
+      "ancient",
+      "modern",
+      "fragile"
+    ],
+    "answer": "sturdy",
+    "distractors": [
+      "broken",
+      "glass",
+      "delicate",
+      "thin"
+    ],
+    "explanation": "Ancient and modern are opposites, and fragile and sturdy are opposites."
+  },
+  {
+    "id": "va107-02",
+    "subtest": "VA",
+    "difficulty": 1,
+    "relationship": "antonym",
+    "words": [
+      "borrow",
+      "lend",
+      "buy"
+    ],
+    "answer": "sell",
+    "distractors": [
+      "shop",
+      "money",
+      "price",
+      "spend"
+    ],
+    "explanation": "Borrow and lend are opposites, and buy and sell are opposites."
+  },
+  {
+    "id": "va107-03",
+    "subtest": "VA",
+    "difficulty": 1,
+    "relationship": "antonym",
+    "words": [
+      "whisper",
+      "shout",
+      "crawl"
+    ],
+    "answer": "sprint",
+    "distractors": [
+      "walk",
+      "race",
+      "track",
+      "move"
+    ],
+    "explanation": "Whisper and shout are opposites in volume, and crawl and sprint are opposites in speed."
+  },
+  {
+    "id": "va107-04",
+    "subtest": "VA",
+    "difficulty": 1,
+    "relationship": "antonym",
+    "words": [
+      "victory",
+      "loss",
+      "start"
+    ],
+    "answer": "finish",
+    "distractors": [
+      "race",
+      "medal",
+      "middle",
+      "pause"
+    ],
+    "explanation": "Victory and loss are opposites, and start and finish are opposites."
+  },
+  {
+    "id": "va107-05",
+    "subtest": "VA",
+    "difficulty": 1,
+    "relationship": "antonym",
+    "words": [
+      "generous",
+      "selfish",
+      "polite"
+    ],
+    "answer": "rude",
+    "distractors": [
+      "kind",
+      "quiet",
+      "strict",
+      "shy"
+    ],
+    "explanation": "Generous and selfish are opposites, and polite and rude are opposites."
+  },
+  {
+    "id": "va107-06",
+    "subtest": "VA",
+    "difficulty": 1,
+    "relationship": "synonym",
+    "words": [
+      "tidy",
+      "neat",
+      "huge"
+    ],
+    "answer": "enormous",
+    "distractors": [
+      "tiny",
+      "wide",
+      "heavy",
+      "tall"
+    ],
+    "explanation": "Tidy and neat are synonyms, and huge and enormous are synonyms."
+  },
+  {
+    "id": "va107-07",
+    "subtest": "VA",
+    "difficulty": 1,
+    "relationship": "synonym",
+    "words": [
+      "rapid",
+      "swift",
+      "silent"
+    ],
+    "answer": "noiseless",
+    "distractors": [
+      "loud",
+      "calm",
+      "slow",
+      "gentle"
+    ],
+    "explanation": "Rapid and swift are synonyms, and silent and noiseless are synonyms."
+  },
+  {
+    "id": "va107-08",
+    "subtest": "VA",
+    "difficulty": 1,
+    "relationship": "synonym",
+    "words": [
+      "wealthy",
+      "rich",
+      "clever"
+    ],
+    "answer": "smart",
+    "distractors": [
+      "wise",
+      "lucky",
+      "kind",
+      "strict"
+    ],
+    "explanation": "Wealthy and rich are synonyms, and clever and smart are synonyms."
+  },
+  {
+    "id": "va107-09",
+    "subtest": "VA",
+    "difficulty": 1,
+    "relationship": "synonym",
+    "words": [
+      "leap",
+      "jump",
+      "weep"
+    ],
+    "answer": "cry",
+    "distractors": [
+      "laugh",
+      "sigh",
+      "frown",
+      "smile"
+    ],
+    "explanation": "Leap and jump are synonyms, and weep and cry are synonyms."
+  },
+  {
+    "id": "va107-10",
+    "subtest": "VA",
+    "difficulty": 1,
+    "relationship": "synonym",
+    "words": [
+      "assist",
+      "help",
+      "reply"
+    ],
+    "answer": "answer",
+    "distractors": [
+      "ask",
+      "speak",
+      "listen",
+      "tell"
+    ],
+    "explanation": "Assist and help are synonyms, and reply and answer are synonyms."
+  },
+  {
+    "id": "va107-11",
+    "subtest": "VA",
+    "difficulty": 1,
+    "relationship": "degree-of-intensity",
+    "words": [
+      "cool",
+      "icy",
+      "warm"
+    ],
+    "answer": "boiling",
+    "distractors": [
+      "mild",
+      "sunny",
+      "dry",
+      "steamy"
+    ],
+    "explanation": "Icy is an extreme form of cool, and boiling is an extreme form of warm."
+  },
+  {
+    "id": "va107-12",
+    "subtest": "VA",
+    "difficulty": 1,
+    "relationship": "degree-of-intensity",
+    "words": [
+      "chuckle",
+      "roar",
+      "drizzle"
+    ],
+    "answer": "pour",
+    "distractors": [
+      "cloud",
+      "umbrella",
+      "puddle",
+      "mist"
+    ],
+    "explanation": "To roar is a much stronger form of to chuckle, and to pour is a much stronger form of to drizzle."
+  },
+  {
+    "id": "va107-13",
+    "subtest": "VA",
+    "difficulty": 1,
+    "relationship": "cause-and-effect",
+    "words": [
+      "rain",
+      "puddle",
+      "snow"
+    ],
+    "answer": "drift",
+    "distractors": [
+      "winter",
+      "cold",
+      "cloud",
+      "coat"
+    ],
+    "explanation": "Rain gathers into a puddle, and snow gathers into a drift."
+  },
+  {
+    "id": "va107-14",
+    "subtest": "VA",
+    "difficulty": 1,
+    "relationship": "cause-and-effect",
+    "words": [
+      "cut",
+      "scar",
+      "burn"
+    ],
+    "answer": "blister",
+    "distractors": [
+      "flame",
+      "bandage",
+      "heat",
+      "smoke"
+    ],
+    "explanation": "A cut can leave a scar, and a burn can cause a blister."
+  },
+  {
+    "id": "va107-15",
+    "subtest": "VA",
+    "difficulty": 1,
+    "relationship": "worker-and-workplace",
+    "words": [
+      "chef",
+      "kitchen",
+      "mechanic"
+    ],
+    "answer": "garage",
+    "distractors": [
+      "spanner",
+      "engine",
+      "tyre",
+      "oil"
+    ],
+    "explanation": "A chef works in a kitchen, and a mechanic works in a garage."
+  },
+  {
+    "id": "va107-16",
+    "subtest": "VA",
+    "difficulty": 1,
+    "relationship": "worker-and-workplace",
+    "words": [
+      "farmer",
+      "farm",
+      "sailor"
+    ],
+    "answer": "ship",
+    "distractors": [
+      "anchor",
+      "ocean",
+      "compass",
+      "rope"
+    ],
+    "explanation": "A farmer works on a farm, and a sailor works on a ship."
+  },
+  {
+    "id": "va107-17",
+    "subtest": "VA",
+    "difficulty": 1,
+    "relationship": "worker-and-tool",
+    "words": [
+      "painter",
+      "paintbrush",
+      "carpenter"
+    ],
+    "answer": "saw",
+    "distractors": [
+      "plank",
+      "workshop",
+      "nail",
+      "glue"
+    ],
+    "explanation": "A painter uses a paintbrush, and a carpenter uses a saw."
+  },
+  {
+    "id": "va107-18",
+    "subtest": "VA",
+    "difficulty": 1,
+    "relationship": "worker-and-tool",
+    "words": [
+      "doctor",
+      "stethoscope",
+      "astronomer"
+    ],
+    "answer": "telescope",
+    "distractors": [
+      "star",
+      "planet",
+      "observatory",
+      "moon"
+    ],
+    "explanation": "A doctor uses a stethoscope, and an astronomer uses a telescope."
+  },
+  {
+    "id": "va107-19",
+    "subtest": "VA",
+    "difficulty": 1,
+    "relationship": "object-and-function",
+    "words": [
+      "scissors",
+      "cut",
+      "broom"
+    ],
+    "answer": "sweep",
+    "distractors": [
+      "dust",
+      "floor",
+      "handle",
+      "bristle"
+    ],
+    "explanation": "Scissors are used to cut, and a broom is used to sweep."
+  },
+  {
+    "id": "va107-20",
+    "subtest": "VA",
+    "difficulty": 1,
+    "relationship": "object-and-function",
+    "words": [
+      "sponge",
+      "absorb",
+      "mirror"
+    ],
+    "answer": "reflect",
+    "distractors": [
+      "glass",
+      "frame",
+      "wall",
+      "shine"
+    ],
+    "explanation": "A sponge is used to absorb, and a mirror is used to reflect."
+  },
+  {
+    "id": "va107-21",
+    "subtest": "VA",
+    "difficulty": 1,
+    "relationship": "sequence",
+    "words": [
+      "Monday",
+      "Tuesday",
+      "January"
+    ],
+    "answer": "February",
+    "distractors": [
+      "March",
+      "winter",
+      "month",
+      "calendar"
+    ],
+    "explanation": "Tuesday immediately follows Monday, and February immediately follows January."
+  },
+  {
+    "id": "va107-22",
+    "subtest": "VA",
+    "difficulty": 1,
+    "relationship": "sequence",
+    "words": [
+      "spring",
+      "summer",
+      "autumn"
+    ],
+    "answer": "winter",
+    "distractors": [
+      "season",
+      "frost",
+      "snow",
+      "year"
+    ],
+    "explanation": "Summer follows spring, and winter follows autumn."
+  },
+  {
+    "id": "va107-23",
+    "subtest": "VA",
+    "difficulty": 1,
+    "relationship": "part-whole",
+    "words": [
+      "finger",
+      "hand",
+      "toe"
+    ],
+    "answer": "foot",
+    "distractors": [
+      "shoe",
+      "sock",
+      "ankle",
+      "heel"
+    ],
+    "explanation": "A finger is part of a hand, and a toe is part of a foot."
+  },
+  {
+    "id": "va107-24",
+    "subtest": "VA",
+    "difficulty": 2,
+    "relationship": "antonym",
+    "words": [
+      "expand",
+      "shrink",
+      "ascend"
+    ],
+    "answer": "descend",
+    "distractors": [
+      "climb",
+      "hover",
+      "soar",
+      "rise"
+    ],
+    "explanation": "Expand and shrink are opposites, and ascend and descend are opposites."
+  },
+  {
+    "id": "va107-25",
+    "subtest": "VA",
+    "difficulty": 2,
+    "relationship": "antonym",
+    "words": [
+      "scarce",
+      "abundant",
+      "hostile"
+    ],
+    "answer": "welcoming",
+    "distractors": [
+      "angry",
+      "distant",
+      "strict",
+      "bitter"
+    ],
+    "explanation": "Scarce and abundant are opposites, and hostile and welcoming are opposites."
+  },
+  {
+    "id": "va107-26",
+    "subtest": "VA",
+    "difficulty": 2,
+    "relationship": "antonym",
+    "words": [
+      "transparent",
+      "murky",
+      "flexible"
+    ],
+    "answer": "stiff",
+    "distractors": [
+      "soft",
+      "elastic",
+      "curved",
+      "smooth"
+    ],
+    "explanation": "Transparent and murky are opposites, and flexible and stiff are opposites."
+  },
+  {
+    "id": "va107-27",
+    "subtest": "VA",
+    "difficulty": 2,
+    "relationship": "antonym",
+    "words": [
+      "temporary",
+      "lasting",
+      "cautious"
+    ],
+    "answer": "rash",
+    "distractors": [
+      "careful",
+      "timid",
+      "steady",
+      "alert"
+    ],
+    "explanation": "Temporary and lasting are opposites, and cautious and rash are opposites."
+  },
+  {
+    "id": "va107-28",
+    "subtest": "VA",
+    "difficulty": 2,
+    "relationship": "antonym",
+    "words": [
+      "optimism",
+      "pessimism",
+      "courage"
+    ],
+    "answer": "cowardice",
+    "distractors": [
+      "bravery",
+      "fear",
+      "strength",
+      "pride"
+    ],
+    "explanation": "Optimism and pessimism are opposites, and courage and cowardice are opposites."
+  },
+  {
+    "id": "va107-29",
+    "subtest": "VA",
+    "difficulty": 2,
+    "relationship": "synonym",
+    "words": [
+      "daring",
+      "bold",
+      "stubborn"
+    ],
+    "answer": "headstrong",
+    "distractors": [
+      "gentle",
+      "clever",
+      "patient",
+      "quiet"
+    ],
+    "explanation": "Daring and bold are synonyms, and stubborn and headstrong are synonyms."
+  },
+  {
+    "id": "va107-30",
+    "subtest": "VA",
+    "difficulty": 2,
+    "relationship": "synonym",
+    "words": [
+      "vanish",
+      "disappear",
+      "emerge"
+    ],
+    "answer": "appear",
+    "distractors": [
+      "hide",
+      "fade",
+      "escape",
+      "wait"
+    ],
+    "explanation": "Vanish and disappear are synonyms, and emerge and appear are synonyms."
+  },
+  {
+    "id": "va107-31",
+    "subtest": "VA",
+    "difficulty": 2,
+    "relationship": "synonym",
+    "words": [
+      "vital",
+      "essential",
+      "trivial"
+    ],
+    "answer": "minor",
+    "distractors": [
+      "urgent",
+      "major",
+      "useful",
+      "rare"
+    ],
+    "explanation": "Vital and essential are synonyms, and trivial and minor are synonyms."
+  },
+  {
+    "id": "va107-32",
+    "subtest": "VA",
+    "difficulty": 2,
+    "relationship": "synonym",
+    "words": [
+      "predict",
+      "forecast",
+      "recall"
+    ],
+    "answer": "remember",
+    "distractors": [
+      "forget",
+      "imagine",
+      "plan",
+      "repeat"
+    ],
+    "explanation": "Predict and forecast are synonyms, and recall and remember are synonyms."
+  },
+  {
+    "id": "va107-33",
+    "subtest": "VA",
+    "difficulty": 2,
+    "relationship": "synonym",
+    "words": [
+      "reluctant",
+      "unwilling",
+      "eager"
+    ],
+    "answer": "enthusiastic",
+    "distractors": [
+      "nervous",
+      "careless",
+      "tired",
+      "calm"
+    ],
+    "explanation": "Reluctant and unwilling are synonyms, and eager and enthusiastic are synonyms."
+  },
+  {
+    "id": "va107-34",
+    "subtest": "VA",
+    "difficulty": 2,
+    "relationship": "degree-of-intensity",
+    "words": [
+      "mist",
+      "fog",
+      "breeze"
+    ],
+    "answer": "hurricane",
+    "distractors": [
+      "cloud",
+      "gust",
+      "weather",
+      "sail"
+    ],
+    "explanation": "Fog is a much thicker form of mist, and a hurricane is a much stronger form of a breeze."
+  },
+  {
+    "id": "va107-35",
+    "subtest": "VA",
+    "difficulty": 2,
+    "relationship": "degree-of-intensity",
+    "words": [
+      "simmer",
+      "boil",
+      "glow"
+    ],
+    "answer": "blaze",
+    "distractors": [
+      "spark",
+      "candle",
+      "smoke",
+      "ash"
+    ],
+    "explanation": "To boil is more intense than to simmer, and to blaze is more intense than to glow."
+  },
+  {
+    "id": "va107-36",
+    "subtest": "VA",
+    "difficulty": 2,
+    "relationship": "degree-of-intensity",
+    "words": [
+      "peckish",
+      "starving",
+      "parched"
+    ],
+    "answer": "dehydrated",
+    "distractors": [
+      "thirsty",
+      "dry",
+      "desert",
+      "water"
+    ],
+    "explanation": "Starving is an extreme form of peckish, and dehydrated is an extreme form of parched."
+  },
+  {
+    "id": "va107-37",
+    "subtest": "VA",
+    "difficulty": 2,
+    "relationship": "degree-of-intensity",
+    "words": [
+      "jog",
+      "sprint",
+      "murmur"
+    ],
+    "answer": "bellow",
+    "distractors": [
+      "whisper",
+      "voice",
+      "throat",
+      "listen"
+    ],
+    "explanation": "To sprint is much more intense than to jog, and to bellow is much more intense than to murmur."
+  },
+  {
+    "id": "va107-38",
+    "subtest": "VA",
+    "difficulty": 2,
+    "relationship": "cause-and-effect",
+    "words": [
+      "drought",
+      "crop failure",
+      "frost"
+    ],
+    "answer": "burst pipes",
+    "distractors": [
+      "winter",
+      "icicle",
+      "snow",
+      "scarf"
+    ],
+    "explanation": "Drought can cause crop failure, and frost can cause burst pipes."
+  },
+  {
+    "id": "va107-39",
+    "subtest": "VA",
+    "difficulty": 2,
+    "relationship": "cause-and-effect",
+    "words": [
+      "sunburn",
+      "ultraviolet",
+      "echo"
+    ],
+    "answer": "reflection",
+    "distractors": [
+      "cave",
+      "voice",
+      "mountain",
+      "noise"
+    ],
+    "explanation": "Sunburn is caused by ultraviolet rays, and an echo is caused by sound reflection."
+  },
+  {
+    "id": "va107-40",
+    "subtest": "VA",
+    "difficulty": 2,
+    "relationship": "problem-and-solution",
+    "words": [
+      "rust",
+      "paint",
+      "cavity"
+    ],
+    "answer": "filling",
+    "distractors": [
+      "tooth",
+      "dentist",
+      "brush",
+      "ache"
+    ],
+    "explanation": "Paint protects metal from rust, and a filling repairs a tooth cavity."
+  },
+  {
+    "id": "va107-41",
+    "subtest": "VA",
+    "difficulty": 2,
+    "relationship": "problem-and-solution",
+    "words": [
+      "tangle",
+      "comb",
+      "stain"
+    ],
+    "answer": "bleach",
+    "distractors": [
+      "shirt",
+      "laundry",
+      "bucket",
+      "water"
+    ],
+    "explanation": "A comb removes a tangle, and bleach removes a stain."
+  },
+  {
+    "id": "va107-42",
+    "subtest": "VA",
+    "difficulty": 2,
+    "relationship": "person-and-role",
+    "words": [
+      "referee",
+      "rules",
+      "editor"
+    ],
+    "answer": "text",
+    "distractors": [
+      "book",
+      "author",
+      "publisher",
+      "ink"
+    ],
+    "explanation": "A referee checks and enforces rules, and an editor checks and refines text."
+  },
+  {
+    "id": "va107-43",
+    "subtest": "VA",
+    "difficulty": 2,
+    "relationship": "person-and-role",
+    "words": [
+      "architect",
+      "designs",
+      "builder"
+    ],
+    "answer": "constructs",
+    "distractors": [
+      "brick",
+      "cement",
+      "site",
+      "plan"
+    ],
+    "explanation": "An architect designs a building, and a builder constructs it."
+  },
+  {
+    "id": "va107-44",
+    "subtest": "VA",
+    "difficulty": 2,
+    "relationship": "person-and-role",
+    "words": [
+      "conductor",
+      "orchestra",
+      "director"
+    ],
+    "answer": "cast",
+    "distractors": [
+      "stage",
+      "script",
+      "theatre",
+      "curtain"
+    ],
+    "explanation": "A conductor leads an orchestra, and a director leads a cast."
+  },
+  {
+    "id": "va107-45",
+    "subtest": "VA",
+    "difficulty": 2,
+    "relationship": "object-and-purpose",
+    "words": [
+      "compass",
+      "navigation",
+      "microscope"
+    ],
+    "answer": "magnification",
+    "distractors": [
+      "lens",
+      "slide",
+      "laboratory",
+      "cell"
+    ],
+    "explanation": "A compass is used for navigation, and a microscope is used for magnification."
+  },
+  {
+    "id": "va107-46",
+    "subtest": "VA",
+    "difficulty": 2,
+    "relationship": "object-and-purpose",
+    "words": [
+      "anchor",
+      "mooring",
+      "parachute"
+    ],
+    "answer": "braking",
+    "distractors": [
+      "sky",
+      "aeroplane",
+      "silk",
+      "harness"
+    ],
+    "explanation": "An anchor is used for mooring a ship, and a parachute is used for braking a fall."
+  },
+  {
+    "id": "va107-47",
+    "subtest": "VA",
+    "difficulty": 2,
+    "relationship": "collective-noun",
+    "words": [
+      "cards",
+      "deck",
+      "keys"
+    ],
+    "answer": "bunch",
+    "distractors": [
+      "lock",
+      "ring",
+      "door",
+      "metal"
+    ],
+    "explanation": "A set of cards is a deck, and a set of keys is a bunch."
+  },
+  {
+    "id": "va107-48",
+    "subtest": "VA",
+    "difficulty": 2,
+    "relationship": "collective-noun",
+    "words": [
+      "ships",
+      "armada",
+      "birds"
+    ],
+    "answer": "flock",
+    "distractors": [
+      "feather",
+      "wing",
+      "sky",
+      "nest"
+    ],
+    "explanation": "A large group of ships is an armada, and a group of birds is a flock."
+  },
+  {
+    "id": "va107-49",
+    "subtest": "VA",
+    "difficulty": 2,
+    "relationship": "sequence",
+    "words": [
+      "seed",
+      "sprout",
+      "egg"
+    ],
+    "answer": "hatchling",
+    "distractors": [
+      "nest",
+      "shell",
+      "feather",
+      "bird"
+    ],
+    "explanation": "A seed develops into a sprout, and an egg develops into a hatchling."
+  },
+  {
+    "id": "va107-50",
+    "subtest": "VA",
+    "difficulty": 2,
+    "relationship": "sequence",
+    "words": [
+      "rough draft",
+      "final copy",
+      "rehearsal"
+    ],
+    "answer": "opening night",
+    "distractors": [
+      "stage",
+      "actor",
+      "ticket",
+      "curtain"
+    ],
+    "explanation": "A rough draft leads to a final copy, and a rehearsal leads to opening night."
+  },
+  {
+    "id": "va107-51",
+    "subtest": "VA",
+    "difficulty": 2,
+    "relationship": "symbol-and-meaning",
+    "words": [
+      "white flag",
+      "surrender",
+      "red light"
+    ],
+    "answer": "stop",
+    "distractors": [
+      "traffic",
+      "road",
+      "junction",
+      "car"
+    ],
+    "explanation": "A white flag signals surrender, and a red light signals stop."
+  },
+  {
+    "id": "va107-52",
+    "subtest": "VA",
+    "difficulty": 2,
+    "relationship": "symbol-and-meaning",
+    "words": [
+      "four-leaf clover",
+      "luck",
+      "wedding ring"
+    ],
+    "answer": "commitment",
+    "distractors": [
+      "gold",
+      "finger",
+      "jeweller",
+      "ceremony"
+    ],
+    "explanation": "A four-leaf clover symbolises luck, and a wedding ring symbolises commitment."
+  },
+  {
+    "id": "va107-53",
+    "subtest": "VA",
+    "difficulty": 2,
+    "relationship": "lacking-quality",
+    "words": [
+      "mute",
+      "speech",
+      "blind"
+    ],
+    "answer": "sight",
+    "distractors": [
+      "eye",
+      "darkness",
+      "cane",
+      "glasses"
+    ],
+    "explanation": "Someone mute lacks speech, and someone blind lacks sight."
+  },
+  {
+    "id": "va107-54",
+    "subtest": "VA",
+    "difficulty": 2,
+    "relationship": "lacking-quality",
+    "words": [
+      "deserted",
+      "people",
+      "cloudless"
+    ],
+    "answer": "clouds",
+    "distractors": [
+      "sky",
+      "sunshine",
+      "blue",
+      "rain"
+    ],
+    "explanation": "A deserted place has no people, and a cloudless sky has no clouds."
+  },
+  {
+    "id": "va107-55",
+    "subtest": "VA",
+    "difficulty": 2,
+    "relationship": "character-and-trait",
+    "words": [
+      "inventor",
+      "creativity",
+      "explorer"
+    ],
+    "answer": "curiosity",
+    "distractors": [
+      "map",
+      "compass",
+      "jungle",
+      "journey"
+    ],
+    "explanation": "An inventor is driven by creativity, and an explorer is driven by curiosity."
+  },
+  {
+    "id": "va107-56",
+    "subtest": "VA",
+    "difficulty": 2,
+    "relationship": "character-and-trait",
+    "words": [
+      "umpire",
+      "fairness",
+      "guardian"
+    ],
+    "answer": "protection",
+    "distractors": [
+      "shield",
+      "gate",
+      "castle",
+      "key"
+    ],
+    "explanation": "An umpire is expected to show fairness, and a guardian is expected to provide protection."
+  },
+  {
+    "id": "va107-57",
+    "subtest": "VA",
+    "difficulty": 3,
+    "relationship": "antonym",
+    "words": [
+      "compliment",
+      "insult",
+      "encourage"
+    ],
+    "answer": "discourage",
+    "distractors": [
+      "persuade",
+      "support",
+      "ignore",
+      "warn"
+    ],
+    "explanation": "Compliment and insult are opposites, and encourage and discourage are opposites."
+  },
+  {
+    "id": "va107-58",
+    "subtest": "VA",
+    "difficulty": 3,
+    "relationship": "antonym",
+    "words": [
+      "consensus",
+      "disagreement",
+      "stability"
+    ],
+    "answer": "turmoil",
+    "distractors": [
+      "balance",
+      "calm",
+      "order",
+      "routine"
+    ],
+    "explanation": "Consensus and disagreement are opposites, and stability and turmoil are opposites."
+  },
+  {
+    "id": "va107-59",
+    "subtest": "VA",
+    "difficulty": 3,
+    "relationship": "antonym",
+    "words": [
+      "humility",
+      "vanity",
+      "generosity"
+    ],
+    "answer": "greed",
+    "distractors": [
+      "wealth",
+      "charity",
+      "thrift",
+      "need"
+    ],
+    "explanation": "Humility and vanity are opposites, and generosity and greed are opposites."
+  },
+  {
+    "id": "va107-60",
+    "subtest": "VA",
+    "difficulty": 3,
+    "relationship": "antonym",
+    "words": [
+      "vivid",
+      "faded",
+      "crisp"
+    ],
+    "answer": "soggy",
+    "distractors": [
+      "dry",
+      "fresh",
+      "stale",
+      "warm"
+    ],
+    "explanation": "Vivid and faded are opposites, and crisp and soggy are opposites."
+  },
+  {
+    "id": "va107-61",
+    "subtest": "VA",
+    "difficulty": 3,
+    "relationship": "synonym",
+    "words": [
+      "resilient",
+      "tough",
+      "ingenious"
+    ],
+    "answer": "inventive",
+    "distractors": [
+      "honest",
+      "ordinary",
+      "simple",
+      "strict"
+    ],
+    "explanation": "Resilient and tough are synonyms, and ingenious and inventive are synonyms."
+  },
+  {
+    "id": "va107-62",
+    "subtest": "VA",
+    "difficulty": 3,
+    "relationship": "synonym",
+    "words": [
+      "bewildered",
+      "baffled",
+      "apprehensive"
+    ],
+    "answer": "anxious",
+    "distractors": [
+      "cheerful",
+      "angry",
+      "bored",
+      "proud"
+    ],
+    "explanation": "Bewildered and baffled are synonyms, and apprehensive and anxious are synonyms."
+  },
+  {
+    "id": "va107-63",
+    "subtest": "VA",
+    "difficulty": 3,
+    "relationship": "synonym",
+    "words": [
+      "impartial",
+      "unbiased",
+      "authentic"
+    ],
+    "answer": "genuine",
+    "distractors": [
+      "expensive",
+      "modern",
+      "common",
+      "fragile"
+    ],
+    "explanation": "Impartial and unbiased are synonyms, and authentic and genuine are synonyms."
+  },
+  {
+    "id": "va107-64",
+    "subtest": "VA",
+    "difficulty": 3,
+    "relationship": "synonym",
+    "words": [
+      "scrutinise",
+      "inspect",
+      "collaborate"
+    ],
+    "answer": "cooperate",
+    "distractors": [
+      "compete",
+      "argue",
+      "separate",
+      "decide"
+    ],
+    "explanation": "Scrutinise and inspect are synonyms, and collaborate and cooperate are synonyms."
+  },
+  {
+    "id": "va107-65",
+    "subtest": "VA",
+    "difficulty": 3,
+    "relationship": "moderate-to-excessive",
+    "words": [
+      "thrifty",
+      "stingy",
+      "confident"
+    ],
+    "answer": "cocky",
+    "distractors": [
+      "shy",
+      "brave",
+      "calm",
+      "cheerful"
+    ],
+    "explanation": "Stingy is taking thriftiness too far, and cocky is taking confidence too far."
+  },
+  {
+    "id": "va107-66",
+    "subtest": "VA",
+    "difficulty": 3,
+    "relationship": "moderate-to-excessive",
+    "words": [
+      "curious",
+      "nosy",
+      "persuasive"
+    ],
+    "answer": "pushy",
+    "distractors": [
+      "polite",
+      "quiet",
+      "clever",
+      "helpful"
+    ],
+    "explanation": "Nosy is taking curiosity too far, and pushy is taking persuasiveness too far."
+  },
+  {
+    "id": "va107-67",
+    "subtest": "VA",
+    "difficulty": 3,
+    "relationship": "cause-and-effect",
+    "words": [
+      "practice",
+      "fluency",
+      "neglect"
+    ],
+    "answer": "deterioration",
+    "distractors": [
+      "habit",
+      "effort",
+      "repair",
+      "delay"
+    ],
+    "explanation": "Regular practice leads to fluency, and prolonged neglect leads to deterioration."
+  },
+  {
+    "id": "va107-68",
+    "subtest": "VA",
+    "difficulty": 3,
+    "relationship": "cause-and-effect",
+    "words": [
+      "friction",
+      "wear",
+      "exposure"
+    ],
+    "answer": "weathering",
+    "distractors": [
+      "shelter",
+      "climate",
+      "stone",
+      "shade"
+    ],
+    "explanation": "Friction causes wear on surfaces, and exposure to the elements causes weathering."
+  },
+  {
+    "id": "va107-69",
+    "subtest": "VA",
+    "difficulty": 3,
+    "relationship": "problem-and-solution",
+    "words": [
+      "shortage",
+      "rationing",
+      "gridlock"
+    ],
+    "answer": "diversion",
+    "distractors": [
+      "motorway",
+      "engine",
+      "petrol",
+      "pavement"
+    ],
+    "explanation": "Rationing manages a shortage, and a diversion eases traffic gridlock."
+  },
+  {
+    "id": "va107-70",
+    "subtest": "VA",
+    "difficulty": 3,
+    "relationship": "problem-and-solution",
+    "words": [
+      "rumour",
+      "verification",
+      "dispute"
+    ],
+    "answer": "mediation",
+    "distractors": [
+      "argument",
+      "quarrel",
+      "gossip",
+      "blame"
+    ],
+    "explanation": "Verification resolves a rumour, and mediation resolves a dispute."
+  },
+  {
+    "id": "va107-71",
+    "subtest": "VA",
+    "difficulty": 3,
+    "relationship": "abstract-relationship",
+    "words": [
+      "hypothesis",
+      "experiment",
+      "suspect"
+    ],
+    "answer": "investigation",
+    "distractors": [
+      "courtroom",
+      "prison",
+      "verdict",
+      "guilt"
+    ],
+    "explanation": "A hypothesis is tested by an experiment, and a suspect is checked by an investigation."
+  },
+  {
+    "id": "va107-72",
+    "subtest": "VA",
+    "difficulty": 3,
+    "relationship": "abstract-relationship",
+    "words": [
+      "symptom",
+      "diagnosis",
+      "clue"
+    ],
+    "answer": "deduction",
+    "distractors": [
+      "crime",
+      "footprint",
+      "detective",
+      "mystery"
+    ],
+    "explanation": "A symptom leads to a diagnosis, and a clue leads to a deduction."
+  },
+  {
+    "id": "va107-73",
+    "subtest": "VA",
+    "difficulty": 3,
+    "relationship": "abstract-relationship",
+    "words": [
+      "pattern",
+      "dressmaker",
+      "recipe"
+    ],
+    "answer": "chef",
+    "distractors": [
+      "kitchen",
+      "oven",
+      "ingredient",
+      "menu"
+    ],
+    "explanation": "A dressmaker follows a pattern to make garments, and a chef follows a recipe to make dishes."
+  },
+  {
+    "id": "va107-74",
+    "subtest": "VA",
+    "difficulty": 3,
+    "relationship": "abstract-relationship",
+    "words": [
+      "vaccine",
+      "prevention",
+      "antibiotic"
+    ],
+    "answer": "cure",
+    "distractors": [
+      "bacteria",
+      "clinic",
+      "tablet",
+      "fever"
+    ],
+    "explanation": "A vaccine provides prevention, and an antibiotic provides a cure."
+  },
+  {
+    "id": "va107-75",
+    "subtest": "VA",
+    "difficulty": 3,
+    "relationship": "abstract-relationship",
+    "words": [
+      "fossil",
+      "palaeontology",
+      "artefact"
+    ],
+    "answer": "archaeology",
+    "distractors": [
+      "museum",
+      "history",
+      "excavation",
+      "ruin"
+    ],
+    "explanation": "A fossil is studied in palaeontology, and an artefact is studied in archaeology."
+  },
+  {
+    "id": "va107-76",
+    "subtest": "VA",
+    "difficulty": 3,
+    "relationship": "abstract-relationship",
+    "words": [
+      "verdict",
+      "jury",
+      "sentence"
+    ],
+    "answer": "judge",
+    "distractors": [
+      "courtroom",
+      "lawyer",
+      "trial",
+      "witness"
+    ],
+    "explanation": "A jury delivers a verdict, and a judge delivers a sentence."
+  },
+  {
+    "id": "va107-77",
+    "subtest": "VA",
+    "difficulty": 3,
+    "relationship": "lacking-quality",
+    "words": [
+      "anonymous",
+      "identity",
+      "stateless"
+    ],
+    "answer": "nationality",
+    "distractors": [
+      "passport",
+      "border",
+      "embassy",
+      "capital"
+    ],
+    "explanation": "Someone anonymous lacks a known identity, and someone stateless lacks a nationality."
+  },
+  {
+    "id": "va107-78",
+    "subtest": "VA",
+    "difficulty": 3,
+    "relationship": "lacking-quality",
+    "words": [
+      "transparent",
+      "secrecy",
+      "candid"
+    ],
+    "answer": "deception",
+    "distractors": [
+      "truth",
+      "honesty",
+      "frankness",
+      "speech"
+    ],
+    "explanation": "Something transparent has no secrecy, and someone candid uses no deception."
+  }
+]
