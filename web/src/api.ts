@@ -78,7 +78,7 @@ export interface ProgressData {
   usedMocks: number[];
   sections: SectionRecord[];
   continue: { attemptId: number; subtest: SubtestCode; answered: number; total: number } | null;
-  running: { attemptId: number; mock: number; subtest: SubtestCode } | null;
+  running: { attemptId: number; mock: number | null; subtest: SubtestCode } | null;
 }
 export interface Worksheet {
   code: string;
@@ -100,6 +100,8 @@ export const api = {
   today: () => call<AttemptView>('POST', '/today', {}),
   practice: (options: { subtest: SubtestCode; difficulty: 1 | 2 | 3 | 'mixed'; count: number; feedback: 'each' | 'end' }) =>
     call<AttemptView>('POST', '/practice', options),
+  /** The exam fixes the count, difficulty and time, so only the subtest is chosen. */
+  timedPractice: (subtest: SubtestCode) => call<AttemptView>('POST', '/practice', { subtest, timed: true }),
   attempt: (id: number) => call<AttemptView>('GET', `/attempts/${id}`),
   results: (id: number) => call<Results>('GET', `/attempts/${id}/results`),
   start: (id: number, position: number) => call<SectionView>('POST', `/attempts/${id}/sections/${position}/start`, {}),

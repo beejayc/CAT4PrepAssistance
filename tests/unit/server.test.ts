@@ -2,7 +2,7 @@ import { existsSync, readdirSync } from 'node:fs';
 import { request } from 'node:http';
 import { join } from 'node:path';
 import { afterEach, beforeEach, describe, expect, it } from 'vitest';
-import { MOCK_COUNT, PRACTICE_PER_SUBTEST, getSubtest } from '../../shared/exam';
+import { MOCK_COUNT, PRACTICE_PER_SUBTEST, getSubtest, targetMix } from '../../shared/exam';
 import { byId, startServer, type TestServer } from './server-helpers';
 
 let s: TestServer;
@@ -335,5 +335,62 @@ describe('what the home page needs to know', () => {
     s.clock.now += 11 * 60_000;
     const { sections } = (await s.call('GET', `/api/attempts/${body.id}`)).body;
     expect(sections.slice(0, 3).map((x: { timedOut: boolean }) => x.timedOut)).toEqual([false, true, false]);
+  });
+});
+
+describe('timed practice', () => {
+  const timed = (more: object = {}) => s.call('POST', '/api/practice', { subtest: 'NS', timed: true, ...more });
+
+  it.each(['FC', 'NS'] as const)('gives %s the exam count, mix and time, and waits for Begin', async (code) => {
+    const exam = getSubtest(code);
+    const { body } = await timed({ subtest: code });
+    expect(body).toMatchObject({ type: 'practice', timed: true, feedback: 'end' });
+    expect(body.sections).toHaveLength(1);
+    expect(body.sections[0]).toMatchObject({ status: 'waiting', questions: null, remainingMs: null });
+
+    const started = await s.call('POST', section(body.id, 0, '/start'));
+    expect(started.text).not.toMatch(LEAKS);
+    expect(started.body.remainingMs).toBe(exam.minutes * 60_000);
+    const picked = started.body.questions.map((q: { id: string }) => byId.get(q.id)!);
+    expect(picked).toHaveLength(exam.questions);
+    expect(picked.every((q: { pool: string }) => q.pool === 'practice')).toBe(true);
+    const mix = { 1: 0, 2: 0, 3: 0 };
+    for (const q of picked) mix[q.difficulty as 1 | 2 | 3]++;
+    expect(mix).toEqual(targetMix(exam.questions));
+  });
+
+  it('takes no other count, difficulty or feedback', async () => {
+    const { body } = await timed({ count: 5, difficulty: 3, feedback: 'each' });
+    expect(body.feedback).toBe('end');
+    const started = await s.call('POST', section(body.id, 0, '/start'));
+    expect(started.body.questions).toHaveLength(getSubtest('NS').questions);
+  });
+
+  it('submits itself when the time runs out', async () => {
+    const { body } = await timed();
+    const [first, second] = (await s.call('POST', section(body.id, 0, '/start'))).body.questions;
+    await answer(body.id, 0, first.id, byId.get(first.id)!.answerIndex);
+    s.clock.now += getSubtest('NS').minutes * 60_000;
+    expect((await answer(body.id, 0, second.id, 0)).status).toBe(409);
+    expect((await s.call('GET', `/api/attempts/${body.id}`)).body.completed).toBe(true);
+    const results = (await s.call('GET', `/api/attempts/${body.id}/results`)).body;
+    expect(results).toMatchObject({ timed: true });
+    expect(results.sections[0]).toMatchObject({ total: getSubtest('NS').questions, correct: 1 });
+  });
+
+  it('can be continued before Begin, and is shown as running after it', async () => {
+    const { body } = await timed();
+    const before = (await s.call('GET', '/api/progress')).body;
+    expect(before.continue).toMatchObject({ attemptId: body.id, answered: 0 });
+    expect(before.running).toBeNull();
+
+    await s.call('POST', section(body.id, 0, '/start'));
+    const during = (await s.call('GET', '/api/progress')).body;
+    expect(during.running).toEqual({ attemptId: body.id, mock: null, subtest: 'NS' });
+    expect(during.continue).toBeNull();
+  });
+
+  it('refuses a timed choice that is not yes or no', async () => {
+    expect((await practice({ timed: 'yes' })).status).toBe(400);
   });
 });

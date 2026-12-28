@@ -56,7 +56,9 @@ Each question must have five distinct options and exactly one defensible answer.
 
 ## 5. Features
 1. **Today's practice:** about 20 minutes and 30 questions, weighted towards weaker subtests, with some previously missed questions.
-2. **Section practice:** choose subtest, difficulty and length. Feedback comes after each question or at the end.
+2. **Section practice:** choose a subtest, then untimed or timed.
+   - Untimed: choose difficulty and length. Feedback comes after each question or at the end.
+   - Timed: the exam's question count and minutes for that subtest, at the mocks' difficulty mix. The clock starts on Begin and behaves as in a timed mock; answers and explanations appear at the end. It uses practice questions, and counts towards progress like other practice.
 3. **Lessons:** one per subtest, covering how it works, common rules, a strategy and three worked examples.
 4. **Timed mock:** follows the real order, with untimed examples (their answers are not offered) and then a countdown for each subtest.
    - Expired subtests submit automatically. Closing or refreshing the browser does not stop the clock.
@@ -68,7 +70,7 @@ Each question must have five distinct options and exactly one defensible answer.
 6. **Worksheets:** print any practice section, with answers and explanations on separate pages. Printed questions count as seen, and a code reprints the sheet.
 7. **Progress:** one page, no password, showing trends, accuracy, pace and weak areas.
 8. **Export and import:** moves progress between computers.
-9. **Home page:** offers to continue a section practice left part way, and says when a timed mock's clock is running.
+9. **Home page:** offers to continue a section practice left part way, and says when the clock is running on a timed mock or timed practice.
 
 Explanations for visual questions show the unfolding steps (FA), highlight the hidden shape (FR) or state the rule in words (FC, FM).
 

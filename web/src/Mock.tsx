@@ -14,7 +14,7 @@ interface IntroProps {
   onBegin: () => void;
 }
 
-/** Shown before each subtest: untimed examples, then Begin. */
+/** Shown before each mock subtest or timed practice set: untimed examples (mocks only), then Begin. */
 export function MockIntro({ attempt, section, onBegin }: IntroProps) {
   const subtest = getSubtest(section.subtest);
   const previous = attempt.sections[section.position - 1];
@@ -23,11 +23,13 @@ export function MockIntro({ attempt, section, onBegin }: IntroProps) {
   useEffect(() => {
     scrollTo(0, 0);
   }, []);
-  const examples = LESSONS.find((l) => l.subtest === section.subtest)!.examples.slice(0, 2);
+  // Only mocks go through the examples; timed practice goes straight to Begin.
+  const mock = attempt.type === 'mock';
+  const examples = mock ? LESSONS.find((l) => l.subtest === section.subtest)!.examples.slice(0, 2) : [];
   return (
     <>
       <p className="hint">
-        Mock {attempt.mock} · Part {subtest.part} of 3 · subtest {section.position + 1} of {attempt.sections.length}
+        {mock ? `Mock ${attempt.mock} · Part ${subtest.part} of 3 · subtest ${section.position + 1} of ${attempt.sections.length}` : 'Timed practice'}
         {attempt.retake && ' · retake'}
       </p>
       {finishedPart > 0 && <p className="notice">Part {finishedPart} is done. Take a break: you can carry on today or another day.</p>}
@@ -39,7 +41,7 @@ export function MockIntro({ attempt, section, onBegin }: IntroProps) {
           ? `${subtest.minutes} minutes. Once you begin, the clock keeps going even if you close the app.`
           : 'No time limit.'}
       </p>
-      <p>Try the examples first. They do not count and are not timed.</p>
+      {mock && <p>Try the examples first. They do not count and are not timed.</p>}
       {examples.map((q, i) => <Example key={q.id} question={q} number={i + 1} reveal={false} />)}
       <button type="button" className="primary big" onClick={onBegin}>Begin</button>
     </>
@@ -76,7 +78,7 @@ interface RunProps {
   onSaved: () => void;
 }
 
-/** One mock subtest. Every choice is saved at once, so that nothing is lost when time runs out. */
+/** One mock subtest or timed practice set. Every choice is saved at once, so that nothing is lost when time runs out. */
 export function MockRun({ attempt, section, onSubmitted, onTimeUp, onNotSaved, onSaved }: RunProps) {
   const questions = section.questions!;
   const [index, setIndex] = useState(() => Math.max(0, questions.findIndex((q) => section.answers[q.id] === undefined)));
@@ -86,6 +88,7 @@ export function MockRun({ attempt, section, onSubmitted, onTimeUp, onNotSaved, o
   /** Saves run one after another, so that the last choice is the one kept. */
   const queue = useRef(Promise.resolve());
 
+  const mock = attempt.type === 'mock';
   const question = questions[index]!;
   const chosen = picks[question.id] ?? null;
   const last = index === questions.length - 1;
@@ -164,7 +167,7 @@ export function MockRun({ attempt, section, onSubmitted, onTimeUp, onNotSaved, o
       <div className="bar">
         <p className="subtest">
           <Icon name={section.subtest} />
-          Mock {attempt.mock} · {getSubtest(section.subtest).name} · question {index + 1} of {questions.length}
+          {mock ? `Mock ${attempt.mock}` : 'Timed practice'} · {getSubtest(section.subtest).name} · question {index + 1} of {questions.length}
         </p>
         {section.remainingMs !== null && <Countdown remainingMs={section.remainingMs} onTimeUp={onTimeUp} />}
       </div>
@@ -191,11 +194,11 @@ export function MockRun({ attempt, section, onSubmitted, onTimeUp, onNotSaved, o
         <section className="notice" aria-live="polite">
           <p>
             {unanswered === 0 ? 'All questions are answered.' : `${unanswered} of ${questions.length} questions are not answered.`}{' '}
-            You cannot come back to this subtest.
+            You cannot come back to this {mock ? 'subtest' : 'set'}.
           </p>
           <div className="actions">
             <button type="button" data-nav onClick={navigate(() => setConfirming(false))}>Keep working</button>
-            <button type="button" data-nav className="primary" onClick={navigate(() => void finish())}>Finish subtest</button>
+            <button type="button" data-nav className="primary" onClick={navigate(() => void finish())}>{mock ? 'Finish subtest' : 'Finish set'}</button>
           </div>
         </section>
       ) : (

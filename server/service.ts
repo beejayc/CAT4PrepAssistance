@@ -207,13 +207,21 @@ export function createService(bank: Question[], db: Progress, dataFolder: string
     expire,
 
     startPractice(input: Record<string, unknown>) {
-      check(input.feedback === 'each' || input.feedback === 'end', 'Feedback must be each or end.');
-      const feedback = input.feedback;
+      const { timed = false } = input;
+      check(typeof timed === 'boolean', 'Say whether the practice is timed.');
+      // Timed practice is one subtest as in the exam, so the request cannot choose the rest.
+      const request =
+        timed && isSubtest(input.subtest)
+          ? { ...input, difficulty: 'mixed', count: getSubtest(input.subtest).questions, feedback: 'end' }
+          : input;
+      const { feedback } = request;
+      check(feedback === 'each' || feedback === 'end', 'Feedback must be each or end.');
       return db.transaction(() => {
-        const { subtest, picked } = practicePick(input, MAX_COUNT.practice);
-        const id = insertAttempt('practice', null, false, false, feedback);
+        const { subtest, picked } = practicePick(request, MAX_COUNT.practice);
+        const id = insertAttempt('practice', null, timed, false, feedback);
         insertSection(id, 0, subtest, picked);
-        open(getSection(id, 0));
+        // A timed set waits for Begin, which is what starts its clock.
+        if (!timed) open(getSection(id, 0));
         return attemptView(getAttempt(id));
       });
     },
@@ -376,12 +384,13 @@ export function createService(bank: Question[], db: Progress, dataFolder: string
           correct: finished ? correct : null,
         };
       });
-      /** Section practice left part way, and a timed mock whose clock is going, for the home page. */
-      const left = attempts.findLast((a) => a.type === 'practice' && a.completed_at === null);
-      const leftSection = left && sectionsOf(left.id)[0];
+      /** Section practice left part way, and a mock or practice whose clock is going, for the home page. */
       const running = attempts
-        .filter((a) => a.type === 'mock')
+        .filter((a) => a.timed === 1)
         .flatMap((a) => sectionsOf(a.id).filter((s) => s.submitted_at === null && s.deadline_at !== null).map((s) => ({ a, s })))[0];
+      // One with its clock going is shown as running, not as something to continue.
+      const left = attempts.findLast((a) => a.type === 'practice' && a.completed_at === null && a.id !== running?.a.id);
+      const leftSection = left && sectionsOf(left.id)[0];
       return {
         bankSize: bank.length,
         continue: leftSection

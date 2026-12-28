@@ -7,6 +7,9 @@ import { MockIntro, MockRun } from './Mock';
 import { Explanation, Options, StemView } from './Question';
 import { ResultsView } from './Results';
 
+/** Mocks, timed or not, and timed practice are sat as in the exam. */
+const againstClock = (attempt: AttemptView) => attempt.type === 'mock' || attempt.timed;
+
 /** A practice session, daily session or mock: one section at a time, one question at a time. */
 export function Session({ id }: { id: number }) {
   const [attempt, setAttempt] = useState<AttemptView>();
@@ -30,8 +33,8 @@ export function Session({ id }: { id: number }) {
       const next = await api.attempt(id);
       if (!next.completed) {
         const current = next.sections.find((s) => s.status !== 'submitted')!;
-        // A mock subtest waits for Begin; everything else starts at once.
-        show(current.status === 'open' || next.type === 'mock' ? current : await api.start(id, current.position));
+        // Anything against the clock waits for Begin; everything else starts at once.
+        show(current.status === 'open' || againstClock(next) ? current : await api.start(id, current.position));
       }
       loaded.current = true;
       setAttempt(next);
@@ -87,7 +90,7 @@ export function Session({ id }: { id: number }) {
     onSaved: () => setProblem(''),
   };
   const key = `${section.position}-${reloads}`;
-  if (attempt.type !== 'mock') {
+  if (!againstClock(attempt)) {
     return <>{message}<SectionRun key={key} {...run} /></>;
   }
   if (section.status === 'waiting') {

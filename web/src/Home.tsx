@@ -16,7 +16,7 @@ export function Home() {
       <h1>CAT4 Level E Prep</h1>
       {running && (
         <p className="notice">
-          Mock {running.mock}: the clock is running on {getSubtest(running.subtest).name}.{' '}
+          {running.mock === null ? 'Timed practice' : `Mock ${running.mock}`}: the clock is running on {getSubtest(running.subtest).name}.{' '}
           <a href={`#/session/${running.attemptId}`}>Go back to it</a>
         </p>
       )}

@@ -13,13 +13,13 @@ An offline practice app for one student preparing for CAT4 Level E (Year 8 / US 
 | Screen | What the student can do |
 |---|---|
 | **Today's practice** | 30 questions, weighted towards weaker or neglected subtests, with some missed earlier |
-| **Section practice** | Choose subtest, difficulty and length; answers after each question or at the end |
+| **Section practice** | Untimed: choose subtest, difficulty and length; answers after each question or at the end. Timed: one subtest with the exam's question count and minutes, answers at the end |
 | **Lessons** | How each subtest works, common rules, a strategy and three worked examples |
 | **Mock exams** | Ten full exams, timed or untimed, in three Parts that can be sat on different days; **Review test** afterwards |
 | **Worksheets** | Print questions with answers on separate pages; reprint a sheet by its code |
 | **Progress** | Accuracy by week, pace, weak areas and mock history; save or load a progress file |
 
-The home page also offers to continue an unfinished section practice, and says when a timed mock's clock is running.
+The home page also offers to continue an unfinished section practice, and says when the clock is running on a timed mock or timed practice.
 
 In a question, press **A** to **E** to choose and **Enter** to go on. Scores are raw marks. A finished mock also shows a home estimate of the CAT4 score, worked out from our own assumption of an average, not from GL's tables.
 
